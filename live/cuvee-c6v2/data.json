@@ -1,8 +1,8 @@
 {
  "property": "Cuvee",
  "city": "Glendale, Arizona",
- "updated": "2026-11-27T06:20:00-07:00",
- "updatedLabel": "Nov 27, 6:20 am Phoenix time",
+ "updated": "2026-11-28T05:54:00-07:00",
+ "updatedLabel": "Nov 28, 5:54 am Phoenix time",
  "rv": {
   "rating": "3.4",
   "count": "106",
@@ -21,7 +21,7 @@
   },
   {
    "src": "Cuvee website · checked today",
-   "date": "Nov 27",
+   "date": "Nov 28",
    "tone": "info",
    "title": "Our offer: up to 11 weeks free plus 6 months free parking",
    "body": "livecuvee.com shows up to 11 weeks free plus 6 months free parking, limited time. 1 bedroom homes from $1,294 (Petit Verdot A6) and 2 bedroom homes from $1,650 (Malbec B2).",
@@ -29,7 +29,7 @@
   },
   {
    "src": "Rival watch · their own sites",
-   "date": "Nov 27",
+   "date": "Nov 28",
    "tone": "warn",
    "title": "Rivals nearby offer up to 12 weeks free",
    "body": "Broadstone Westgate: up to 12 weeks free plus up to $1,000 off move in by Nov 30. Glen 91: 12 weeks free on 1 bedrooms, fees waived on a look and lease. Prose Desert River: up to 12 weeks free base rent.",
@@ -47,7 +47,7 @@
   [
    "3.4",
    "Google rating",
-   "106 reviews, read Nov 27"
+   "106 reviews, read Nov 28"
   ],
   [
    "90.6%",
@@ -119,11 +119,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Nov 27"
+  "through": "Nov 28"
  },
  "talk": {
-  "checked": "Nov 27",
-  "checkedIso": "2026-11-27",
+  "checked": "Nov 28",
+  "checkedIso": "2026-11-28",
   "offer": "Up to 11 weeks free plus 6 months free parking, limited time. Ask your manager which homes and lease terms qualify.",
   "prices": [
    [
@@ -140,9 +140,9 @@
  "followups": [
   {
    "title": "Reply to the Nov 25 1 star review",
-   "due": "Nov 27",
-   "body": "Still no reply on Google. It mentions access codes and keys, the hot tub and the coffee station. Ask your manager about a kind reply today.",
-   "iso": "2026-11-27",
+   "due": "Nov 28",
+   "body": "Still no reply on Google, read Nov 28. It mentions access codes and keys, the hot tub and the coffee station. Ask your manager about a kind reply today.",
+   "iso": "2026-11-28",
    "link": "https://www.google.com/maps/place/?q=place_id:ChIJWW93lKNBK4cRWrru46ZzwgU"
   }
  ],
@@ -183,8 +183,8 @@
   ]
  },
  "compete": {
-  "checked": "Nov 27",
-  "checkedIso": "2026-11-27",
+  "checked": "Nov 28",
+  "checkedIso": "2026-11-28",
   "items": [
    {
     "name": "Broadstone Westgate",
@@ -234,11 +234,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Nov 27. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 27.",
+    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Nov 28. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 28.",
     "url": "https://www.broadstonewestgate.com/",
     "feesChecked": "Nov 21",
-    "checked": "Nov 27",
-    "checkedIso": "2026-11-27"
+    "checked": "Nov 28",
+    "checkedIso": "2026-11-28"
    },
    {
     "name": "Glen 91",
@@ -288,11 +288,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Nov 27. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 27.",
+    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Nov 28. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 28.",
     "url": "https://www.glen91.com/",
     "feesChecked": "Nov 21",
-    "checked": "Nov 27",
-    "checkedIso": "2026-11-27"
+    "checked": "Nov 28",
+    "checkedIso": "2026-11-28"
    },
    {
     "name": "Prose Desert River",
@@ -342,11 +342,11 @@
       "us"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Nov 27. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 27.",
+    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Nov 28. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 28.",
     "url": "https://www.prosedesertriver.com/",
     "feesChecked": "Nov 21",
-    "checked": "Nov 27",
-    "checkedIso": "2026-11-27"
+    "checked": "Nov 28",
+    "checkedIso": "2026-11-28"
    }
   ],
   "us": {
@@ -438,7 +438,7 @@
     ],
     "h": "Use these on every tour",
     "b": "Rooftop terrace over Westgate and State Farm Stadium, two resort style pools with firepits and cabanas, two story fitness center with yoga and spin, game room, game lawn with a putting green, dog park and pet spa.",
-    "src": "Cuvee website 11/27 · market data 11/21",
+    "src": "Cuvee website 11/28 · market data 11/21",
     "cmp": {
      "cols": [
       "Cuvee",
@@ -486,7 +486,7 @@
     ],
     "h": "Our 11 weeks free is up against 12 weeks nearby",
     "b": "Broadstone Westgate, Glen 91 and Prose Desert River all advertise up to 12 weeks free.",
-    "src": "Rival websites 11/27 · market data 11/21 · Cuvee website 11/27",
+    "src": "Rival websites 11/28 · market data 11/21 · Cuvee website 11/28",
     "list": [
      [
       "Cuvee",
@@ -581,7 +581,7 @@
     "k": "edge",
     "q": "Where do we stand out against rivals?",
     "a": "From the Cuvee website: a rooftop terrace over Westgate and State Farm Stadium, two resort style pools with firepits and cabanas, a two story fitness center with yoga and spin, a game room, a game lawn with a putting green, a dog park and a pet spa.",
-    "s": "Cuvee website 11/27"
+    "s": "Cuvee website 11/28"
    },
    {
     "k": "ops",
@@ -599,7 +599,7 @@
     "k": "specials",
     "q": "What specials are rivals running?",
     "a": "Broadstone Westgate: up to 12 weeks free plus up to $1,000 off, move in by Nov 30. Glen 91: 12 weeks free on 1 bedrooms, 10 on 2 bedrooms, fees waived on look and lease. Prose Desert River: up to 12 weeks free base rent. Ours: up to 11 weeks free plus 6 months free parking.",
-    "s": "Rival websites 11/27 · market data 11/21 · Cuvee website 11/27"
+    "s": "Rival websites 11/28 · market data 11/21 · Cuvee website 11/28"
    },
    {
     "k": "rivals",
@@ -617,7 +617,7 @@
     "k": "reviews",
     "q": "How are our reviews?",
     "a": "3.4 stars from 106 Google reviews. A 1 star review from Nov 25 still has no reply.",
-    "s": "Google · read Nov 27"
+    "s": "Google · read Nov 28"
    },
    {
     "k": "ai",
@@ -627,9 +627,9 @@
    }
   ],
   "line": "Specials (market data Nov 21): Broadstone Westgate, Glen 91 and Prose Desert River up to 12 weeks free.",
-  "briefSrc": "Rival websites 11/27 · market data 11/21 · Cuvee website 11/27 · Google Nov 27",
-  "checked": "Nov 27",
-  "checkedIso": "2026-11-27"
+  "briefSrc": "Rival websites 11/28 · market data 11/21 · Cuvee website 11/28 · Google Nov 28",
+  "checked": "Nov 28",
+  "checkedIso": "2026-11-28"
  },
  "uploadUrl": "https://www.dropbox.com/request/dzhv3fp88ixy27w82n54",
  "dbxFolder": "Cuvee",
@@ -638,10 +638,10 @@
    "where": "events",
    "emoji": "🎄",
    "fx": "spark",
-   "title": "Glendale Glitters starts Friday, Nov 27",
+   "title": "Glendale Glitters runs nightly through Jan 1",
    "body": "Holiday lights in Historic Downtown Glendale, nightly 5 to 10 pm through Jan 1, free. Kickoff weekend Nov 27 and 28. Mention it on tours.",
    "iso": "2026-11-27",
-   "until": "2026-11-28",
+   "until": "2027-01-01",
    "cta": "See the city page ›",
    "url": "https://www.glendaleaz.gov/Explore/Special-Events/Glendale-Glitters"
   }
