@@ -1,0 +1,139 @@
+{
+ "rivals": {
+  "Aura Uptown": {
+   "site": "https://www.aurauptown.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Make Your Holiday Move & Enjoy Up to 10 Weeks Free! *ASK FOR DETAILS",
+   "page_text": "Make Your Holiday Move and Enjoy Up to 10 Weeks Free! (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Broadstone Uptown PHX": {
+   "site": "https://broadstoneuptownphx.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "None shown",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Axis Camelback": {
+   "site": "https://www.axiscamelback.com/leasingoffers",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Up to 12 Weeks Free + Additional Specials!* Ask us about our Look & Lease offer! Lease term minimum of 12 months",
+   "page_text": "Up to 12 Weeks Free plus Additional Specials! Ask about the Look and Lease offer. Lease term minimum of 12 months. (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Curve at Melrose": {
+   "site": "https://www.curveatmelrose.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Prelease your new home today and receive UP TO ONE MONTH FREE on select apartment homes!",
+   "page_text": "Prelease your new home today and receive up to one month free on select apartment homes! (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Callia": {
+   "site": "https://www.livecallia.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Receive up to 10 Weeks Free*. *Restrictions apply",
+   "page_text": "Receive up to 10 Weeks Free. Restrictions apply. (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Citi on Camelback": {
+   "site": "https://www.citioncamelbackapartments.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Enjoy Eight Weeks Free On Select Homes! *Restrictions Apply.",
+   "page_text": "Enjoy Eight Weeks Free On Select Homes! Restrictions Apply. (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Parc Midtown": {
+   "site": "https://parcmidtownapts.com/floorplans/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "SPECIAL - $100 Admin Fee (standard $200.00 Administrative Fee)",
+   "page_text": "Special $100 admin fee, against its standard $200 admin fee. (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Park On Central": {
+   "site": "https://www.parkoncentralapartments.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Page wording carried: my text read of the home and floor plans pages showed no offer (offer likely loaded by script); not confirmed",
+   "page_text": "Save up to $1,000 off move in on select homes! (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Blume on Central": {
+   "site": "https://www.mark-taylor.com/apartments/az/phoenix/n-central-ave/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Up to 12 weeks free on select luxury apartment homes!* $350 look and lease special!* Restrictions apply",
+   "page_text": "Up to 12 weeks free on select luxury apartment homes! $350 look and lease special! Restrictions apply. (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Centra Midtown": {
+   "site": "https://www.rentcentraapts.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "None shown",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "The Logan at Osborn": {
+   "site": "https://www.loganatosborn.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "None shown",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Market & Main": {
+   "site": "https://marketandmainaz.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Page wording carried: my text read of the home, a floor plan and the virtual tour pages showed no offer (offer likely loaded by script); not confirmed",
+   "page_text": "Up to 10 Weeks Free Base Rent on Select Homes! Minimum Lease Terms Apply. (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "The Astor at Osborn": {
+   "site": "https://www.mark-taylor.com/apartments/az/phoenix/astor-at-osborn/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Reduced rates with up to 6 weeks free on select luxury homes!* Restrictions apply",
+   "page_text": "Reduced rates with up to 6 weeks free on select luxury homes! Restrictions apply. (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Aspire Park Central": {
+   "site": "https://www.aspireparkcentral.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "None shown",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "The Thomas at Midtown": {
+   "site": "https://thomasmidtown.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "None shown",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  }
+ }
+}

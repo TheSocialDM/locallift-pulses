@@ -1,0 +1,174 @@
+{
+ "rivals": {
+  "Vantage Park": {
+   "site": "https://www.vantageparkapartments.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Gobble Up all Those Savings With 2 WEEKS FREE + REDUCED PRICING when you lease one of our 1 bedroom apartments.",
+   "page_text": "2 WEEKS FREE + REDUCED PRICING when you lease one of our 1 bedroom apartments. (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29"
+  },
+  "Metroline Flats": {
+   "site": "https://www.metrolineflats.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "HURRY HOME FOR THE HOLIDAYS AND YOU COULD SAVE UP TO $4550! Get 8 weeks free plus a regional Orca card on new leases of select homes. Take a tour and apply within 48 hrs to save an additional $1000 off upfront.",
+   "page_text": "Get 8 weeks free plus a regional Orca card on new leases of select homes. Take a tour and apply within 48 hrs to save an additional $1000 off upfront. (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29"
+  },
+  "Barclay Broadway": {
+   "site": "https://www.barclaybroadway.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29 (no offer)"
+  },
+  "Anthem On 12th": {
+   "site": "https://www.AnthemOn12.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "10 WEEKS FREE!",
+   "page_text": "10 WEEKS FREE! (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "reread 11/29: home and floor plans pages show only an empty special offer block; offer carried from the page, not confirmed"
+  },
+  "Cypress": {
+   "site": "https://seattlecypress.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29 (no offer)"
+  },
+  "Zig": {
+   "site": "https://www.livezigseattle.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "HOLIDAY SPECIAL: One Month Free Base Rent. Minimum Lease Terms Apply.",
+   "page_text": "HOLIDAY SPECIAL: One Month Free Base Rent. Minimum Lease Terms Apply. (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "reread attempted 11/29: home page read came back thin (no address, no offer) and inner pages failed; offer carried from the page"
+  },
+  "Saxton": {
+   "site": "https://www.equityapartments.com/seattle/first-hill/saxton-apartments",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "carried from the page; not personally reread"
+  },
+  "Pratt Park Apartments": {
+   "site": "https://prattparkseattle.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29 (no offer)"
+  },
+  "Origin 206": {
+   "site": "https://www.origin206.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29 (no offer)"
+  },
+  "Landes": {
+   "site": "https://www.landesseattle.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29 (no offer)"
+  },
+  "VIVA": {
+   "site": "https://www.vivacaphill.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Make your move to Viva and enjoy up to 8 weeks free on select homes.",
+   "page_text": "Make your move to Viva and enjoy up to 8 weeks free on select homes. (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29"
+  },
+  "Jack Apartments": {
+   "site": "https://www.jackapts.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29 (no offer)"
+  },
+  "Publix": {
+   "site": "https://publixseattle.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Now Offering 1 Month Free On All Available Units!! Restrictions apply.",
+   "page_text": "Now Offering 1 Month Free On All Available Units!! Restrictions apply. (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29; site also shows a second banner, Get 4 weeks free on select units!"
+  },
+  "Beryl Apartments": {
+   "site": "https://beryl.tarragon.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Get up to 4 weeks free on select homes, plus $1,000 off your move in costs when you apply within 48 hours.",
+   "page_text": "Get up to 4 weeks free on select homes, plus $1,000 off your move in costs when you apply within 48 hours. (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "carried from the page; not personally reread"
+  },
+  "Broadcast Apartments": {
+   "site": "https://www.broadcastapartments.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Up to 4 Weeks Free Rent on Select Homes!",
+   "page_text": "Up to 4 Weeks Free Rent on Select Homes! (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "carried from the page; not personally reread"
+  },
+  "REO Flats": {
+   "site": "https://www.reoflats.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Up to 6 weeks free!",
+   "page_text": "Up to 6 weeks free! (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29"
+  },
+  "The Cue": {
+   "site": "https://www.cueapartments.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Up to 6 Weeks Free Base Rent on Select Homes!* Minimum lease term applies.",
+   "page_text": "Up to 6 Weeks Free Base Rent on Select Homes! Minimum lease term applies. (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29"
+  }
+ }
+}

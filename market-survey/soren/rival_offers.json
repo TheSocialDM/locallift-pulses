@@ -1,0 +1,164 @@
+{
+ "rivals": {
+  "AMLI Mark24": {
+   "site": "https://www.amli.com/apartments/seattle/ballard-apartments/amli-mark24",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Apply & Receive 1.5 MONTHS FREE on Base Rent! T&C Apply. See office for details.",
+   "page_text": "Apply and Receive 1.5 Months Free on Base Rent! T&C Apply. (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29"
+  },
+  "Ballard Yards": {
+   "site": "https://ballardyards.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Ask About Our Manager's Special! *Select homes only. Min. Term & restrictions apply.",
+   "page_text": "Ask About Our Manager's Special! Select homes only. Min. term and restrictions apply. (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29"
+  },
+  "The Wilcox": {
+   "site": "https://www.thewilcoxballard.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Move Into the Season of Savings, Free Rent Through Year End and More.* select move in dates may apply",
+   "page_text": "Move Into the Season of Savings, Free Rent Through Year End and More. (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29"
+  },
+  "Ballard Lofts": {
+   "site": "https://www.ballardpublic.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29 (ballardpublic.com, no offer)"
+  },
+  "Odin": {
+   "site": "https://www.equityapartments.com/seattle/ballard/odin-apartments",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29 (only a Cort furniture discount and Equity resident programs, no rent offer)"
+  },
+  "Liam": {
+   "site": "https://www.ettaballard.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "Not yet checked: the site would not load on 11/29",
+   "unreachable": true,
+   "reason": "ettaballard.com (Liam, formerly Etta) would not load on 11/29",
+   "audit_C": "tried 11/29: ettaballard.com robots unreachable, proxy refused"
+  },
+  "Ellinor Ballard": {
+   "site": "https://ellinorballard.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29 at ellinorballard.com (page had linked keelsonballard.com, the old name); no offer"
+  },
+  "LEVA on Market": {
+   "site": "https://www.bellballard.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Get one month FREE when you move in by 12/23!",
+   "page_text": "Get one month FREE when you move in by 12/23! (website, 11/29; the property now goes by Bell Ballard)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29; levaonmarket.com redirects to bellballard.com (renamed Bell Ballard, same 1545 NW Market St, 261 homes)"
+  },
+  "Vive": {
+   "site": "https://www.viveballard.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29 (home page and floor plans page, no offer)"
+  },
+  "Nordic Tower": {
+   "site": "https://www.chinookballard.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "Not yet checked: the site would not load on 11/29",
+   "unreachable": true,
+   "reason": "chinookballard.com (Nordic Tower, 1446 NW 53rd St) would not load on 11/29",
+   "audit_C": "tried 11/29: chinookballard.com robots unreachable, proxy refused"
+  },
+  "Arrive Belay & Arrive Noba": {
+   "site": "https://www.belayballard.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Leasing Specials Available!",
+   "page_text": "Leasing Specials Available! (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "carried from the page; not personally reread"
+  },
+  "Koi": {
+   "site": "https://www.koiseattle.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Make Room for More Holiday Cheer, Enjoy Free Rent Through Year End.* select move in timelines may apply",
+   "page_text": "Make Room for More Holiday Cheer, Enjoy Free Rent Through Year End. (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29"
+  },
+  "Lillehammer Apartments": {
+   "site": "https://www.lillehammerballard.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "One Month Free! On select homes. Offers vary by floorplan.",
+   "page_text": "One Month Free! On select homes. Offers vary by floorplan. (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "carried from the page; not personally reread"
+  },
+  "Contour": {
+   "site": "https://www.contourseattle.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "LIMITED-TIME OFFER: GET UP TO 4 WEEKS FREE ON VACANT HOMES! Also: Up to 8 Weeks FREE on select homes.",
+   "page_text": "LIMITED TIME OFFER: GET UP TO 4 WEEKS FREE ON VACANT HOMES! Another banner says up to 8 weeks free on select homes. (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29"
+  },
+  "Lanterman Apartments": {
+   "site": "https://www.lantermanapts.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Enjoy up to 6 weeks free + additional Look & Lease Specials! Restrictions apply, ask for details. Offers vary by floorplan.",
+   "page_text": "Enjoy up to 6 weeks free plus additional Look and Lease Specials! (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29"
+  },
+  "Parla": {
+   "site": "https://www.parlaapts.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "audit_C": "personally reread on its website 11/29 (home and specials page, no offer)"
+  }
+ }
+}

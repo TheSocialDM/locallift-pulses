@@ -1,0 +1,204 @@
+{
+ "rivals": {
+  "Lake Pleasant Village": {
+   "site": "https://www.lakepleasantvillage.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "No offer text on the homepage (affordable housing program, income restrictions)",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": true
+  },
+  "Grandstone at Sunrise": {
+   "site": "https://www.grandstonesunrise.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "carried from the page; not personally reread: Up to 4 weeks free on select apartment homes! Restrictions apply (website, 11/29)",
+   "page_text": "Up to 4 weeks free on select apartment homes! Restrictions apply (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": false
+  },
+  "Laguna at Arrowhead Ranch": {
+   "site": "https://www.lagunaapartmentsglendale.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Limited Time Leasing Special. Move in by 11/30 for $499 on select homes! Covers deposit, admin fee and November base rent. 12-mo lease required.",
+   "page_text": "Limited Time Leasing Special: move in by 11/30 for $499 on select homes, covering deposit, admin fee and November base rent; 12 month lease required (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": true
+  },
+  "Christopher Todd Communities On Happy Valley": {
+   "site": "https://www.christophertodd.com/community/christopher-todd-communities-on-happy-valley/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Up to 8 weeks free!* Restrictions apply",
+   "page_text": "Up to 8 weeks free! Restrictions apply (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": true
+  },
+  "Haven Townhomes at P83": {
+   "site": "https://www.haventownhomesatp83.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Lease today and receive HALF OFF base rent through February 2027! Minimum lease term applies.",
+   "page_text": "Lease today and receive half off base rent through February 2027! Minimum lease term applies (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": true
+  },
+  "Haven at Arrowhead": {
+   "site": "https://www.havenatarrowhead.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "carried from the page; not personally reread: Move now and enjoy half off base rent through February 2027! (website, 11/29)",
+   "page_text": "Move now and enjoy half off base rent through February 2027! (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": false
+  },
+  "Villa Vita": {
+   "site": "https://www.mark-taylor.com/apartments/az/peoria/villa-vita/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "carried from the page; not personally reread: Up to 4 weeks free on select apartment homes! Restrictions apply (website, 11/29)",
+   "page_text": "Up to 4 weeks free on select apartment homes! Restrictions apply (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": false
+  },
+  "Youngtown Flats": {
+   "site": "https://www.youngtownflatsapts.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "carried from the page; not personally reread: Limited time only! 1 Month FREE plus waived app and admin fee when you look and lease! (website, 11/29)",
+   "page_text": "Limited time only! 1 Month FREE plus waived app and admin fee when you look and lease! (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": false
+  },
+  "The Barton": {
+   "site": "https://www.thebartonaz.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Limited-Time Offer: Up to 6 Weeks Free on Select Units! Conditions Apply. $200 Off First Month's Rent",
+   "page_text": "Limited Time Offer: Up to 6 Weeks Free on Select Units! Conditions Apply. Also $200 off the first month (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": true
+  },
+  "La Borgata": {
+   "site": "https://www.laborgataapartments.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "8 Weeks Free on Select Homes!",
+   "page_text": "8 Weeks Free on Select Homes! (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": true
+  },
+  "Town Surprise": {
+   "site": "https://www.townsurprise.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "No offer text on the homepage",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": true
+  },
+  "Vistoria On Greenway": {
+   "site": "https://www.vistoriaongreenway.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "carried from the page; not personally reread: Ask our leasing team how to get TWO MONTHS RENT FREE! Ask about look and lease specials (website, 11/29)",
+   "page_text": "Ask our leasing team how to get TWO MONTHS RENT FREE! Ask about look and lease specials (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": false
+  },
+  "Eagle Ridge Apartments": {
+   "site": "https://eagleridgeaz.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "carried from the page; not personally reread: $250 off monthly rent for up to three months for new residents. Restrictions apply (website, 11/29)",
+   "page_text": "$250 off monthly rent for up to three months for new residents. Restrictions apply (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": false
+  },
+  "The Montgomery at Rancho Mercado": {
+   "site": "https://www.mark-taylor.com/apartments/az/surprise/montgomery-at-rancho-mercado/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Up to 12 weeks free on select floor plans!* Restrictions apply",
+   "page_text": "Up to 12 weeks free on select floor plans! Restrictions apply (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": true
+  },
+  "Broadway North At Mason Ranch": {
+   "site": "https://livebh.com/apartments/broadway-north-at-mason-ranch/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "carried from the page; not personally reread: Up to two months free on select units. Restrictions apply (website, 11/29)",
+   "page_text": "Up to two months free on select units. Restrictions apply (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": false
+  },
+  "Vistoria At Marley Park": {
+   "site": "https://www.vistoriaatmarleypark.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "carried from the page; not personally reread: TWO MONTHS FREE on select 2 bedroom homes and ONE MONTH FREE on select 1 bedroom homes! (website, 11/29)",
+   "page_text": "TWO MONTHS FREE on select 2 bedroom homes and ONE MONTH FREE on select 1 bedroom homes! (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": false
+  },
+  "Avilla Meadows": {
+   "site": "https://www.avillameadows.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "carried from the page; not personally reread: Limited Time Only: up to 10 Weeks Free on select homes. Restrictions apply (website, 11/29)",
+   "page_text": "Limited Time Only: up to 10 Weeks Free on select homes. Restrictions apply (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": false
+  },
+  "Abode At Litchfield Park": {
+   "site": "https://www.abodeatlitchfieldpark.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "carried from the page; not personally reread: Up to 6 WEEKS FREE base rent on select homes! (website, 11/29)",
+   "page_text": "Up to 6 WEEKS FREE base rent on select homes! (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": false
+  },
+  "Villas Litchfield Park": {
+   "site": "https://www.VillasLitchfieldParkLiving.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "carried from the page; not personally reread: Reduced rates on select units for a limited time, no amount stated (website, 11/29)",
+   "page_text": "Reduced rates on select units for a limited time, no amount stated (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": false
+  },
+  "Tavalo Cotton Lane": {
+   "site": "https://www.mark-taylor.com/apartments/az/glendale/tavalo-cotton-lane/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Up-to 10 weeks free on all floor plans, enjoy $650 move-in credit! Restrictions apply",
+   "page_text": "Up to 10 weeks free on all floor plans, enjoy $650 move in credit! Restrictions apply (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": true
+  }
+ }
+}

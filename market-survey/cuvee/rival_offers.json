@@ -1,0 +1,104 @@
+{
+ "rivals": {
+  "Summerly at Zanjero": {
+   "site": "https://www.mark-taylor.com/apartments/az/glendale/summerly-at-zanjero/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Up to 10 weeks free on select homes!* Restrictions apply",
+   "page_text": "Up to 10 weeks free on select homes. Restrictions apply (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": true
+  },
+  "Broadstone Westgate": {
+   "site": "https://www.broadstonewestgate.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Read 11/29: homepage and floor plans show no offer in page text (likely a script popup); page wording carried: Move in by November 30 and receive up to 12 weeks free plus up to $1000 off your move in (website, 11/29)",
+   "page_text": "Move in by November 30 and receive up to 12 weeks free plus up to $1000 off your move in (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": false
+  },
+  "Glen 91": {
+   "site": "https://www.glen91.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Get 12 weeks FREE on 1-Bedrooms or 10 weeks FREE on 2-Bedrooms for a limited time! Look & lease today and we will waive your App & Admin fees.",
+   "page_text": "Look and lease: 12 weeks free on 1 bedrooms or 10 weeks free on 2 bedrooms, with app and admin fees waived (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": true
+  },
+  "Alexan Park West": {
+   "site": "https://alexanparkwest.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Up to 10 weeks free on select apartment homes!* Waived app and admin fees on 48-hour look and lease!*",
+   "page_text": "Up to 10 weeks free on select apartment homes; app and admin fees waived on a 48 hour look and lease (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": true
+  },
+  "Springs At Westgate": {
+   "site": "https://www.springsapartments.com/apartments/az/glendale/springs-at-westgate",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Up To 10 Weeks Free! Get up to 8 weeks free when you apply by 12/11! Move in within 7 days of applying and get an additional 2 weeks free!",
+   "page_text": "Up to 10 weeks free: up to 8 weeks free when you apply by 12/11, plus 2 more weeks free if you move in within 7 days of applying (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": true
+  },
+  "Prose Desert River": {
+   "site": "https://www.prosedesertriver.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Read 11/29: homepage and floor plans show no offer in page text (likely a script popup); page wording carried: Up to 12 weeks free base rent (website, 11/29)",
+   "page_text": "Up to 12 weeks free base rent (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": false
+  },
+  "Agave Ranch": {
+   "site": "https://www.liveatagaveranch.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Site returned an error on 11/29; page wording carried: Up to 12 weeks free rent on select homes with a 15 to 18 month lease (website, 11/29)",
+   "page_text": "Up to 12 weeks free rent on select homes with a 15 to 18 month lease (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": false
+  },
+  "Acero at the Stadium": {
+   "site": "",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "Not yet checked: its web address now shows a parked page (11/29)",
+   "unreachable": true,
+   "reason": "Its web address shows a parked page and no other official site was found (11/29)",
+   "personally_read": false
+  },
+  "Cardinal 95": {
+   "site": "https://www.cardinal95.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "carried from the page; not personally reread: Up to 8 weeks free base rent on select homes; 12 month minimum lease (website, 11/29)",
+   "page_text": "Up to 8 weeks free base rent on select homes; 12 month minimum lease (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": false
+  },
+  "Copper Falls": {
+   "site": "https://www.copperfallsapts.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Reduced RENTS + 10 - 12 Weeks FREE On Select Units!!",
+   "page_text": "Reduced rents plus 10 to 12 weeks free on select units (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "personally_read": true
+  }
+ }
+}
