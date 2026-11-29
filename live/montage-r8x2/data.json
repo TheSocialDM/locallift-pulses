@@ -1,15 +1,15 @@
 {
  "property": "Montage",
  "city": "Tigard, Oregon",
- "updated": "2026-11-28T05:54:00-07:00",
- "updatedLabel": "Nov 28, 5:54 am Phoenix time",
+ "updated": "2026-11-29T05:55:00-07:00",
+ "updatedLabel": "Nov 29, 5:55 am Phoenix time",
  "feed": [
   {
    "src": "Rival watch · their own sites",
    "date": "Nov 28",
    "tone": "info",
    "title": "Mercato Grove now posts a special",
-   "body": "Read today on mercatogrove.com: up to 6 weeks free base rent plus one welcome perk (6 months free garage parking, a $1,000 move in credit, or 6 months free storage and bike parking plus a $300 gift card). On greystar.com their 1 bedrooms now start at $1,985 and 2 bedrooms at $3,255. Ours start at $1,795 and $2,150.",
+   "body": "Read on mercatogrove.com: up to 6 weeks free base rent plus one welcome perk (6 months free garage parking, a $1,000 move in credit, or 6 months free storage and bike parking plus a $300 gift card). On greystar.com their 1 bedrooms now start at $1,985 and 2 bedrooms at $3,255. Ours start at $1,795 and $2,150.",
    "action": "If Mercato comes up, ask which perk they were offered, then lead with our lower rents and 2 months free plus $1,000 on select 2 bedrooms through Nov 30."
   },
   {
@@ -167,12 +167,12 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Nov 28"
+  "through": "Nov 29"
  },
  "shortLink": "moveinlocal.com/review/montage",
  "talk": {
-  "checked": "Nov 28",
-  "checkedIso": "2026-11-28",
+  "checked": "Nov 29",
+  "checkedIso": "2026-11-29",
   "offer": "Select 2 bedrooms: 2 months free plus a $1,000 Look & Lease bonus, through Nov 30.",
   "prices": [
    [
@@ -232,8 +232,8 @@
   ]
  },
  "compete": {
-  "checked": "Nov 28",
-  "checkedIso": "2026-11-28",
+  "checked": "Nov 29",
+  "checkedIso": "2026-11-29",
   "items": [
    {
     "name": "The Overland",
@@ -302,8 +302,8 @@
     "basis": "Their prices: lowest base rent on their own site (1 bed shown for a 12 month lease; studio and 2 bed term not shown). Other fees apply on top.",
     "url": "https://www.livetheoverland.com/floorplans",
     "feesChecked": "Nov 23",
-    "checked": "Nov 28",
-    "checkedIso": "2026-11-28"
+    "checked": "Nov 29",
+    "checkedIso": "2026-11-29"
    },
    {
     "name": "The Steward",
@@ -368,8 +368,8 @@
     "basis": "Their prices: lowest base rent listed. Lease term not shown.",
     "url": "https://bethesteward.com/floorplans/",
     "feesChecked": "Nov 16",
-    "checked": "Nov 28",
-    "checkedIso": "2026-11-28"
+    "checked": "Nov 29",
+    "checkedIso": "2026-11-29"
    },
    {
     "name": "Mercato Grove",
@@ -434,8 +434,8 @@
     "basis": "Their prices: lowest base rent for a 12 month lease on greystar.com (base rent and total match on that listing). Their special: mercatogrove.com homepage.",
     "url": "https://www.greystar.com/mercato-grove-apartments-lake-oswego-or/p_17860",
     "feesChecked": "Nov 23",
-    "checked": "Nov 28",
-    "checkedIso": "2026-11-28"
+    "checked": "Nov 29",
+    "checkedIso": "2026-11-29"
    }
   ],
   "us": {
@@ -737,7 +737,7 @@
     ],
     "h": "Use these on every tour",
     "b": "Pool and spa, sky lounge, golf simulator game room, dog park and indoor pet spa, guest suite, private garages with direct hallway access, and EV charging. Deposit is $400 vs $500 at The Overland and Mercato Grove. Pet rent is $35 a month vs $50 at The Overland and $55 at Mercato Grove, with no pet fee and up to 3 pets.",
-    "src": "Montage and rival websites · checked 11/28",
+    "src": "Montage and rival websites · checked 11/29",
     "cmp": {
      "cols": [
       "Montage",
@@ -780,7 +780,7 @@
     ],
     "h": "Your 2 months free ends Nov 30",
     "b": "Montage: select 2 bedrooms get 2 months free plus a $1,000 Look and Lease bonus. The Overland: up to 6 weeks free. The Steward: free rent on qualifying new leases, amount not posted. Mercato Grove: up to 6 weeks free plus one welcome perk.",
-    "src": "Each community’s website · checked 11/28",
+    "src": "Each community’s website · checked 11/29",
     "list": [
      [
       "Montage",
@@ -824,7 +824,7 @@
     ],
     "h": "2 rivals list lower starting rents",
     "t": "rivals",
-    "src": "Each community’s website · checked 11/28"
+    "src": "Each community’s website · checked 11/29"
    },
    {
     "lab": "GOOGLE LISTING LEADS",
@@ -881,7 +881,7 @@
     "k": "edge",
     "q": "Where do we stand out against rivals?",
     "a": "From the Montage website: pool and spa, sky lounge, golf simulator game room, dog park and indoor pet spa, guest suite, private garages with direct hallway access, and EV charging.<ul><li>Deposit: $400 vs $500 at The Overland and Mercato Grove (The Steward is also $400).</li><li>Pet rent: $35 a month vs $50 at The Overland and $55 at Mercato Grove, with no pet fee and up to 3 pets.</li><li>Google rating: 4.7, the highest of the 4.</li></ul>",
-    "s": "Montage and rival websites · checked 11/28, Google scan 11/20"
+    "s": "Montage and rival websites · checked 11/29, Google scan 11/20"
    },
    {
     "k": "ops",
@@ -893,13 +893,13 @@
     "k": "why",
     "q": "Why are tours not signing?",
     "a": "We cannot see each person’s reason, but here is what they see when they compare you:<ul><li>The Overland lists 1 beds from $1,466. Montage 1 beds start at $1,795, below The Steward ($1,949) and Mercato Grove ($1,985).</li><li>The Overland adds up to 6 weeks free on select homes. Your 2 months free is on select 2 bedrooms only.</li><li>The Steward lists 2 beds from $1,899 vs your $2,150.</li></ul>What wins them back: the 2 months free plus $1,000 Look and Lease on 2 beds (ends Nov 30), the $400 deposit, $35 pet rent and the 4.7 rating.",
-    "s": "Each community’s website · checked 11/28"
+    "s": "Each community’s website · checked 11/29"
    },
    {
     "k": "specials",
     "q": "What specials are rivals running?",
     "a": "The Overland: up to 6 weeks free. The Steward: free rent on qualifying new leases, amount not posted. Mercato Grove: up to 6 weeks free plus one welcome perk. Montage: select 2 bedrooms get 2 months free plus a $1,000 Look and Lease bonus, ending Nov 30.",
-    "s": "Each community’s website · checked 11/28"
+    "s": "Each community’s website · checked 11/29"
    },
    {
     "k": "src",
@@ -911,13 +911,13 @@
     "k": "rivals",
     "q": "Who are we up against?",
     "a": "The Overland (1 beds from $1,466, up to 6 weeks free), The Steward (from $1,949, free rent on qualifying new leases) and Mercato Grove (from $1,985, up to 6 weeks free plus one welcome perk). Montage 1 beds start at $1,795.",
-    "s": "Each community’s website · checked 11/28"
+    "s": "Each community’s website · checked 11/29"
    },
    {
     "k": "price",
     "q": "Are we priced right?",
     "a": "1 bed from: Montage $1,795, The Overland $1,466, The Steward $1,949, Mercato Grove $1,985.<br>2 bed from: Montage $2,150, The Overland $1,997, The Steward $1,899, Mercato Grove $3,255.<br>Your $400 deposit and $35 pet rent are both lower than The Overland and Mercato Grove. The Steward also asks a $400 deposit. Montage's lease term is not posted, so confirm the term with the office before quoting a difference.",
-    "s": "Each community’s website · checked 11/28"
+    "s": "Each community’s website · checked 11/29"
    },
    {
     "k": "gbp",
@@ -939,8 +939,8 @@
    }
   ],
   "line": "Leads in 4 weeks: Google search 24, direct 13, Google Ads 10.",
-  "briefSrc": "Websites checked 11/27 · leads Oct 26 to Nov 22",
-  "checked": "Nov 28",
-  "checkedIso": "2026-11-28"
+  "briefSrc": "Websites checked 11/29 · leads Oct 26 to Nov 22",
+  "checked": "Nov 29",
+  "checkedIso": "2026-11-29"
  }
 }
