@@ -433,7 +433,7 @@ BKEYS.forEach(b=>{const t=BT[b],d=BB[b];
 })();
 // pace
 const pr=[...OV].sort(bypace);
-{const w=pw(me);id("paceL").innerHTML=`${SH} <b>${w.toFixed(1)}</b> a week vs a rival average of <b>${avg(comps.map(pw)).toFixed(1)}</b>, counted the same way. Per 100 homes: <b>${(w/me[5]*100).toFixed(2)}</b> vs <b>${P100.toFixed(2)}</b>. Decibel on 12th&#x27;s figure rests on ${WK[ME].reduce((s,x)=>s+x,0)} ${WK[ME].reduce((s,x)=>s+x,0)===1?"lease":"leases"}, so weeks to lease is not estimated for it.`;}
+{const w=pw(me);id("paceL").innerHTML=`${SH} signs <b>${w.toFixed(1)}</b> leases a week vs a rival average of <b>${avg(comps.map(pw)).toFixed(1)}</b>, counted the same way. Per 100 homes: <b>${(w/me[5]*100).toFixed(2)}</b> vs <b>${P100.toFixed(2)}</b>. Decibel on 12th&#x27;s figure rests on ${WK[ME].reduce((s,x)=>s+x,0)} ${WK[ME].reduce((s,x)=>s+x,0)===1?"lease":"leases"}, so weeks to lease is not estimated for it.`;}
 id("paceT").innerHTML=`<thead><tr><th class="l">#</th><th class="l">Property</th>${WKL.map(w=>`<th>${w}</th>`).join("")}<th>Leases per Week</th><th>Available Units</th></tr></thead><tbody>${pr.map((r,i)=>`<tr class="${r[0]===ME?"me":""}"><td class="l"><span class="rank">${i+1}</span></td><td class="n">${nm(r[0])}</td>${WK[r[0]].map(v=>`<td>${v||"·"}</td>`).join("")}<td>${pw(r).toFixed(1)}</td><td>${r[8]}</td></tr>`).join("")}</tbody>`;
 
 // specials + fees
