@@ -1,15 +1,5 @@
 {
  "rivals": {
-  "Lake Pleasant Village": {
-   "site": "https://www.lakepleasantvillage.com/",
-   "read": "2026-11-29",
-   "offer_on_site": false,
-   "offer": "No offer text on the homepage (affordable housing program, income restrictions)",
-   "page_text": "No offer shown on its website (website, 11/29)",
-   "unreachable": false,
-   "reason": "",
-   "personally_read": true
-  },
   "Grandstone at Sunrise": {
    "site": "https://www.grandstonesunrise.com/",
    "read": "2026-11-29",

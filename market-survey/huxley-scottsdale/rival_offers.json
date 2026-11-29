@@ -1,0 +1,184 @@
+{
+ "rivals": {
+  "The Aston Scottsdale": {
+   "site": "https://astonnorthscottsdale.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "No offer on its home page",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "reread_by_auditor_E": true
+  },
+  "The Core Scottsdale": {
+   "site": "https://www.corescottsdaleapartments.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Enjoy Reduced 2 Bedroom Rates + 50% Off Your First 3 Months! Restrictions apply.",
+   "page_text": "Enjoy Reduced 2 Bedroom Rates + 50% Off Your First 3 Months! Restrictions apply. (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "reread_by_auditor_E": true
+  },
+  "Vitri": {
+   "site": "https://www.vitriapartments.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Get Up To 6 Weeks FREE! *Restrictions Apply.",
+   "page_text": "Get Up To 6 Weeks FREE! Restrictions Apply. (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "reread_by_auditor_E": true
+  },
+  "Broadstone Scottsdale Quarter": {
+   "site": "https://www.broadstonescottsdalequarter.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Get Up to 8 WEEKS FREE RENT on select apartments! Book a tour now! T&Cs Apply",
+   "page_text": "Get Up to 8 WEEKS FREE RENT on select apartments! (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "reread_by_auditor_E": true
+  },
+  "Scottsdale Grand": {
+   "site": "https://www.livescottsdalegrand.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Limited Time Special! Up to 10 Weeks FREE [carried from page, not re-read by auditor E]",
+   "page_text": "Limited Time Special! Up to 10 Weeks FREE (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "reread_by_auditor_E": false
+  },
+  "The District at Scottsdale": {
+   "site": "https://www.thedistrictatscottsdaleapartments.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "No offer shown on its website [carried from page, not re-read by auditor E]",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "reread_by_auditor_E": false
+  },
+  "IMT North Scottsdale": {
+   "site": "https://imtresidential.com/properties/imt-north-scottsdale/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "LOOK & LEASE: Receive 6 weeks free rent when you apply within 24 hours of your tour.* Offer expires on 11/30/26. 12-month minimum lease term applies.",
+   "page_text": "Look and Lease: 6 weeks free rent when you apply within 24 hours of your tour; 12 month minimum lease; offer expires 11/30/26 (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "reread_by_auditor_E": true
+  },
+  "Soltra Kierland": {
+   "site": "https://soltrakierland.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Up to 2 months Free Base Rent on Select Units! Min lease term applies. [carried from page, not re-read by auditor E]",
+   "page_text": "Up to 2 months Free Base Rent on Select Units! Min lease term applies. (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "reread_by_auditor_E": false
+  },
+  "The Quincy at Kierland": {
+   "site": "https://www.thequincyatkierland.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "UP TO 10 WEEKS FREE + UP FRONT SAVINGS. Restrictions apply. Expires on December 18, 2026",
+   "page_text": "UP TO 10 WEEKS FREE + UP FRONT SAVINGS. Restrictions apply. Expires December 18, 2026. (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "reread_by_auditor_E": true
+  },
+  "Manor Scottsdale": {
+   "site": "https://www.manorscottsdaleapts.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Lease Now & Receive 10 Weeks Free Pricing Starting at $1,778 *restrictions apply",
+   "page_text": "Lease Now and Receive 10 Weeks Free. Pricing Starting at $1,778. Restrictions apply (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "reread_by_auditor_E": true
+  },
+  "Modera Kierland": {
+   "site": "https://www.moderakierland.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "No offer shown on its website [carried from page, not re-read by auditor E] (auditor E attempt failed: site returned a client error)",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "reread_by_auditor_E": false
+  },
+  "Modera Reserve": {
+   "site": "https://www.moderareserve.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Holiday Special: Up to 12 weeks free + $500! [carried from page, not re-read by auditor E]",
+   "page_text": "Holiday Special: Up to 12 weeks free + $500! (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "reread_by_auditor_E": false
+  },
+  "Residences Kierland": {
+   "site": "https://www.residenceskierland.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Up to 8 Weeks Free! LIMITED TIME OFFER! [carried from page, not re-read by auditor E]",
+   "page_text": "Up to 8 Weeks Free! LIMITED TIME OFFER! (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "reread_by_auditor_E": false
+  },
+  "The Halsten at Chauncey Lane": {
+   "site": "https://thehalsten.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Up to 8 weeks free on select homes! Restrictions apply [carried from page, not re-read by auditor E]",
+   "page_text": "Up to 8 weeks free on select homes! Restrictions apply (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "reread_by_auditor_E": false
+  },
+  "The View at Cascade": {
+   "site": "https://www.theviewatcascade.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "6 to 8 weeks free on select units. Contact for details [carried from page, not re-read by auditor E]",
+   "page_text": "6 to 8 weeks free on select units. Contact for details (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "reread_by_auditor_E": false
+  },
+  "Maxwell on 66th": {
+   "site": "https://www.maxwellon66.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "No offer shown on its website [carried from page, not re-read by auditor E]",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "reread_by_auditor_E": false
+  },
+  "Sunela": {
+   "site": "https://livesunela.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "No offer on its home page",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "reread_by_auditor_E": true
+  },
+  "Azur": {
+   "site": "https://azurcitynorth.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "No offer on its home page; only a pet policy popup",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": "",
+   "reread_by_auditor_E": true
+  }
+ }
+}

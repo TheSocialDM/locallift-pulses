@@ -1,0 +1,184 @@
+{
+ "rivals": {
+  "The Halsten at Chauncey Lane": {
+   "site": "https://www.mark-taylor.com/apartments/az/scottsdale/the-halsten/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Up to 8 weeks free on select homes!* Restrictions apply",
+   "page_text": "Up to 8 weeks free on select homes! Restrictions apply (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Desert Club": {
+   "site": "https://www.desertclubapartments.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "No offer shown",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "San Milan": {
+   "site": "https://www.mark-taylor.com/apartments/az/phoenix/san-milan/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Up to 8 weeks free on select homes!* Two-bedrooms starting at $2,145!* Restrictions apply",
+   "page_text": "Up to 8 weeks free on select homes! Two bedrooms starting at $2,145! Restrictions apply (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Slate Scottsdale": {
+   "site": "https://www.slatescottsdaleapartments.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "Rates starting at $1,395! (price banner, no concession stated)",
+   "page_text": "Rates starting at $1,395! No special stated (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Ninety Degrees": {
+   "site": "https://www.90degreesapartments.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "SPECIALS label with no offer text",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Maxwell on 66th": {
+   "site": "https://maxwellon66.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "No offer shown",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Avion on Legacy": {
+   "site": "https://www.aviononlegacy.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Black Friday Savings Are Here with Limited Time Pricing! When you Lease within 48-hours of touring. Available on select apartments. Contact Leasing Team for details.",
+   "page_text": "Black Friday Savings Are Here with Limited Time Pricing! When you lease within 48 hours of touring, on select apartments; no amount stated (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "One North Scottsdale": {
+   "site": "https://www.onenorthscottsdale.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "Not yet checked: its website could not be read on 11/29",
+   "unreachable": true,
+   "reason": "Site robots.txt could not be read on 11/29 (fetch refused on home and floor plans pages); page shows Not yet checked"
+  },
+  "GlenEagles": {
+   "site": "https://www.liveatgleneagles.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Limited Time Leasing Special: Up To 6 Weeks Free Base Rent On Select 1 & 3 Bedroom Homes!* Other costs & fees excluded. Minimum lease term required.",
+   "page_text": "Limited Time Leasing Special: Up To 6 Weeks Free Base Rent On Select 1 and 3 Bedroom Homes! Other costs and fees excluded; minimum lease term required (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Scottsdale Grand": {
+   "site": "https://www.livescottsdalegrand.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Limited Time Special! Up to 10 Weeks FREE | Limited-Time Special",
+   "page_text": "Limited Time Special! Up to 10 Weeks FREE (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "IMT North Scottsdale": {
+   "site": "https://imtresidential.com/properties/imt-north-scottsdale/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "LOOK & LEASE: Receive 6 weeks free rent when you apply within 24 hours of your tour.* Offer expires on 11/30/26.",
+   "page_text": "Look and Lease: 6 weeks free rent when you apply within 24 hours of your tour; offer ends 11/30 (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "The Nines at Kierland": {
+   "site": "https://www.liveatthenines.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "No offer shown",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "The District at Scottsdale": {
+   "site": "https://www.thedistrictatscottsdaleapartments.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "No offer shown",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Camden Foothills": {
+   "site": "https://www.camdenliving.com/apartments/scottsdale-az/camden-foothills",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "No offer shown",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "The Core Scottsdale": {
+   "site": "https://www.corescottsdaleapartments.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "Enjoy Reduced 2 Bedroom Rates + 50% Off Your First 3 Months! Restrictions apply.",
+   "page_text": "Enjoy Reduced 2 Bedroom Rates + 50% Off Your First 3 Months! Restrictions apply. (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Desert Parks Vista": {
+   "site": "https://www.desertparksvista.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "2 Weeks Free with 48-hour look and lease on select units! Additional 2 Weeks Free on select units! Restrictions Apply.",
+   "page_text": "2 Weeks Free with 48 hour look and lease on select units! Additional 2 Weeks Free on select units! Restrictions Apply. (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Sunela": {
+   "site": "https://livesunela.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "No offer shown",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "IMT Desert Ridge": {
+   "site": "https://imtresidential.com/properties/imt-desert-ridge/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "LOOK & LEASE: Receive 1 month free rent when you apply within 24 hours of your tour.* Expires 11/30/26; base rent only; 12 month minimum.",
+   "page_text": "Look and Lease: 1 month free rent when you apply within 24 hours of your tour; offer ends 11/30, 12 month minimum lease (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Montreux": {
+   "site": "https://www.rentmontreux.com/",
+   "read": "2026-11-29",
+   "offer_on_site": false,
+   "offer": "No offer shown",
+   "page_text": "No offer shown on its website (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Huxley Scottsdale": {
+   "site": "https://www.huxleyscottsdale.com/",
+   "read": "2026-11-29",
+   "offer_on_site": true,
+   "offer": "11 Weeks FREE! *Limited time offer and select terms",
+   "page_text": "Save Today! 11 Weeks FREE! Limited time offer and select terms (website, 11/29)",
+   "unreachable": false,
+   "reason": ""
+  }
+ }
+}

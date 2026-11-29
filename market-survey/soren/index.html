@@ -363,7 +363,7 @@ function check(data){
   else {cls="good";tag="In line";tip="Average asking rent is in line with rivals. See the floor plan check for each plan.";}
   return {cls,tag,tip,ar,an,apsf,da,dn,m,rA:rk(2),rN:rk(4),n:data.length};
 }
-const pct=x=>{const a=Math.abs(x*100);if(a<0.5)return "0%";const s=x>0?"+":"−";if(a>=2.5&&a<3)return s+(Math.floor(a*10)/10).toFixed(1)+"%";if(a>=3&&a<3.5)return s+a.toFixed(1)+"%";return s+a.toFixed(0)+"%"};
+const pct=x=>{const a=Math.abs(x*100);if(a<0.5)return "0%";const s=x>0?"+":"−";if(a>=2.5&&a<3)return s+Math.min(Math.round(a*10)/10,2.9).toFixed(1)+"%";if(a>=3&&a<3.5)return s+a.toFixed(1)+"%";return s+a.toFixed(0)+"%"};
 BKEYS.forEach(b=>{const t=BT[b],d=BB[b],k=check(d);
   id("checks").insertAdjacentHTML("beforeend",`<div class="chk ${k.cls}"><div class="hd"><b>${BS[b]}</b><span class="pc ${k.cls}">${k.tag}</span></div>
   <div class="rows"><span>Asking Rent</span><span>${$(k.m[2])} vs ${$(k.ar)}</span><span class="${k.da>.03?"neg":""}">${pct(k.da)}</span>
