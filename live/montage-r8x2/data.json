@@ -1,8 +1,8 @@
 {
  "property": "Montage",
  "city": "Tigard, Oregon",
- "updated": "2026-11-29T05:55:00-07:00",
- "updatedLabel": "Nov 29, 5:55 am Phoenix time",
+ "updated": "2026-11-30T05:54:00-07:00",
+ "updatedLabel": "Nov 30, 5:54 am Phoenix time",
  "feed": [
   {
    "src": "Rival watch · their own sites",
@@ -29,11 +29,11 @@
   },
   {
    "src": "MoveInLocal guide · last 7 days",
-   "date": "Nov 22 to 27",
-   "tone": "good",
-   "title": "2 visits and a Call and Tour tap",
-   "body": "2 visits to your guide: 1 on Nov 22 and 1 on Nov 23. On Nov 22 there was one Call tap and one Tour tap on the roommate 2 bedroom guide.",
-   "action": "If a roommate pair calls or books a tour this week, lead with the $2,150 2 bedroom, $1,075 each."
+   "date": "Nov 24 to 29",
+   "tone": "info",
+   "title": "No visits to your guide this week",
+   "body": "No visits to your guide from Nov 24 to 29, and no Call, Tour or Apply taps.",
+   "action": "When a roommate pair asks, lead with the $2,150 2 bedroom, $1,075 each."
   },
   {
    "src": "AI answers · weekly panel",
@@ -167,12 +167,12 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Nov 29"
+  "through": "Nov 30"
  },
  "shortLink": "moveinlocal.com/review/montage",
  "talk": {
-  "checked": "Nov 29",
-  "checkedIso": "2026-11-29",
+  "checked": "Nov 30",
+  "checkedIso": "2026-11-30",
   "offer": "Select 2 bedrooms: 2 months free plus a $1,000 Look & Lease bonus, through Nov 30.",
   "prices": [
    [
@@ -232,8 +232,8 @@
   ]
  },
  "compete": {
-  "checked": "Nov 29",
-  "checkedIso": "2026-11-29",
+  "checked": "Nov 30",
+  "checkedIso": "2026-11-30",
   "items": [
    {
     "name": "The Overland",
@@ -301,9 +301,9 @@
     ],
     "basis": "Their prices: lowest base rent on their own site (1 bed shown for a 12 month lease; studio and 2 bed term not shown). Other fees apply on top.",
     "url": "https://www.livetheoverland.com/floorplans",
-    "feesChecked": "Nov 23",
-    "checked": "Nov 29",
-    "checkedIso": "2026-11-29"
+    "feesChecked": "Nov 30",
+    "checked": "Nov 30",
+    "checkedIso": "2026-11-30"
    },
    {
     "name": "The Steward",
@@ -368,8 +368,8 @@
     "basis": "Their prices: lowest base rent listed. Lease term not shown.",
     "url": "https://bethesteward.com/floorplans/",
     "feesChecked": "Nov 16",
-    "checked": "Nov 29",
-    "checkedIso": "2026-11-29"
+    "checked": "Nov 30",
+    "checkedIso": "2026-11-30"
    },
    {
     "name": "Mercato Grove",
@@ -433,9 +433,9 @@
     ],
     "basis": "Their prices: lowest base rent for a 12 month lease on greystar.com (base rent and total match on that listing). Their special: mercatogrove.com homepage.",
     "url": "https://www.greystar.com/mercato-grove-apartments-lake-oswego-or/p_17860",
-    "feesChecked": "Nov 23",
-    "checked": "Nov 29",
-    "checkedIso": "2026-11-29"
+    "feesChecked": "Nov 30",
+    "checked": "Nov 30",
+    "checkedIso": "2026-11-30"
    }
   ],
   "us": {
@@ -578,7 +578,7 @@
    "where": "talk",
    "emoji": "🎁",
    "fx": "wig",
-   "title": "2 months free ends Nov 30",
+   "title": "2 months free ends today, Nov 30",
    "body": "On select 2 bedrooms, plus the $1,000 Look & Lease bonus. Mention it on every tour so nobody misses it.",
    "iso": "2026-11-30",
    "cta": "Open Tour mode ›",
@@ -939,8 +939,8 @@
    }
   ],
   "line": "Leads in 4 weeks: Google search 24, direct 13, Google Ads 10.",
-  "briefSrc": "Websites checked 11/29 · leads Oct 26 to Nov 22",
-  "checked": "Nov 29",
-  "checkedIso": "2026-11-29"
+  "briefSrc": "Websites checked 11/30 · leads Oct 26 to Nov 22",
+  "checked": "Nov 30",
+  "checkedIso": "2026-11-30"
  }
 }
