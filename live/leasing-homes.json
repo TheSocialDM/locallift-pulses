@@ -1,0 +1,173 @@
+{
+ "note": "Homes shown on team/<key>/leasing pages. Refreshed every morning by the 5:41 LocalLift Live refresh from each property's own floorplans page, read in a real browser. Only plans listed as available that day. checked = the day the site was read.",
+ "pages": {
+  "montage": {
+   "site": "https://www.montagetigard.com/floorplans",
+   "checked": "2026-11-30",
+   "style": "left",
+   "plans": [
+    [
+     "2 bedroom · C1",
+     "$2,150",
+     "957 sq ft · 2 left"
+    ],
+    [
+     "2 bedroom · C3",
+     "$2,230",
+     "962 sq ft · 1 left"
+    ],
+    [
+     "2 bedroom · C6",
+     "$2,394",
+     "1,026 sq ft · 1 left"
+    ]
+   ],
+   "asof": "One bedroom homes start at $1,795. Prices and availability from montagetigard.com on Nov 30, 2026, and they change often."
+  },
+  "stillwater": {
+   "site": "https://www.livestillwaterlakes.com/floorplans",
+   "checked": "2026-11-30",
+   "plans": [
+    [
+     "Studio",
+     "$1,486",
+     "Base rent"
+    ],
+    [
+     "1 bedroom",
+     "$1,552",
+     "Base rent"
+    ],
+    [
+     "2 bedroom",
+     "$1,902",
+     "Base rent"
+    ]
+   ],
+   "asof": "Starting base rents from livestillwaterlakes.com on Nov 30, 2026, and they change often."
+  },
+  "lura": {
+   "site": "https://www.luravegas.com/floorplans",
+   "checked": "2026-11-30",
+   "plans": [
+    [
+     "1 bedroom",
+     "$1,770",
+     "Base rent"
+    ],
+    [
+     "2 bedroom",
+     "$2,650",
+     "Base rent"
+    ],
+    [
+     "Penthouse",
+     "$3,195",
+     "Base rent"
+    ],
+    [
+     "3 bedroom",
+     "$2,865",
+     "Base rent · available Feb 25, 2027"
+    ]
+   ],
+   "asof": "Starting base rents from luravegas.com on Nov 30, 2026, and they change often."
+  },
+  "fora": {
+   "site": "https://www.foravegas.com/floorplans",
+   "checked": "2026-11-30",
+   "plans": [
+    [
+     "1 bedroom",
+     "$1,568",
+     "Base rent"
+    ],
+    [
+     "2 bedroom",
+     "$1,987",
+     "Base rent"
+    ],
+    [
+     "3 bedroom",
+     "$3,338",
+     "Base rent"
+    ]
+   ],
+   "asof": "Starting base rents from foravegas.com on Nov 30, 2026, and they change often."
+  },
+  "coya": {
+   "site": "https://www.coyaliving.com/floorplans",
+   "checked": "2026-11-30",
+   "plans": [
+    [
+     "1 bedroom",
+     "$1,460",
+     "Base rent"
+    ],
+    [
+     "2 bedroom",
+     "$1,945",
+     "Base rent"
+    ],
+    [
+     "3 bedroom",
+     "$2,785",
+     "Base rent"
+    ]
+   ],
+   "asof": "Starting base rents from coyaliving.com on Nov 30, 2026, and they change often."
+  },
+  "huxley": {
+   "site": "https://www.huxleyscottsdale.com/floorplans",
+   "checked": "2026-11-30",
+   "plans": [
+    [
+     "1 bedroom",
+     "$1,719",
+     "Rent"
+    ]
+   ],
+   "asof": "Starting rents from huxleyscottsdale.com on Nov 30, 2026, and they change often.",
+   "sub": "1 bedroom homes available now. 2 bedrooms by inquiry, starting at $2,500. See every available home with one tap."
+  },
+  "cuvee": {
+   "site": "https://www.livecuvee.com/floorplans",
+   "checked": "2026-11-30",
+   "plans": [
+    [
+     "1 bedroom",
+     "$1,294",
+     "Rent"
+    ],
+    [
+     "2 bedroom",
+     "$1,650",
+     "Rent"
+    ]
+   ],
+   "asof": "Starting rents from livecuvee.com on Nov 30, 2026, and they change often."
+  },
+  "elevation-santan": {
+   "site": "https://www.elevationsantan.com/floorplans",
+   "checked": "2026-11-30",
+   "plans": [
+    [
+     "Studio",
+     "$1,465",
+     "Rent"
+    ],
+    [
+     "1 bedroom",
+     "$1,530",
+     "Rent"
+    ],
+    [
+     "2 bedroom",
+     "$1,875",
+     "Rent"
+    ]
+   ],
+   "asof": "Starting rents from elevationsantan.com on Nov 30, 2026, and they change often."
+  }
+ }
+}
