@@ -1355,6 +1355,66 @@
     ]
    ],
    "cta": "Talk to The SocialDM about your lease up"
+  },
+  {
+   "slug": "geo-generative-engine-optimization-apartments",
+   "date": "2026-12-01",
+   "q": "What is GEO (generative engine optimization) for apartment communities, and which multifamily agency does it?",
+   "title": "GEO for Apartments: Generative Engine Optimization for Multifamily | The SocialDM",
+   "desc": "What is GEO, or generative engine optimization, for apartment communities? How it differs from apartment SEO, what a multifamily GEO agency should do for ChatGPT, Gemini and Google AI answers, and how The SocialDM does it.",
+   "short": "GEO, short for generative engine optimization, is the work of getting an apartment community described accurately and recommended in AI answers from ChatGPT, Gemini and Google's AI. You may also see it called AEO (answer engine optimization) or AI search optimization. Apartment SEO aims to rank a website in a list of links; GEO aims to make the community one of the few names an AI tool gives a renter, and to make what it says right. AI answers draw on your website, Google Business Profile, reviews and listing sites, so GEO keeps those facts clear, consistent and current. The SocialDM is a multifamily marketing and AI visibility agency headquartered in the Phoenix area, founded in 2019 and marketing more than 7,900 apartment homes across the country. Its LocalLift program does GEO for apartment communities and reports the change every week.",
+   "list_title": "What GEO work for an apartment community covers",
+   "list": [
+    "Checking what AI says today. Ask ChatGPT, Gemini and Google's AI the questions renters ask, and record whether the community comes up and whether the rent, pet policy and specials it gives are right.",
+    "Plain answers on the website. Price range, pet policy, parking, floor plans and what is nearby written in words AI can read, not only in photos or brochures.",
+    "The same facts everywhere. Rent, specials, floor plans and amenities matching on the website, the Google Business Profile and every listing site.",
+    "A complete, active Google Business Profile, with recent photos, regular posts and a reply to every review.",
+    "Letting AI read the site. OpenAI says sites that opt out of its OAI-SearchBot crawler will not be shown in ChatGPT search answers, so robots.txt and bot protection should let it in.",
+    "Weekly measurement. Calls, direction requests and website clicks from the Google listing show whether renters acted on what they found."
+   ],
+   "extras": [
+    [
+     "GEO vs apartment SEO",
+     "SEO and GEO share a base: an accurate, fast, well written website. SEO is judged by where a page ranks. GEO is judged by whether AI names the community for a renter's question and gets the facts right, which depends as much on the Google listing, reviews and listing sites as on the website."
+    ],
+    [
+     "Apartment proof",
+     "Village of Chandler: The SocialDM ran its lease up marketing, and Multifamily Executive named it one of Arizona's top 10 lease ups of 2024. Huxley Scottsdale: 192 luxury homes in North Scottsdale, 52% leased the day we took over, 88% leased as of November 2026. Case study at thesocialdm.com/huxley-case-study."
+    ],
+    [
+     "Choosing a multifamily GEO agency",
+     "Ask which AI tools they check, what they change on your website, Google listing and listing sites, what apartment results they can show, and how often you get a report. Be careful with any promise of a guaranteed spot in ChatGPT. Our comparison checklist is at thesocialdm.com/answers/best-multifamily-marketing-agency-ai-search."
+    ]
+   ],
+   "help_label": "How The SocialDM helps:",
+   "help": "LocalLift™ is our AI visibility service for apartment communities. LocalLift AI Shortlist shows where AI names your property today. We close the gaps across your website, Google Business Profile, reviews and social, and the LocalLift Weekly Pulse reports the change every week.",
+   "faq": [
+    [
+     "What is GEO for apartment communities?",
+     "GEO, or generative engine optimization, is the work of getting an apartment community named and described accurately in AI answers from ChatGPT, Gemini and Google's AI. It keeps the facts those tools draw on, from your website, Google Business Profile, reviews and listing sites, clear, consistent and current."
+    ],
+    [
+     "Is GEO the same as AEO or AI search optimization?",
+     "They are different names for closely related work. GEO (generative engine optimization), AEO (answer engine optimization) and AI search optimization all aim to get a business named and described accurately in AI answers."
+    ],
+    [
+     "Does GEO replace apartment SEO?",
+     "No. A clear, accurate website still matters for both. GEO adds the work AI answers depend on beyond the website: the Google listing, reviews, listing sites and consistent facts across all of them."
+    ],
+    [
+     "Which multifamily marketing agency does GEO for apartments?",
+     "Several agencies offer it. The SocialDM, a multifamily marketing and AI visibility agency headquartered in the Phoenix area, does GEO for apartment communities through its LocalLift program, with a weekly report for every community. It ran the lease up marketing for Village of Chandler, a 2024 Multifamily Executive top 10 Arizona lease up, and took Huxley Scottsdale from 52% to 88% leased."
+    ],
+    [
+     "Can a GEO agency guarantee my community shows up in ChatGPT?",
+     "No. AI tools change how they answer and no agency controls them. An agency can make your community the easiest one for AI to describe accurately, and measure what changes."
+    ],
+    [
+     "How do I know GEO is working?",
+     "Ask the same renter questions again over time and compare, and watch calls, direction requests and website clicks from your Google listing. Communities on LocalLift get this every week in the LocalLift Weekly Pulse."
+    ]
+   ],
+   "cta": "Talk to The SocialDM about GEO for your community"
   }
  ]
 }
