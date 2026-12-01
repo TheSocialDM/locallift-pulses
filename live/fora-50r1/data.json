@@ -1,8 +1,8 @@
 {
  "property": "Fora",
  "city": "Las Vegas, Nevada",
- "updated": "2026-11-30T05:54:00-07:00",
- "updatedLabel": "Nov 30, 5:54 am Phoenix time",
+ "updated": "2026-12-01T05:54:00-07:00",
+ "updatedLabel": "Dec 1, 5:54 am Phoenix time",
  "rv": {
   "rating": "4.5",
   "count": "135",
@@ -11,7 +11,7 @@
  "feed": [
   {
    "src": "Fora website · checked today",
-   "date": "Nov 30",
+   "date": "Dec 1",
    "tone": "good",
    "title": "Today's offer: $0 rent until 2027",
    "body": "foravegas.com shows \"Move In Now and Pay $0 Rent Until 2027\" and \"Move In 2027 for 1 Month FREE Rent\". Base rents start at $1,568 for a 1 bedroom (A1, $1,738 a month total with required monthly fees; select 1 beds are already reduced and do not get the extra month free) and $1,987 for a 2 bedroom (B1, $2,157 total). The C1 three bedroom is $3,338 base rent.",
@@ -19,7 +19,7 @@
   },
   {
    "src": "Rival watch · their own sites",
-   "date": "Nov 30",
+   "date": "Dec 1",
    "tone": "info",
    "title": "Two rivals post big specials",
    "body": "The Pearl at St. Rose: no rent until 2027, restrictions apply; 1 bedrooms now from $1,350 (was $1,299). Positano: 6 weeks free on select homes plus a $250 look and lease bonus on select 2 and 3 bedrooms, move in by Dec 31. Marlowe South Las Vegas: no special posted on their listing today.",
@@ -158,12 +158,12 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Nov 30"
+  "through": "Dec 1"
  },
  "shortLink": "moveinlocal.com/review/fora",
  "talk": {
-  "checked": "Nov 30",
-  "checkedIso": "2026-11-30",
+  "checked": "Dec 1",
+  "checkedIso": "2026-12-01",
   "offer": "Black Friday Flash Sale: move in now and pay $0 rent through Dec 31, 2026, or move in during 2027 for 1 month free rent. Select 1 beds are already reduced and do not get the extra month free.",
   "prices": [
    [
@@ -184,7 +184,7 @@
  "followups": [],
  "occupancy": null,
  "snapIdeas": {
-  "month": "November",
+  "month": "December",
   "items": [
    [
     "Sky Lounge at dusk",
@@ -224,8 +224,8 @@
   ]
  },
  "compete": {
-  "checked": "Nov 30",
-  "checkedIso": "2026-11-30",
+  "checked": "Dec 1",
+  "checkedIso": "2026-12-01",
   "items": [
    {
     "name": "The Pearl at St. Rose",
@@ -296,8 +296,8 @@
     "basis": "Their prices: lowest base rent on rentthepearl.com today. Google rating: review count from the Nov 27 Pulse.",
     "url": "https://www.rentthepearl.com/floorplans",
     "feesChecked": "Nov 24",
-    "checked": "Nov 30",
-    "checkedIso": "2026-11-30"
+    "checked": "Dec 1",
+    "checkedIso": "2026-12-01"
    },
    {
     "name": "Positano",
@@ -362,8 +362,8 @@
     "basis": "Their prices: lowest base rent on ovationco.com today. Their total monthly price adds $106 in mandatory charges. Google rating: Nov 20 map scan.",
     "url": "https://ovationco.com/property/positano/apartments/",
     "feesChecked": "Nov 24",
-    "checked": "Nov 30",
-    "checkedIso": "2026-11-30"
+    "checked": "Dec 1",
+    "checkedIso": "2026-12-01"
    },
    {
     "name": "Marlowe South Las Vegas",
@@ -416,8 +416,8 @@
     "basis": "Their prices: lowest base rent on greystar.com today. Google rating: Nov 20 map scan.",
     "url": "https://www.greystar.com/properties/las-vegas-nv/marlowe-south-las-vegas/floorplans",
     "feesChecked": "Nov 24",
-    "checked": "Nov 30",
-    "checkedIso": "2026-11-30"
+    "checked": "Dec 1",
+    "checkedIso": "2026-12-01"
    }
   ],
   "us": {
@@ -798,8 +798,8 @@
    }
   ],
   "line": "Specials today: The Pearl no rent until 2027, Positano 6 weeks free on select homes.",
-  "briefSrc": "Websites checked 11/30 · Google scan Nov 20",
-  "checked": "Nov 30",
-  "checkedIso": "2026-11-30"
+  "briefSrc": "Websites checked 12/1 · Google scan Nov 20",
+  "checked": "Dec 1",
+  "checkedIso": "2026-12-01"
  }
 }
