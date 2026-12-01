@@ -31,7 +31,7 @@
    "date": "Dec 1",
    "tone": "info",
    "title": "Rival specials read today",
-   "body": "The Flats At SanTan: up to 8 weeks free on select homes, fees waived on a same day lease. SanTan by Baron: up to 8 weeks free (no garage offer shown today). Redstone at SanTan Village: their page did not load today, last read Nov 20 (up to 8 weeks free on 14 to 18 month leases). Ours: up to 10 weeks free on select homes.",
+   "body": "The Flats At SanTan: up to 8 weeks free on select homes, fees waived on a same day lease. SanTan by Baron: up to 8 weeks free (no garage offer shown today). Redstone at SanTan Village: up to 6 weeks free when you lease today (down from 8 weeks). Ours: up to 10 weeks free on select homes.",
    "action": "Ask what total monthly price and lease term they were quoted, then compare on the same terms."
   },
   {
@@ -178,8 +178,8 @@
   ]
  },
  "compete": {
-  "checked": "Nov 20",
-  "checkedIso": "2026-11-20",
+  "checked": "Dec 1",
+  "checkedIso": "2026-12-01",
   "items": [
    {
     "name": "The Flats At SanTan",
@@ -292,7 +292,7 @@
    {
     "name": "Redstone at SanTan Village",
     "where": "1.0 miles away",
-    "special": "Up to 8 weeks free on select homes on 14 to 18 month leases",
+    "special": "Lease today and receive up to 6 weeks free",
     "from": [
      [
       "$1,449",
@@ -304,11 +304,11 @@
      ]
     ],
     "fees": "Move in cost $55 (application) in market data.",
-    "tip": "They lease 4.0 a week at lower averages, with their best special tied to 14 to 18 month leases. On review sites our score is far higher (4.5 to their 2.3). Compare totals on the same term.",
+    "tip": "They lease 4.0 a week at lower averages and now post up to 6 weeks free on a same day lease (was 8 weeks). On review sites our score is far higher (4.5 to their 2.3). Compare totals on the same term.",
     "vs": [
      [
       "Special",
-      "Up to 8 weeks free, 14 to 18 month leases",
+      "Up to 6 weeks free, lease today",
       "Up to 10 weeks free",
       "us"
      ],
@@ -337,11 +337,11 @@
       "us"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Specials and fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29 (Redstone not read today).",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Specials and fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Their special from their own website Dec 1. Elevation SanTan offer and fees from its website Nov 29.",
     "url": "https://www.olympusproperty.com/apartments/az/gilbert/redstone-at-santan-village/",
     "feesChecked": "Nov 20",
-    "checked": "Nov 20",
-    "checkedIso": "2026-11-20"
+    "checked": "Dec 1",
+    "checkedIso": "2026-12-01"
    }
   ],
   "us": {
@@ -520,7 +520,7 @@
      ],
      [
       "Redstone at SanTan Village",
-      "Up to 8 weeks free on 14 to 18 month leases",
+      "Up to 6 weeks free when you lease today",
       ""
      ],
      [
@@ -618,7 +618,7 @@
    {
     "k": "specials",
     "q": "What specials are rivals running?",
-    "a": "The Flats At SanTan: up to 8 weeks free, fees waived on a same day lease. SanTan by Baron: up to 8 weeks free. Redstone: up to 8 weeks free on 14 to 18 month leases. Town Commons: up to 10 weeks free. Luma Rise: up to 10 weeks free plus a $1,000 gift card. Ours: up to 10 weeks free on select homes.",
+    "a": "The Flats At SanTan: up to 8 weeks free, fees waived on a same day lease. SanTan by Baron: up to 8 weeks free. Redstone: up to 6 weeks free when you lease today. Town Commons: up to 10 weeks free. Luma Rise: up to 10 weeks free plus a $1,000 gift card. Ours: up to 10 weeks free on select homes.",
     "s": "Rival websites 11/29 · market data 11/20 · Elevation SanTan website 11/29"
    },
    {
@@ -647,7 +647,7 @@
    }
   ],
   "line": "Specials (their own sites Nov 29): The Flats up to 8 weeks free plus fees waived on a same day lease, SanTan by Baron up to 8 weeks free.",
-  "briefSrc": "Rival websites 12/1 (Redstone 11/20) · market data 11/20 · Elevation SanTan website 12/1 · Google Dec 1",
+  "briefSrc": "Rival websites 12/1 · market data 11/20 · Elevation SanTan website 12/1 · Google Dec 1",
   "checked": "Dec 1",
   "checkedIso": "2026-12-01"
  },
