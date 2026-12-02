@@ -1,8 +1,8 @@
 {
  "property": "Huxley Scottsdale",
  "city": "Scottsdale, Arizona",
- "updated": "2026-12-01T05:54:00-07:00",
- "updatedLabel": "Dec 1, 5:54 am Phoenix time",
+ "updated": "2026-12-02T05:56:00-07:00",
+ "updatedLabel": "Dec 2, 5:56 am Phoenix time",
  "rv": {
   "rating": "4.5",
   "count": "29",
@@ -11,7 +11,7 @@
  "feed": [
   {
    "src": "Google reviews · read today",
-   "date": "Dec 1",
+   "date": "Dec 2",
    "tone": "good",
    "title": "4.5 stars on 29 reviews",
    "body": "The three newest reviews are all 5 stars and each one has a reply. The newest, Oct 26, came from a prospect after a tour: \"Incredibly friendly staff and explained the application process.\"",
@@ -20,17 +20,17 @@
   },
   {
    "src": "Huxley website · checked today",
-   "date": "Dec 1",
+   "date": "Dec 2",
    "tone": "info",
    "title": "Our offer: up to 11 weeks free",
-   "body": "huxleyscottsdale.com shows up to 11 weeks free, limited time, on select lease terms. 1 bedroom homes from $1,719 (A3) and 2 bedroom homes from $2,500 (B2).",
+   "body": "huxleyscottsdale.com shows up to 11 weeks free, limited time, on select lease terms. 1 bedroom homes from $1,719 (A3) and 2 bedroom homes from $2,500 (B2, by inquiry). One B7 2 bedroom (1,162 sq ft) is listed at $3,065.",
    "action": "Ask the move in date and lease term first, then confirm which homes qualify with your manager."
   },
   {
    "src": "Rival watch · their own sites",
    "date": "Dec 1",
    "tone": "info",
-   "title": "Rival specials read today",
+   "title": "Rival specials, read Dec 1",
    "body": "Broadstone Scottsdale Quarter: up to 8 weeks free on select apartments (was 3 months free for a 48 hour lease). The Core Scottsdale: reduced 2 bedroom rates plus 50% off the first 3 months. Residences Kierland: up to 8 weeks free. Ours: up to 11 weeks free on select lease terms.",
    "action": "Ask what total monthly price and lease term they were quoted, then compare on the same terms."
   },
@@ -125,11 +125,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 1"
+  "through": "Dec 2"
  },
  "talk": {
-  "checked": "Dec 1",
-  "checkedIso": "2026-12-01",
+  "checked": "Dec 2",
+  "checkedIso": "2026-12-02",
   "offer": "Up to 11 weeks free, limited time, on select lease terms. Ask your manager which homes qualify.",
   "prices": [
    [
@@ -186,8 +186,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 1",
-  "checkedIso": "2026-12-01",
+  "checked": "Dec 2",
+  "checkedIso": "2026-12-02",
   "items": [
    {
     "name": "Broadstone Scottsdale Quarter",
@@ -246,8 +246,8 @@
     "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Nov 29. Fees: market data Nov 20. Huxley offer from its website Nov 29. Ratings: market data Nov 20, Huxley read on Google Nov 29.",
     "url": "https://www.broadstonescottsdalequarter.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 1",
-    "checkedIso": "2026-12-01"
+    "checked": "Dec 2",
+    "checkedIso": "2026-12-02"
    },
    {
     "name": "The Core Scottsdale",
@@ -306,8 +306,8 @@
     "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Nov 29. Fees: market data Nov 20. Huxley offer from its website Nov 29. Ratings: market data Nov 20, Huxley read on Google Nov 29.",
     "url": "https://www.corescottsdaleapartments.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 1",
-    "checkedIso": "2026-12-01"
+    "checked": "Dec 2",
+    "checkedIso": "2026-12-02"
    },
    {
     "name": "Residences Kierland",
@@ -366,8 +366,8 @@
     "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Nov 29. Fees: market data Nov 20. Huxley offer from its website Nov 29. Ratings: market data Nov 20, Huxley read on Google Nov 29.",
     "url": "https://www.residenceskierland.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 1",
-    "checkedIso": "2026-12-01"
+    "checked": "Dec 2",
+    "checkedIso": "2026-12-02"
    }
   ],
   "us": {
@@ -417,7 +417,7 @@
     "from": "Up to 3 months free, lease within 48 hrs",
     "to": "Up to 8 weeks free",
     "fromLabel": "Was",
-    "flip": true,
+    "flip": false,
     "src": "broadstonescottsdalequarter.com",
     "headline": "Broadstone Scottsdale Quarter now posts up to 8 weeks free",
     "detail": "Their homepage now shows up to 8 weeks free rent on select apartments. The 3 months free for a 48 hour lease is not posted today.",

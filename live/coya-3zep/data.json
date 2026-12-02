@@ -1,8 +1,8 @@
 {
  "property": "COYA",
  "city": "Las Vegas, Nevada",
- "updated": "2026-12-01T05:54:00-07:00",
- "updatedLabel": "Dec 1, 5:54 am Phoenix time",
+ "updated": "2026-12-02T05:56:00-07:00",
+ "updatedLabel": "Dec 2, 5:56 am Phoenix time",
  "rv": {
   "rating": "4.9",
   "count": "60",
@@ -11,10 +11,10 @@
  "feed": [
   {
    "src": "COYA website · checked today",
-   "date": "Dec 1",
+   "date": "Dec 2",
    "tone": "good",
    "title": "Today's offer: up to $2,000 Look and Lease",
-   "body": "coyaliving.com shows Falling Rents plus up to $2,000 in Look and Lease savings, and First Responder or Preferred Employer savings stack on top. Lowest listed base rents today: 1 bedroom from $1,460 (A1, one home, available Dec 8), 2 bedroom from $1,945 (B3), 3 bedroom from $2,785 (C2). Totals with the required monthly fees start at $1,664, $2,149 and $2,989. Next lowest 1 bedroom: $1,520 (A7).",
+   "body": "coyaliving.com now shows Cyber Monday Extended: rent reductions plus up to $2,000 in Look and Lease savings, and First Responder or Preferred Employer savings stack on top. Lowest listed base rents today: 1 bedroom from $1,460 (A1, one home, available Dec 8), 2 bedroom from $1,945 (B3), 3 bedroom from $2,785 (C2). The A1 total with required monthly fees starts at $1,664. Next lowest 1 bedroom: $1,520 (A7).",
    "action": "Lead with the Look and Lease savings, then ask if they are a first responder or work for a partner employer."
   },
   {
@@ -165,12 +165,12 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 1"
+  "through": "Dec 2"
  },
  "shortLink": "moveinlocal.com/review/coya",
  "talk": {
-  "checked": "Dec 1",
-  "checkedIso": "2026-12-01",
+  "checked": "Dec 2",
+  "checkedIso": "2026-12-02",
   "offer": "Up to $2,000 in Look and Lease savings, plus First Responder or Preferred Employer savings that stack on top.",
   "prices": [
    [
@@ -322,8 +322,8 @@
     ],
     "basis": "Their prices: lowest listed base rent on mark-taylor.com today. 1 bed A1 has homes with their special; the $1,855 2 bed (B4) is a Join Waitlist plan. Lease term not shown.",
     "url": "https://www.mark-taylor.com/apartments/nv/las-vegas/jade-apartments/floor-plans",
-    "checked": "Dec 1",
-    "checkedIso": "2026-12-01"
+    "checked": "Dec 2",
+    "checkedIso": "2026-12-02"
    },
    {
     "name": "Ainsley at The Collective",
@@ -382,8 +382,8 @@
     "basis": "Their prices: lowest base rent on elysianliving.com, read today. Fees from their own floor plan page.",
     "url": "https://www.elysianliving.com/property/ainsley-at-the-collective/floor-plans",
     "feesChecked": "Nov 24",
-    "checked": "Dec 1",
-    "checkedIso": "2026-12-01"
+    "checked": "Dec 2",
+    "checkedIso": "2026-12-02"
    }
   ],
   "us": {
@@ -427,7 +427,7 @@
     "from": "$1,298",
     "to": "$1,282",
     "fromLabel": "Lowest was",
-    "flip": false,
+    "flip": true,
     "src": "mark-taylor.com",
     "headline": "Jade 1 bedrooms now start at $1,282",
     "detail": "Down $16 from $1,298, with up to 8 weeks free on base rent.",

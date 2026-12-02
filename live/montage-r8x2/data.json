@@ -1,31 +1,31 @@
 {
  "property": "Montage",
  "city": "Tigard, Oregon",
- "updated": "2026-12-01T05:54:00-07:00",
- "updatedLabel": "Dec 1, 5:54 am Phoenix time",
+ "updated": "2026-12-02T05:56:00-07:00",
+ "updatedLabel": "Dec 2, 5:56 am Phoenix time",
  "feed": [
   {
    "src": "Montage website · checked today",
-   "date": "Dec 1",
-   "tone": "good",
-   "title": "2 months free now runs through Dec 31",
-   "body": "montagetigard.com now shows Year End Savings: price drops plus 2 months free and a $1,000 Look & Lease bonus on select 2 bedrooms, offer ends 12/31. The A1 one bedroom ($1,795) now says call for details, so 1 bedrooms start at $1,880 (B1, 1 left). 2 bedrooms start at $2,150 (C1, 2 left).",
-   "action": "Lead with the year end savings on every 2 bed tour, and quote 1 bedrooms from $1,880."
+   "date": "Dec 2",
+   "tone": "info",
+   "title": "1 bedrooms now start at $1,990",
+   "body": "montagetigard.com now lists the B1 one bedroom as call for details, so 1 bedrooms start at $1,990 (B4 Type A, 873 sq ft, 1 left). 2 bedrooms still start at $2,150 (C1, 2 left), and the C2 now lists $2,255 (2 left). Price drops plus 2 months free and the $1,000 Look & Lease bonus on select 2 bedrooms still run through 12/31.",
+   "action": "Quote 1 bedrooms from $1,990, and lead with the year end savings on every 2 bed tour."
   },
   {
    "src": "Rival watch · their own sites",
-   "date": "Dec 1",
+   "date": "Dec 2",
    "tone": "info",
-   "title": "The Overland raised rents, Mercato lowered 1 beds",
-   "body": "The Overland now lists 1 beds from $1,515 and 2 beds from $2,070 (were $1,466 and $1,997), still with up to 6 weeks free. Mercato Grove 1 beds now start at $1,917 (was $1,985), with up to 6 weeks free plus one welcome perk. The Steward is unchanged ($1,949 and $1,899).",
-   "action": "Our 1 bedrooms at $1,880 start below The Steward and Mercato Grove. Against The Overland, lead with our $400 deposit, $35 pet rent and the year end savings."
+   "title": "The Steward raised its starting rents",
+   "body": "The Steward now lists 1 beds and 2 beds from $1,999 (were $1,949 and $1,899), with free rent on qualifying new leases. The Overland 1 beds now start at $1,512 (was $1,515). Mercato Grove is unchanged ($1,917 and $3,255), up to 6 weeks free plus one welcome perk.",
+   "action": "Mercato Grove and The Overland now list lower 1 bedrooms than ours. Lead with our $400 deposit, $35 pet rent, the 4.7 rating and the year end savings on select 2 bedrooms."
   },
   {
    "src": "MoveInLocal guide · last 7 days",
-   "date": "Nov 25 to Dec 1",
+   "date": "Nov 26 to Dec 2",
    "tone": "info",
-   "title": "1 visit to your guide this week",
-   "body": "1 visit to your guide on Nov 30, and no Call, Tour or Apply taps from Nov 25 to Dec 1.",
+   "title": "2 visits to your guide this week",
+   "body": "1 visit to your guide on Nov 30 and 1 on Dec 1, and no Call, Tour or Apply taps from Nov 26 to Dec 2.",
    "action": "When a roommate pair asks, lead with the $2,150 2 bedroom, $1,075 each."
   },
   {
@@ -167,12 +167,12 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 1"
+  "through": "Dec 2"
  },
  "shortLink": "moveinlocal.com/review/montage",
  "talk": {
-  "checked": "Dec 1",
-  "checkedIso": "2026-12-01",
+  "checked": "Dec 2",
+  "checkedIso": "2026-12-02",
   "offer": "Select 2 bedrooms: price drops plus 2 months free and a $1,000 Look & Lease bonus, through Dec 31.",
   "prices": [
    [
@@ -180,7 +180,7 @@
     "each, roommates on a 2 bed"
    ],
    [
-    "$1,880",
+    "$1,990",
     "1 bedroom from"
    ],
    [
@@ -232,8 +232,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 1",
-  "checkedIso": "2026-12-01",
+  "checked": "Dec 2",
+  "checkedIso": "2026-12-02",
   "items": [
    {
     "name": "The Overland",
@@ -245,7 +245,7 @@
       "studio"
      ],
      [
-      "$1,515",
+      "$1,512",
       "1 bed"
      ],
      [
@@ -264,8 +264,8 @@
      ],
      [
       "1 bed from",
-      "$1,515",
-      "$1,880",
+      "$1,512",
+      "$1,990",
       "them"
      ],
      [
@@ -302,8 +302,8 @@
     "basis": "Their prices: lowest base rent on their own site, each shown for a 12 month lease. Other fees apply on top.",
     "url": "https://www.livetheoverland.com/floorplans",
     "feesChecked": "Nov 30",
-    "checked": "Dec 1",
-    "checkedIso": "2026-12-01"
+    "checked": "Dec 2",
+    "checkedIso": "2026-12-02"
    },
    {
     "name": "The Steward",
@@ -311,16 +311,16 @@
     "special": "Free rent on qualifying new leases (amount not posted, ask the leasing team)",
     "from": [
      [
-      "$1,949",
+      "$1,999",
       "1 bed"
      ],
      [
-      "$1,899",
+      "$1,999",
       "2 bed"
      ]
     ],
     "fees": "$400 deposit, pet fees vary (call), utilities paid separately",
-    "tip": "Their homepage shows free rent on qualifying new leases, amount not posted. Ask what they were offered and on which homes. Our 1 bedrooms start lower ($1,880 to their $1,949), and select 2 bedrooms have 2 months free plus $1,000 through Dec 31; their 2 bedrooms start lower on base rent.",
+    "tip": "Their homepage shows free rent on qualifying new leases, amount not posted. Ask what they were offered and on which homes. Our 1 bedrooms start at $1,990 to their $1,999, and select 2 bedrooms have 2 months free plus $1,000 through Dec 31; their 2 bedrooms start lower on base rent ($1,999 to our $2,150).",
     "vs": [
      [
       "2 bed special",
@@ -330,13 +330,13 @@
      ],
      [
       "1 bed from",
-      "$1,949",
-      "$1,880",
+      "$1,999",
+      "$1,990",
       "us"
      ],
      [
       "2 bed from",
-      "$1,899",
+      "$1,999",
       "$2,150",
       "them"
      ],
@@ -368,8 +368,8 @@
     "basis": "Their prices: lowest base rent listed. Lease term not shown.",
     "url": "https://bethesteward.com/floorplans/",
     "feesChecked": "Nov 16",
-    "checked": "Dec 1",
-    "checkedIso": "2026-12-01"
+    "checked": "Dec 2",
+    "checkedIso": "2026-12-02"
    },
    {
     "name": "Mercato Grove",
@@ -386,7 +386,7 @@
      ]
     ],
     "fees": "$50 application, $500 deposit, pets $300 deposit plus $55 a month, parking $185 to $235 a month",
-    "tip": "Their homepage shows up to 6 weeks free plus one welcome perk. Our 1 bedrooms start at $1,880 to their $1,917, and our 2 bedrooms at $2,150 to their $3,255, plus 2 months free and $1,000 on select 2 bedrooms through Dec 31.",
+    "tip": "Their homepage shows up to 6 weeks free plus one welcome perk. Their 1 bedrooms start at $1,917 to our $1,990, but our 2 bedrooms start at $2,150 to their $3,255, plus 2 months free and $1,000 on select 2 bedrooms through Dec 31. Our deposit and pet rent are lower too.",
     "vs": [
      [
       "2 bed special",
@@ -397,8 +397,8 @@
      [
       "1 bed from",
       "$1,917",
-      "$1,880",
-      "us"
+      "$1,990",
+      "them"
      ],
      [
       "2 bed from",
@@ -434,15 +434,15 @@
     "basis": "Their prices: lowest base rent for a 12 month lease on greystar.com (base rent and total match on that listing). Their special: mercatogrove.com homepage.",
     "url": "https://www.greystar.com/mercato-grove-apartments-lake-oswego-or/p_17860",
     "feesChecked": "Nov 30",
-    "checked": "Dec 1",
-    "checkedIso": "2026-12-01"
+    "checked": "Dec 2",
+    "checkedIso": "2026-12-02"
    }
   ],
   "us": {
    "special": "Select 2 beds: price drops plus 2 months free and $1,000 Look & Lease, ends Dec 31",
    "from": [
     [
-     "$1,880",
+     "$1,990",
      "1 bed"
     ],
     [
@@ -466,16 +466,46 @@
   },
   "changes": [
    {
+    "id": "2026-12-02-steward-2bed",
+    "rival": "The Steward",
+    "row": "2 bed from",
+    "from": "$1,899",
+    "to": "$1,999",
+    "fromLabel": "Lowest was",
+    "flip": true,
+    "src": "bethesteward.com",
+    "headline": "The Steward 2 bedrooms now start at $1,999",
+    "detail": "Their lowest 2 bedroom (2 Bedroom-B, 950 sq ft) now lists $1,999 base rent, up from $1,899. Still below our $2,150 base rent.",
+    "say": "Ask what free rent they were offered and on which home. Ours is 2 months free plus a $1,000 Look and Lease bonus on select 2 bedrooms through Dec 31.",
+    "verified": "Dec 2",
+    "verifiedIso": "2026-12-02"
+   },
+   {
+    "id": "2026-12-02-steward-1bed",
+    "rival": "The Steward",
+    "row": "1 bed from",
+    "from": "$1,949",
+    "to": "$1,999",
+    "fromLabel": "Lowest was",
+    "flip": false,
+    "src": "bethesteward.com",
+    "headline": "The Steward 1 bedrooms now start at $1,999",
+    "detail": "Their lowest 1 bedroom (1 Bedroom-A, 737 sq ft) now lists $1,999 base rent, up from $1,949. Our 1 bedrooms start at $1,990.",
+    "say": "Our 1 bedrooms start at $1,990, and our $400 deposit matches theirs.",
+    "verified": "Dec 2",
+    "verifiedIso": "2026-12-02"
+   },
+   {
     "id": "2026-12-01-overland-1bed",
     "rival": "The Overland",
     "row": "1 bed from",
     "from": "$1,466",
     "to": "$1,515",
     "fromLabel": "Lowest was",
-    "flip": false,
+    "flip": true,
     "src": "livetheoverland.com",
     "headline": "The Overland 1 bedrooms now start at $1,515",
-    "detail": "The Urban One Bedroom now lists $1,515 base rent for 12 months, up from $1,466. Their 1 beds still start below our $1,880.",
+    "detail": "The Urban One Bedroom listed $1,515 base rent on Dec 1, up from $1,466. Their 1 beds start below ours.",
     "say": "Ask what total and term they were quoted. Ours is 2 months free plus a $1,000 Look and Lease bonus on select 2 bedrooms through Dec 31.",
     "verified": "Dec 1",
     "verifiedIso": "2026-12-01"
@@ -487,7 +517,7 @@
     "from": "$1,997",
     "to": "$2,070",
     "fromLabel": "Lowest was",
-    "flip": false,
+    "flip": true,
     "src": "livetheoverland.com",
     "headline": "The Overland 2 bedrooms now start at $2,070",
     "detail": "Two Bedroom A now lists $2,070 base rent for 12 months, up from $1,997. Our 2 bedrooms start at $2,150, now $80 apart.",
@@ -502,11 +532,11 @@
     "from": "$1,985",
     "to": "$1,917",
     "fromLabel": "Lowest was",
-    "flip": false,
+    "flip": true,
     "src": "greystar.com",
     "headline": "Mercato Grove 1 bedrooms now start at $1,917",
-    "detail": "Their lowest 1 bedroom base rent on greystar.com is now $1,917, down from $1,985. Our 1 bedrooms still start lower at $1,880.",
-    "say": "Our 1 bedrooms start at $1,880, and our deposit and pet rent are lower too.",
+    "detail": "Their lowest 1 bedroom base rent on greystar.com is now $1,917, down from $1,985.",
+    "say": "Ask what total and term they were quoted. Our deposit and pet rent are lower, and select 2 bedrooms have 2 months free plus $1,000 through Dec 31.",
     "verified": "Dec 1",
     "verifiedIso": "2026-12-01"
    },
@@ -647,18 +677,18 @@
   "rv": [
    [
     "Montage",
-    "$1,880",
+    "$1,990",
     "$2,150"
    ],
    [
     "The Overland",
-    "$1,515",
+    "$1,512",
     "$2,070"
    ],
    [
     "The Steward",
-    "$1,949",
-    "$1,899"
+    "$1,999",
+    "$1,999"
    ],
    [
     "Mercato Grove",
@@ -710,7 +740,7 @@
   ],
   "pts": [
    "Select 2 bedrooms get price drops plus 2 months free and a $1,000 Look and Lease bonus, now through Dec 31. Lead with it on 2 bed tours when a select unit fits.",
-   "The Overland lists lower starting rents on 1 and 2 bedrooms and adds up to 6 weeks free on select homes. The Steward lists lower on 2 bedrooms; our 1 bedrooms start below The Steward and Mercato Grove.",
+   "The Overland lists lower starting rents on 1 and 2 bedrooms and adds up to 6 weeks free on select homes. The Steward lists lower on 2 bedrooms; our 1 bedrooms start just below The Steward ($1,990 to $1,999); Mercato Grove ($1,917) and The Overland ($1,512) start lower.",
    "Montage deposit is $400 (The Steward is also $400) and pet rent is $35 a month, both lower than The Overland and Mercato Grove."
   ],
   "cards": [
@@ -877,8 +907,8 @@
    {
     "k": "why",
     "q": "Why are tours not signing?",
-    "a": "We cannot see each person’s reason, but here is what they see when they compare you:<ul><li>The Overland lists 1 beds from $1,515. Montage 1 beds start at $1,880, below The Steward ($1,949) and Mercato Grove ($1,917).</li><li>The Overland adds up to 6 weeks free on select homes. Your 2 months free is on select 2 bedrooms only.</li><li>The Steward lists 2 beds from $1,899 and The Overland from $2,070, vs your $2,150.</li></ul>What wins them back: price drops plus 2 months free and $1,000 Look and Lease on select 2 beds (through Dec 31), the $400 deposit, $35 pet rent and the 4.7 rating.",
-    "s": "Each community’s website · checked 12/1"
+    "a": "We cannot see each person’s reason, but here is what they see when they compare you:<ul><li>The Overland lists 1 beds from $1,512 and Mercato Grove from $1,917. Montage 1 beds start at $1,990, just below The Steward ($1,999).</li><li>The Overland adds up to 6 weeks free on select homes. Your 2 months free is on select 2 bedrooms only.</li><li>The Steward lists 2 beds from $1,999 and The Overland from $2,070, vs your $2,150.</li></ul>What wins them back: price drops plus 2 months free and $1,000 Look and Lease on select 2 beds (through Dec 31), the $400 deposit, $35 pet rent and the 4.7 rating.",
+    "s": "Each community’s website · checked 12/2"
    },
    {
     "k": "specials",
@@ -895,14 +925,14 @@
    {
     "k": "rivals",
     "q": "Who are we up against?",
-    "a": "The Overland (1 beds from $1,515, up to 6 weeks free), The Steward (from $1,949, free rent on qualifying new leases) and Mercato Grove (from $1,917, up to 6 weeks free plus one welcome perk). Montage 1 beds start at $1,880.",
-    "s": "Each community’s website · checked 12/1"
+    "a": "The Overland (1 beds from $1,512, up to 6 weeks free), The Steward (from $1,999, free rent on qualifying new leases) and Mercato Grove (from $1,917, up to 6 weeks free plus one welcome perk). Montage 1 beds start at $1,990.",
+    "s": "Each community’s website · checked 12/2"
    },
    {
     "k": "price",
     "q": "Are we priced right?",
-    "a": "1 bed from: Montage $1,880, The Overland $1,515, The Steward $1,949, Mercato Grove $1,917.<br>2 bed from: Montage $2,150, The Overland $2,070, The Steward $1,899, Mercato Grove $3,255.<br>Your $400 deposit and $35 pet rent are both lower than The Overland and Mercato Grove. The Steward also asks a $400 deposit. Montage's lease term is not posted, so confirm the term with the office before quoting a difference.",
-    "s": "Each community’s website · checked 12/1"
+    "a": "1 bed from: Montage $1,990, The Overland $1,512, The Steward $1,999, Mercato Grove $1,917.<br>2 bed from: Montage $2,150, The Overland $2,070, The Steward $1,999, Mercato Grove $3,255.<br>Your $400 deposit and $35 pet rent are both lower than The Overland and Mercato Grove. The Steward also asks a $400 deposit. Montage's lease term is not posted, so confirm the term with the office before quoting a difference.",
+    "s": "Each community’s website · checked 12/2"
    },
    {
     "k": "gbp",

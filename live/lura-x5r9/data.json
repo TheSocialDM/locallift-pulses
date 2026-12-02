@@ -1,8 +1,8 @@
 {
  "property": "Lura",
  "city": "Las Vegas, Nevada",
- "updated": "2026-12-01T05:54:00-07:00",
- "updatedLabel": "Dec 1, 5:54 am Phoenix time",
+ "updated": "2026-12-02T05:56:00-07:00",
+ "updatedLabel": "Dec 2, 5:56 am Phoenix time",
  "rv": {
   "rating": "4.8",
   "count": "128",
@@ -11,10 +11,10 @@
  "feed": [
   {
    "src": "Lura website · checked today",
-   "date": "Dec 1",
+   "date": "Dec 2",
    "tone": "good",
    "title": "Today's offer: 2 months free",
-   "body": "luravegas.com shows 2 months free rent on a 12 month lease plus up to $2,000 in Look and Lease savings. Move in by Dec 28. It lists one bedroom homes from $1,558 a month in effective rent with the offer: that is the A1 plan (base rent $1,870, homes from Jan 8, 2027). The lowest 1 bedroom base rent today is $1,770 on the A3 plan. The B1 two bedroom starts at $2,650 base rent.",
+   "body": "luravegas.com now calls it Cyber Monday Rate Drops Extended: 2 months free rent on a 12 month lease plus up to $2,000 in Look and Lease savings. Move in by Dec 28. It lists one bedroom homes from $1,475 a month in effective rent with the offer: that is the A3 plan's $1,770 base rent with 2 months free. The B1 two bedroom starts at $2,650 base rent.",
    "action": "Lead with the move in date. Ask when they want to move, then show the homes that fit before Dec 28."
   },
   {
@@ -158,12 +158,12 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 1"
+  "through": "Dec 2"
  },
  "shortLink": "moveinlocal.com/review/lura",
  "talk": {
-  "checked": "Dec 1",
-  "checkedIso": "2026-12-01",
+  "checked": "Dec 2",
+  "checkedIso": "2026-12-02",
   "offer": "2 months free on a 12 month lease, plus up to $2,000 in Look and Lease savings. Move in by Dec 28.",
   "prices": [
    [
@@ -230,8 +230,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 1",
-  "checkedIso": "2026-12-01",
+  "checked": "Dec 2",
+  "checkedIso": "2026-12-02",
   "items": [
    {
     "name": "Jade",
@@ -296,8 +296,8 @@
     "basis": "Their prices: lowest base rent on mark-taylor.com. The 2 bed price is a listed plan with a waitlist. Monthly charges are added on top.",
     "url": "https://www.mark-taylor.com/apartments/nv/las-vegas/jade-apartments/floor-plans",
     "feesChecked": "Nov 24",
-    "checked": "Dec 1",
-    "checkedIso": "2026-12-01"
+    "checked": "Dec 2",
+    "checkedIso": "2026-12-02"
    },
    {
     "name": "Ainsley at The Collective",
@@ -362,8 +362,8 @@
     "basis": "Their prices: lowest base rent on elysianliving.com. Their all in monthly price adds utilities and fees.",
     "url": "https://www.elysianliving.com/property/ainsley-at-the-collective/floor-plans",
     "feesChecked": "Nov 24",
-    "checked": "Dec 1",
-    "checkedIso": "2026-12-01"
+    "checked": "Dec 2",
+    "checkedIso": "2026-12-02"
    },
    {
     "name": "Flatiron LV",
@@ -401,8 +401,8 @@
     "basis": "Their special: read on flatironlv.com today. Their floor plan prices did not load for our check.",
     "url": "https://www.flatironlv.com/",
     "feesChecked": "Nov 24",
-    "checked": "Dec 1",
-    "checkedIso": "2026-12-01"
+    "checked": "Dec 2",
+    "checkedIso": "2026-12-02"
    }
   ],
   "us": {
@@ -444,7 +444,7 @@
     "from": "$1,298",
     "to": "$1,282",
     "fromLabel": "Lowest was",
-    "flip": false,
+    "flip": true,
     "src": "mark-taylor.com",
     "headline": "Jade 1 bedrooms now start at $1,282",
     "detail": "Down $16 from $1,298, with up to 8 weeks free on base rent.",

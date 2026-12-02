@@ -1,8 +1,8 @@
 {
  "property": "Elevation SanTan",
  "city": "Gilbert, Arizona",
- "updated": "2026-12-01T05:54:00-07:00",
- "updatedLabel": "Dec 1, 5:54 am Phoenix time",
+ "updated": "2026-12-02T05:56:00-07:00",
+ "updatedLabel": "Dec 2, 5:56 am Phoenix time",
  "rv": {
   "rating": "4.4",
   "count": "120",
@@ -11,7 +11,7 @@
  "feed": [
   {
    "src": "Google reviews · read today",
-   "date": "Dec 1",
+   "date": "Dec 2",
    "tone": "good",
    "title": "4.4 stars on 120 reviews",
    "body": "The newest review, Nov 6, is 5 stars and praises the sunset views, floor to ceiling windows and prompt maintenance. The three newest each have a reply.",
@@ -20,7 +20,7 @@
   },
   {
    "src": "Elevation SanTan website · checked today",
-   "date": "Dec 1",
+   "date": "Dec 2",
    "tone": "info",
    "title": "Our offer: up to 10 weeks free",
    "body": "elevationsantan.com shows up to 10 weeks free on select homes. Studios from $1,465 (S1), 1 bedroom homes from $1,530 (A3) and 2 bedroom homes from $1,875 (B2).",
@@ -30,7 +30,7 @@
    "src": "Rival watch · their own sites",
    "date": "Dec 1",
    "tone": "info",
-   "title": "Rival specials read today",
+   "title": "Rival specials, read Dec 1",
    "body": "The Flats At SanTan: up to 8 weeks free on select homes, fees waived on a same day lease. SanTan by Baron: up to 8 weeks free (no garage offer shown today). Redstone at SanTan Village: up to 6 weeks free when you lease today (down from 8 weeks). Ours: up to 10 weeks free on select homes.",
    "action": "Ask what total monthly price and lease term they were quoted, then compare on the same terms."
   },
@@ -118,11 +118,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 1"
+  "through": "Dec 2"
  },
  "talk": {
-  "checked": "Dec 1",
-  "checkedIso": "2026-12-01",
+  "checked": "Dec 2",
+  "checkedIso": "2026-12-02",
   "offer": "Up to 10 weeks free on select homes and lease terms, while supplies last. Ask your manager which homes qualify.",
   "prices": [
    [
@@ -229,11 +229,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Nov 29. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 2. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
     "url": "https://www.flatsatsantan.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 1",
-    "checkedIso": "2026-12-01"
+    "checked": "Dec 2",
+    "checkedIso": "2026-12-02"
    },
    {
     "name": "SanTan by Baron",
@@ -283,11 +283,11 @@
       "ask"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Nov 29. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 2. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
     "url": "https://www.santanbybaron.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 1",
-    "checkedIso": "2026-12-01"
+    "checked": "Dec 2",
+    "checkedIso": "2026-12-02"
    },
    {
     "name": "Redstone at SanTan Village",
@@ -395,7 +395,7 @@
     "from": "8 weeks free plus 6 months free garage",
     "to": "Up to 8 weeks free",
     "fromLabel": "Was",
-    "flip": true,
+    "flip": false,
     "src": "santanbybaron.com",
     "headline": "SanTan by Baron now posts up to 8 weeks free",
     "detail": "Their homepage shows up to 8 weeks free this season. The 6 months free garage is not shown today.",
