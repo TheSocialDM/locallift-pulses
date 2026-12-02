@@ -6,7 +6,7 @@ AL="https://www.apartmentlist.com/research/national-rent-data"
 CBRE="https://www.cbre.com/press-releases/us-multifamily-rents-edge-higher-q3-2026-construction-slows"
 HVS="https://www.census.gov/housing/hvs/files/qtr326/Q326press.pdf"
 SRC_Y=f"Yardi Matrix, National Multifamily Market Report, October 2026 (Nov 26, 2026) {YNAT}"
-SRC_AL=f"Apartment List National Rent Report, November 2026, October data (Oct 28, 2026) {AL}"
+SRC_AL=f"Apartment List National Rent Report, November 2026 data (Dec 1, 2026) {AL}"
 SRC_CBRE=f"CBRE, U.S. Multifamily Rents Edge Higher in Q3 2026 as Construction Slows (Nov 4, 2026) {CBRE}"
 SRC_HVS=f"U.S. Census Bureau, Quarterly Residential Vacancies and Homeownership, Third Quarter 2026 (Oct 28, 2026) {HVS}"
 P=[]
@@ -18,9 +18,9 @@ add("2026-12-03","Market Signal No. 06: national rents turned up, Phoenix still 
 """National rents just posted their strongest annual gain in more than three years.
 In the city of Phoenix, rents are still below where they were a year ago.
 
-Yardi Matrix's October report, published November 26, put the national average advertised rent at $1,777, up $1 for the month, with annual growth of 1.4%, its highest rate in more than three years. Apartment List's national index points the same way with a smaller number: up 0.1% from a year earlier, its first positive reading in over three years, even though rents slipped 0.3% in October itself.
+Yardi Matrix's October report, published November 26, put the national average advertised rent at $1,777, up $1 for the month, with annual growth of 1.4%, its highest rate in more than three years. Apartment List's national index, updated December 1 with November data, points the same way with a smaller number: up 0.5% from a year earlier, after turning positive in October for the first time in over three years, even though rents slipped 0.6% in November itself.
 
-Phoenix is on a different track. Apartment List shows rents in the city down 0.4% for the month and 2.5% from a year earlier, and names the Phoenix metro among the markets still seeing the nation's biggest price declines.
+Phoenix is on a different track. Apartment List shows rents in the city down 0.6% in November and 2.1% from a year earlier, and names Phoenix among the markets still seeing some of the nation's steepest price declines.
 
 Why it matters for Arizona operators: renewal season tends to bring national headlines into the conversation. A national rise says little about what a Phoenix community can ask. Before a headline shapes a number, I would look at a community's own new lease and renewal trends over the past 90 days and at what nearby communities are actually offering.
 
@@ -28,10 +28,10 @@ What does your team look at first when national and local numbers point differen
 
 #Multifamily #ArizonaRealEstate #RentTrends""",
 f"Sources: {SRC_Y} . {SRC_AL} . More of my market analysis: {ML}",
-"""National asking rents are rising again. Rents in the city of Phoenix are not, at least not yet.
+"""National asking rents are up from a year ago again. Rents in the city of Phoenix are not, at least not yet.
 That gap is worth a look before renewal offers go out.
 
-Yardi Matrix reports national advertised rents up 1.4% from a year earlier in October, its highest annual rate in more than three years. Apartment List, using a different index, shows national rents up 0.1% and rents in the city of Phoenix down 2.5% over the same span.
+Yardi Matrix reports national advertised rents up 1.4% from a year earlier in October, its highest annual rate in more than three years. Apartment List, using a different index, shows national rents up 0.5% from a year earlier in November and rents in the city of Phoenix down 2.1%.
 
 When national and local readings split, a few questions keep the focus local:
 1. What has the community's own new lease rent done over the past 90 days?
@@ -178,11 +178,11 @@ Which of these costs is easiest to overlook?
 #Multifamily #PropertyManagement #PillarCommunities""",
 f"More from Melanie Graham Prock: {ML}")
 
-add("2026-12-09","Concessions on nearly a third of properties",
-"""Nearly a third of properties on Apartment List were offering a concession worth at least one month of free rent in October.
-A year earlier it was 28%.
+add("2026-12-09","Concessions on one in three properties",
+"""One in three multifamily properties nationally was offering a concession worth at least one month of free rent in November, according to Apartment List.
+A year earlier it was 30%.
 
-Apartment List puts the October share at 32%, counting only concessions valued at one month of free rent or more. For many renters, a special may now be part of how they compare communities.
+Apartment List puts the November share at 33%, counting only concessions valued at one month of free rent or more. For many renters, a special may now be part of how they compare communities.
 
 For an Arizona operator, the question I would ask first is whether a community's special is easy to understand. A renter weighing three offers may lean toward the one they can figure out in a single read.
 
@@ -190,7 +190,7 @@ What makes a special easy for a renter to compare?
 
 #Multifamily #ArizonaRealEstate #Leasing""",
 f"Source: {SRC_AL} . More of my market analysis: {ML}",
-"""Apartment List reports concessions worth at least one free month on 32% of properties in October, up from 28% a year earlier.
+"""Apartment List reports concessions worth at least one free month on 33% of properties in November, up from 30% a year earlier.
 When specials are common, clarity can matter as much as size.
 
 Questions to ask of any current special:
@@ -204,7 +204,7 @@ Which of these four checks would your current special pass?
 #Multifamily #Leasing #PillarCommunities""",
 f"Source: {SRC_AL} . More from Melanie Graham Prock: {ML}")
 
-LOCALLIFT=dict(date="2026-12-09",time="12:41",account="LocalLift / The SocialDM company page (Metricool brand 8337527, auto publish)",text="""The typical apartment on Apartment List spent 36 days on the market in October.
+LOCALLIFT=dict(date="2026-12-09",time="12:41",account="LocalLift / The SocialDM company page (Metricool brand 8337527, auto publish)",text="""The typical apartment on Apartment List took 38 days to lease in November, a bit longer than usual for this time of year.
 That is long enough for a renter to look at the same community twice.
 
 Many renters do not decide on the first visit. They save a listing, compare it with others, read reviews, maybe ask an AI assistant, and come back later. When a home sits for a month, the second look can matter as much as the first.

@@ -165,9 +165,10 @@
      "date": "Late November 2026",
      "date_status": "Estimated",
      "owner": "LocalLift research desk",
-     "outcome": "Too early",
-     "last_checked": "2026-11-29",
-     "evidence": "Apartment List National Rent Report page (https://www.apartmentlist.com/research/national-rent-data) still shows the November 2026 report with October data, published Oct 28, 2026, on Nov 29, 2026; November data not yet published."
+     "outcome": "Partly confirmed",
+     "last_checked": "2026-12-02",
+     "evidence": "Apartment List National Rent Report, November 2026 data (Dec 1, 2026), https://www.apartmentlist.com/research/national-rent-data : national rents down 0.6% in November (third straight monthly decline), up 0.5% year over year; vacancy index 6.9% ('slowly creeping down', 7.3% February peak); City of Phoenix down 0.6% month over month and 2.1% year over year; Phoenix named among markets 'still seeing some of the nation's steepest price declines'. Vacancy is still elevated but easing slowly, so relief has begun to show only marginally.",
+     "figure": "Apartment List national vacancy index 6.9% in November 2026 (7.0% October, 7.3% February peak)"
     },
     {
      "indicator": "RealPage Q4 2026 supply update: Phoenix still among the top delivery metros?",
@@ -220,6 +221,11 @@
      "time": "2026-11-29T09:30:00-07:00",
      "who": "LocalLift research desk (Q, scheduled weekly build)",
      "why": "Checkpoint graded Too early: Apartment List November data not out as of Nov 29."
+    },
+    {
+     "time": "2026-12-02T14:30:00-07:00",
+     "who": "LocalLift research desk (Q, scheduled recheck)",
+     "why": "Checkpoint graded Partly confirmed: vacancy eased 0.1 point to 6.9%, still near its peak."
     }
    ]
   },
@@ -479,7 +485,10 @@
      "date": "Early December 2026",
      "date_status": "Estimated",
      "owner": "LocalLift research desk",
-     "outcome": "Pending"
+     "outcome": "Confirmed",
+     "last_checked": "2026-12-02",
+     "figure": "National +0.5% year over year; City of Phoenix -2.1% year over year (November 2026)",
+     "evidence": "Apartment List National Rent Report, November 2026 data (Dec 1, 2026), https://www.apartmentlist.com/research/national-rent-data : national rents down 0.6% in November (third straight monthly decline), up 0.5% year over year; vacancy index 6.9% ('slowly creeping down', 7.3% February peak); City of Phoenix down 0.6% month over month and 2.1% year over year; Phoenix named among markets 'still seeing some of the nation's steepest price declines'."
     },
     {
      "indicator": "Yardi Matrix November 2026 national report: annual advertised rent growth at or above 1.4%",
@@ -501,6 +510,11 @@
      "time": "2026-11-29T09:30:00-07:00",
      "who": "LocalLift research desk (Q, scheduled weekly build)",
      "why": "Created. Fact checker FIX 5 (Phoenix metro vs city wording, concession definition, BTR monthly fall disclosure) and editor FIX 17 applied; final re-audit FIX 4 applied."
+    },
+    {
+     "time": "2026-12-02T14:30:00-07:00",
+     "who": "LocalLift research desk (Q, scheduled recheck)",
+     "why": "Checkpoint 1 graded Confirmed with Apartment List November data. Dec 3 and Dec 9 posts and the No. 06 graphic updated from October to November Apartment List figures (fact checker FIX 3, editor FIX 1, applied)."
     }
    ]
   }
