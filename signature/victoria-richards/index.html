@@ -106,9 +106,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
   <section class="c">
     <h2>This week from Victoria</h2><p class="sub">New posts every week.</p>
     <div class="wk" id="wk">
-      <img src="https://thesocialdm.github.io/locallift-pulses/signature/sample-week/2026-11-23_market.jpg" alt="This week's market post">
-      <img src="https://thesocialdm.github.io/locallift-pulses/signature/sample-week/2026-11-23_corner.jpg" alt="This week's community post">
-      <img src="https://thesocialdm.github.io/locallift-pulses/signature/sample-week/2026-11-23_seller.jpg" alt="This week's tip post">
+      <img src="https://thesocialdm.github.io/locallift-pulses/signature/sample-week/2026-11-30_market.jpg" alt="Scottsdale market update post">
+      <img src="https://thesocialdm.github.io/locallift-pulses/signature/sample-week/2026-11-30_corner.jpg" alt="Winter at the Waterfront community post">
+      <img src="https://thesocialdm.github.io/locallift-pulses/signature/sample-week/2026-11-30_buyer.jpg" alt="HOA buyer tip post">
     </div>
   </section>
 
@@ -141,8 +141,8 @@ $('#ohF').addEventListener('submit',function(e){e.preventDefault();if(!need(['#o
 if(location.hash==='#oh'){setTimeout(function(){$('#oh').scrollIntoView()},200)}
 var base='https://thesocialdm.github.io/locallift-pulses/signature/sample-week/';
 fetch(base+'week.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(w){
-  if(!w||!w.posts||!w.posts.length)return;var box=$('#wk');box.innerHTML='';
-  w.posts.slice(0,3).forEach(function(p){var i=document.createElement('img');var s=p.img||'';i.src=/^https?:/.test(s)?s:base+s.replace(/^\.?\//,'');i.alt=p.alt||'This week\'s post';i.onerror=function(){this.style.display='none'};box.appendChild(i)});
+  if(!w||!w.posts||!w.posts.length)return;var box=$('#wk'),olds=box.querySelectorAll('img');
+  w.posts.slice(0,3).forEach(function(p,k){var o=olds[k];if(!o)return;var s=p.img||'';var u=/^https?:/.test(s)?s:base+s.replace(/^\.?\//,'');var pre=new Image();pre.onload=function(){o.src=u;o.alt=p.alt||'This week\'s post'};pre.src=u});
 }).catch(function(){});
 })();
 </script>
