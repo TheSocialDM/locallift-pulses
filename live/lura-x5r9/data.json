@@ -513,19 +513,6 @@
    "tip": "Close ups sell: quartz counters, the backsplash, a bowl of fruit."
   }
  ],
- "notice": {
-  "id": "2026-11-24-welcome",
-  "until": "2026-12-01",
-  "emoji": "👋",
-  "title": "Welcome to LocalLift Live",
-  "points": [
-   "Today's talk track, rival prices and objections and answers update every morning.",
-   "Start a tour from the Tour tab and tap what you show. It all lands on Send my day to my desk.",
-   "Ask for a Google review at every move in and closed work order. Show the QR code, it takes under 30 seconds."
-  ],
-  "act": "tour",
-  "cta": "Open Tour mode ›"
- },
  "market": {
   "rvh": [
    "Community",
