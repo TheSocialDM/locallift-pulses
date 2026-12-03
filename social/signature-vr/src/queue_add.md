@@ -311,3 +311,71 @@ It is also a lovely reminder of why people fall for a neighborhood in the first 
 Where is the best light display in your area this year?
 
 #HolidayLights #NeighborhoodLove #RealtorLife #WeekendPlans #AgentLife
+
+## 2026-12-13 | signature-vr-2026-12-13.png | none
+A Sunday kind of job: a roll of paper, a spool of ribbon, and a holiday movie you have seen ten times.
+
+Wrapping gifts is one of the few things that cannot be done from a phone. That might be the best part.
+
+Are you a neat corners wrapper or a gift bag person?
+
+#SundaySlowdown #GiftWrapping #RealtorLife #SlowSunday #AgentLife
+
+## 2026-12-14 | signature-vr-2026-12-14.png | Curious what Google's AI says about agents in your area? Free AI Visibility Report: https://localliftsignature.com/?utm_source=facebook&utm_campaign=vr_profile
+Before the year ends, try a five minute check: is your name the same everywhere?
+
+Open your Google Business Profile, your brokerage page, your Facebook and LinkedIn profiles, and any listing site profile you keep. Compare four things: your name, your brokerage, your phone number and your headshot.
+
+Small mismatches add up. A nickname on one site, an old office number on another, a different photo on every profile. People notice, and search tools trying to connect your profiles may notice too.
+
+Pick one profile to fix this week. Which one is most out of date?
+
+Curious what Google's AI says about agents in your area? Free AI Visibility Report in the first comment.
+
+#GoogleBusinessProfile #RealEstateAgent #RealtorTips #AISearch #RealEstateMarketing
+
+## 2026-12-15 | signature-vr-2026-12-15.png | none
+Pop by season is here, and the best ones are small.
+
+A box of cookies from the bakery your clients walk past. A note in your own handwriting. A quick knock, a wave, and you are gone before anyone has to make small talk on the porch.
+
+What makes it work is that it is about them: their neighborhood, their street, the shop they already love. No flyer tucked in the box, no ask.
+
+Who is getting the first box this year?
+
+#PastClients #PopByGifts #RealtorLife #RealEstateAgent #ShopLocal
+
+## 2026-12-16 | signature-vr-2026-12-16.png | Free AI Visibility Report for agents: https://localliftsignature.com/?utm_source=facebook&utm_campaign=vr_profile
+What if you could post every week next year without writing a single post?
+
+Picture an ordinary week in January. You are at showings, on the phone with a lender, walking a buyer through an inspection. Meanwhile your Instagram, Facebook, LinkedIn and Google Business Profile keep showing up with something useful about the neighborhoods you sell in.
+
+That is LocalLift Signature: 12 original, locally researched topics a month, adapted for each of those four platforms, with your branding and brokerage details on every post. Fully managed, for $199 a month.
+
+Curious how visible you are right now? Start with the free AI Visibility Report. It checks what Google's AI says about agents in your area. Link in the first comment.
+
+#RealEstateMarketing #RealtorMarketing #LocalLiftSignature #RealEstateAgent
+
+## 2026-12-17 | signature-vr-2026-12-17.png | none
+Your away message might be the most read thing you write this month.
+
+Before you step away for the holidays, make it useful: the days you are off, the day you are back, and who to call if something urgent comes up on a file that is under contract. A warm line at the end does not hurt either.
+
+Here is an example we made up to show the idea: "I am with family through December 26 and checking messages once a day. If you are under contract and something cannot wait, call [name] at [number]. Happy holidays."
+
+What does yours say this year?
+
+#RealtorLife #RealEstateAgent #HolidaySeason #AgentLife #RealtorTips
+
+## 2026-12-18 | signature-vr-2026-12-18.png | See what Google's AI says about agents in your area, free: https://localliftsignature.com/?utm_source=facebook&utm_campaign=vr_profile
+Does your headshot still look like you?
+
+Some agents use the same photo for years. Then a client walks into a showing, looks right past them, and the first minute goes to figuring out who is who.
+
+A current headshot does a quiet job: it helps people recognize you in a parking lot, at an open house or on a video call. It does not need to be fancy. Good light, a plain background, and the hair and glasses you actually wear.
+
+Who took your favorite headshot?
+
+See what Google's AI says about agents in your area. Free AI Visibility Report in the first comment.
+
+#Headshots #RealEstateAgent #RealtorTips #PersonalBrand #RealEstateMarketing

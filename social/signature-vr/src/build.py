@@ -127,6 +127,13 @@ POSTS = {
  '2026-12-11': (D, dict(img=6918481, eb='Title reps', fs=112, ph=600, pos='center 55%', h='Remember the closing,<br><i>not just the name.</i>',
      card="<div class=p style='color:#2a2725;margin-top:34px;max-width:880px'>A handwritten note that names one specific moment from a file you closed together.</div>")),
  '2026-12-12': (A, dict(img=9333842, pos='65%', ph=700, eb='Saturday', fs=120, h='Go see<br><i>the lights.</i>', p='Every neighborhood has that one street. Where is yours?')),
+ '2026-12-13': (B, dict(img=1687045, pos='center 30%', eb='Sunday', fs=104, h='Paper, ribbon,<br><i>phone in the other room.</i>', p='One afternoon of wrapping that cannot be done from a screen.')),
+ '2026-12-14': (C, dict(img=19059657, pos='center', eb='Year end<br>profile check', fs=112, top=790, h='Same name. Same face.<br><i>Everywhere.</i>', p='Your name, brokerage, phone and headshot should match on every profile you keep.')),
+ '2026-12-15': (D, dict(img=5467162, eb='Pop by season', fs=116, ph=430, pos='center 55%', h='Small gift.<br><i>Local shop. No ask.</i>',
+     card=num_list([('01', 'Something from a shop they already love'), ('02', 'A note in your own handwriting'), ('03', 'A wave at the door, then go')]))),
+ '2026-12-16': (A, dict(img=6408282, pos='45%', ph=660, eb='LocalLift Signature, $199 a month', fs=108, h='Post every week.<br><i>Write none of it.</i>', p='12 original, locally researched topics a month, adapted for Instagram, Facebook, LinkedIn and Google Business Profile.')),
+ '2026-12-17': (B, dict(img=17547497, pos='15% center', eb='Before the holidays', fs=108, h='Your away message<br><i>is client service.</i>', p='The days you are off, the day you are back, and who to call if a file cannot wait.')),
+ '2026-12-18': (C, dict(img=8031795, pos='10% center', eb='Your headshot', fs=112, top=790, h='Does your headshot<br><i>still look like you?</i>', p='A current headshot helps people know you before you shake hands.')),
 }
 
 async def main(only=None):
