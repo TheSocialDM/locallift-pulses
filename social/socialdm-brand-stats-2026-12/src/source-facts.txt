@@ -1,0 +1,17 @@
+Canva + The Harris Poll brand report (Canva share view, read Dec 3 2026). Verbatim stat lines:
+- Surveyed 2,827 people across 7 markets about the state of visual communications (C-suite, creative leaders, employees and consumers).
+- 74% of consumers choose where to shop based on how a brand presents itself visually.
+- 85% say a clear, consistent brand image makes them trust a brand more.
+- 90%+ of C-suite and creative leaders agree brand consistency is what keeps customer trust and loyalty intact.
+- 8.5h per week lost to recreating poorly made visual content.
+- 59% of employees say unclear visual communication has weakened their trust in leadership.
+- 63% of employees report increased stress or burnout from unclear, inconsistent visual communication.
+- 49% of creative leaders say their team discards AI output entirely and rebuilds it by hand.
+- 92% of C-suite leaders call brand governance a critical capability for the next 24 months.
+- 94% of the C-suite agree brand consistency can improve with proper training and tools.
+- 91% of creative leaders wish their company offered more training on visual communication tools.
+- Two-thirds of employees say they're expected to create more visual content than two years ago, even though design isn't part of their job.
+- 58% of creative leaders report having to manually correct or rebuild brand elements that AI got wrong.
+- 57% say a designer has to significantly rework AI output before it's usable.
+- 96% of C-suite leaders believe AI keeps their content on brand, while 74% of consumers lose interest when content feels overly AI-generated.
+- $37.5M lost to rework per year (for an org of 2,000 employees creating visual content).
