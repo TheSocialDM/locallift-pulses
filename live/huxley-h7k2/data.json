@@ -1,8 +1,8 @@
 {
  "property": "Huxley Scottsdale",
  "city": "Scottsdale, Arizona",
- "updated": "2026-12-02T05:56:00-07:00",
- "updatedLabel": "Dec 2, 5:56 am Phoenix time",
+ "updated": "2026-12-03T05:58:00-07:00",
+ "updatedLabel": "Dec 3, 5:58 am Phoenix time",
  "rv": {
   "rating": "4.5",
   "count": "29",
@@ -10,7 +10,7 @@
  },
  "feed": [
   {
-   "src": "Google reviews · read today",
+   "src": "Google reviews",
    "date": "Dec 2",
    "tone": "good",
    "title": "4.5 stars on 29 reviews",
@@ -19,7 +19,7 @@
    "linkLabel": "Open Huxley reviews on Google"
   },
   {
-   "src": "Huxley website · checked today",
+   "src": "Huxley website",
    "date": "Dec 2",
    "tone": "info",
    "title": "Our offer: up to 11 weeks free",
@@ -125,11 +125,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 2"
+  "through": "Dec 3"
  },
  "talk": {
-  "checked": "Dec 2",
-  "checkedIso": "2026-12-02",
+  "checked": "Dec 3",
+  "checkedIso": "2026-12-03",
   "offer": "Up to 11 weeks free, limited time, on select lease terms. Ask your manager which homes qualify.",
   "prices": [
    [
@@ -186,8 +186,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 2",
-  "checkedIso": "2026-12-02",
+  "checked": "Dec 3",
+  "checkedIso": "2026-12-03",
   "items": [
    {
     "name": "Broadstone Scottsdale Quarter",
@@ -243,11 +243,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Nov 29. Fees: market data Nov 20. Huxley offer from its website Nov 29. Ratings: market data Nov 20, Huxley read on Google Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 3. Fees: market data Nov 20. Huxley offer from its website Nov 29. Ratings: market data Nov 20, Huxley read on Google Nov 29.",
     "url": "https://www.broadstonescottsdalequarter.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 2",
-    "checkedIso": "2026-12-02"
+    "checked": "Dec 3",
+    "checkedIso": "2026-12-03"
    },
    {
     "name": "The Core Scottsdale",
@@ -303,11 +303,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Nov 29. Fees: market data Nov 20. Huxley offer from its website Nov 29. Ratings: market data Nov 20, Huxley read on Google Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 3. Fees: market data Nov 20. Huxley offer from its website Nov 29. Ratings: market data Nov 20, Huxley read on Google Nov 29.",
     "url": "https://www.corescottsdaleapartments.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 2",
-    "checkedIso": "2026-12-02"
+    "checked": "Dec 3",
+    "checkedIso": "2026-12-03"
    },
    {
     "name": "Residences Kierland",
@@ -363,11 +363,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Nov 29. Fees: market data Nov 20. Huxley offer from its website Nov 29. Ratings: market data Nov 20, Huxley read on Google Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 3. Fees: market data Nov 20. Huxley offer from its website Nov 29. Ratings: market data Nov 20, Huxley read on Google Nov 29.",
     "url": "https://www.residenceskierland.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 2",
-    "checkedIso": "2026-12-02"
+    "checked": "Dec 3",
+    "checkedIso": "2026-12-03"
    }
   ],
   "us": {
@@ -660,9 +660,9 @@
    }
   ],
   "line": "Specials (their own sites Nov 29): Broadstone up to 8 weeks free on select apartments, Residences Kierland up to 8 weeks free, The Core 50% off the first 3 months.",
-  "briefSrc": "Market data 11/20 · Huxley website 12/1 · Google Dec 1",
-  "checked": "Dec 1",
-  "checkedIso": "2026-12-01"
+  "briefSrc": "Market data 11/20 · Huxley website 12/3 · Google Dec 3",
+  "checked": "Dec 3",
+  "checkedIso": "2026-12-03"
  },
  "uploadUrl": "https://www.dropbox.com/request/ckdrfcixo8nz461rql5h",
  "dbxFolder": "Huxley Scottsdale",
