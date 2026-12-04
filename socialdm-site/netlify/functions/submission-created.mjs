@@ -27,6 +27,12 @@ const DISPOSABLE = new Set(("mailinator.com guerrillamail.com guerrillamail.net 
 const PITCH_STRONG = /sponsor|influencer|brand deal|white[ -]?label|outsourc|offshore|virtual assistant|lead generation services|we (can|could) help you (get|grow|rank|increase)|our (services|team) (can|could) help|dear (sir|madam)|business proposal|investment opportunit|cooperat(e|ion) with you|(ui|ux|app|web|website) (design|development) (services|company)|redesign your website|grow your agency|wholesale|dropship/i;
 const PITCH_SOFT = [/collaborat/i, /partnership/i, /your agency/i, /our brand/i, /marketing plans/i, /share more about/i, /opportunity for/i, /mutually beneficial/i];
 
+// Job seekers and "make money" junk (Dec 4 2026: "I want make money by working job", company "Morocco").
+const JOB_SEEKER = /make money|earn money|working job|need (a )?job|looking for (a )?(job|work|employment)|hire me|my (resume|cv)\b|work from home|apply for (a |the )?(job|position)|job (offer|opportunit)|vacanc|internship/i;
+
+// Company field that is just a country, not a business.
+const COUNTRY = /^(morocco|india|pakistan|bangladesh|nigeria|ghana|kenya|egypt|philippines|indonesia|vietnam|algeria|tunisia|usa|us|united states|uk|united kingdom|canada|china|russia|ukraine|brazil|turkey|iran|iraq|sri lanka|nepal|none|n\/a|na|self|personal|individual)$/i;
+
 const withTimeout = (p, ms) => Promise.race([p, new Promise((_, r) => setTimeout(() => r(new Error("timeout")), ms))]);
 
 // Can this domain actually receive mail? Missing MX and A record means a made up address.
@@ -54,6 +60,10 @@ async function flags(d) {
   if (/[Ѐ-ӿ一-鿿]/.test(all)) f.push("foreign script");
   if (/\bseo\b|backlink|crypto|casino|\bloan|viagra|guest post|rank your|first page of google|web design services/i.test(msg)) f.push("sales or spam words");
   if (PITCH_STRONG.test(msg) || PITCH_SOFT.filter(r => r.test(msg)).length >= 2) f.push("vendor or partnership pitch");
+  if (JOB_SEEKER.test(msg)) f.push("job seeker or make money message");
+  if (COUNTRY.test(String(d.company || "").trim())) f.push("company is not a business");
+  const phone = String(d.phone || "").replace(/[\s().-]/g, "");
+  if (/^(\+|00)/.test(phone) && !/^(\+|00)1/.test(phone)) f.push("phone outside US and Canada");
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { f.push("bad email"); return f; }
   const domain = email.split("@")[1];
   if (LOOKALIKE.test(domain)) f.push("lookalike email domain");
