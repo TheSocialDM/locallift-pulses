@@ -1,8 +1,8 @@
 {
  "property": "Stillwater Lakes",
  "city": "Kissimmee, Florida",
- "updated": "2026-12-03T05:58:00-07:00",
- "updatedLabel": "Dec 3, 5:58 am Phoenix time",
+ "updated": "2026-12-04T05:53:00-07:00",
+ "updatedLabel": "Dec 4, 5:53 am Phoenix time",
  "rv": {
   "rating": "4.2",
   "count": "19",
@@ -10,11 +10,19 @@
  },
  "feed": [
   {
+   "src": "Rival watch · their own sites",
+   "date": "Dec 4",
+   "tone": "warn",
+   "title": "The Jamison lowered its starting rents",
+   "body": "Read today: The Jamison 1 bedrooms now start at $1,590 (was $1,650) and 2 bedrooms at $1,799 (was $1,899), base rent before monthly fees, no special posted. Mosaic at Lake Toho 2 bedrooms now from $1,830 (was $1,812, 18 month lease). Cielo View unchanged with 2 months free on select homes.",
+   "action": "Our 1 bedrooms start at $1,552, below The Jamison's $1,590. On 2 bedrooms, ask what total they were quoted with monthly fees."
+  },
+  {
    "src": "MoveInLocal guide · last 7 days",
-   "date": "Nov 27 to Dec 3",
+   "date": "Nov 28 to Dec 4",
    "tone": "info",
    "title": "No visits to your guide this week",
-   "body": "No visits to your guide from Nov 27 to Dec 3, and no Call, Tour or Apply taps."
+   "body": "No visits to your guide from Nov 28 to Dec 4, and no Call, Tour or Apply taps."
   },
   {
    "src": "Rival watch · their own sites",
@@ -154,12 +162,12 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 3"
+  "through": "Dec 4"
  },
  "shortLink": "moveinlocal.com/review/stillwater-lakes",
  "talk": {
-  "checked": "Dec 3",
-  "checkedIso": "2026-12-03",
+  "checked": "Dec 4",
+  "checkedIso": "2026-12-04",
   "offer": "2 months free (50% off 4 months on a 15 month lease), plus $1,200 off move in in Buildings 1 and 2.",
   "prices": [
    [
@@ -219,8 +227,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 3",
-  "checkedIso": "2026-12-03",
+  "checked": "Dec 4",
+  "checkedIso": "2026-12-04",
   "items": [
    {
     "name": "Cielo View",
@@ -285,8 +293,8 @@
     "basis": "Their prices: lowest base rent on their own site. Lease term not shown. Ask what term they were quoted.",
     "url": "https://cieloviewapts.com/floorplans/",
     "feesChecked": "Nov 19",
-    "checked": "Dec 3",
-    "checkedIso": "2026-12-03"
+    "checked": "Dec 4",
+    "checkedIso": "2026-12-04"
    },
    {
     "name": "The Jamison",
@@ -294,16 +302,16 @@
     "special": "No special posted on their listing",
     "from": [
      [
-      "$1,650",
+      "$1,590",
       "1 bed"
      ],
      [
-      "$1,899",
+      "$1,799",
       "2 bed"
      ]
     ],
-    "fees": "Monthly mandatory costs are added on top of base rent: their totals start at $1,766 for a 1 bed and $2,015 for a 2 bed. $500 deposit, $75 application, $250 admin fee, pets $25 a month plus a $350 pet fee, garage $150 a month.",
-    "tip": "Our 1 bedrooms now start lower ($1,552 to their $1,650 base rent). Their 2 bedrooms start $3 lower on base rent, but their totals with monthly fees start at $1,766 and $2,015. No special is posted today. Our deposit is $350 to their $500, and our pet rent and pet fee are lower too.",
+    "fees": "Monthly mandatory costs are added on top of base rent: their totals start at $1,706 for a 1 bed and $1,915 for a 2 bed. $500 deposit, $75 application, $250 admin fee, pets $25 a month plus a $350 pet fee, garage $150 a month.",
+    "tip": "Our 1 bedrooms still start lower ($1,552 to their $1,590 base rent). Their 2 bedrooms now start lower at $1,799 base rent; with monthly fees their totals start at $1,706 for a 1 bed and $1,915 for a 2 bed. No special is posted today. Our deposit is $350 to their $500, and our pet rent and pet fee are lower too.",
     "vs": [
      [
       "Special",
@@ -313,13 +321,13 @@
      ],
      [
       "1 bed from",
-      "$1,650",
+      "$1,590",
       "$1,552",
       "us"
      ],
      [
       "2 bed from",
-      "$1,899",
+      "$1,799",
       "$1,902",
       "them"
      ],
@@ -345,8 +353,8 @@
     "basis": "Their prices: lowest base rent on greystar.com. Mandatory monthly costs are added on top.",
     "url": "https://www.greystar.com/the-jamison-kissimmee-fl/p_16895",
     "feesChecked": "Nov 23",
-    "checked": "Dec 3",
-    "checkedIso": "2026-12-03"
+    "checked": "Dec 4",
+    "checkedIso": "2026-12-04"
    },
    {
     "name": "Mosaic at Lake Toho",
@@ -362,7 +370,7 @@
       "1 bed"
      ],
      [
-      "$1,812",
+      "$1,830",
       "2 bed"
      ]
     ],
@@ -389,7 +397,7 @@
      ],
      [
       "2 bed from",
-      "$1,812",
+      "$1,830",
       "$1,902",
       "them"
      ],
@@ -415,8 +423,8 @@
     "basis": "Their prices: lowest posted rent on their own site, shown on an 18 month lease. Ask what term they were quoted.",
     "url": "https://www.advenirliving.com/laketoho/kissimmee/mosaic-at-lake-toho/conventional/",
     "feesChecked": "Nov 19",
-    "checked": "Dec 3",
-    "checkedIso": "2026-12-03"
+    "checked": "Dec 4",
+    "checkedIso": "2026-12-04"
    }
   ],
   "us": {
@@ -456,18 +464,33 @@
   },
   "changes": [
    {
-    "id": "2026-12-03-mosaic-2bed",
+    "id": "2026-12-04-mosaic-2bed",
     "rival": "Mosaic at Lake Toho",
     "row": "2 bed from",
-    "from": "$1,752",
-    "to": "$1,812",
+    "from": "$1,812",
+    "to": "$1,830",
     "fromLabel": "Lowest was",
     "src": "advenirliving.com",
-    "headline": "Mosaic at Lake Toho 2 bedrooms now start at $1,812",
-    "detail": "Only their B1 2 bedroom (966 sq ft) is listed today, from $1,812 on an 18 month lease, up from $1,752. Still below our $1,902.",
+    "headline": "Mosaic at Lake Toho 2 bedrooms now start at $1,830",
+    "detail": "Their B1 2 bedroom (966 sq ft) now lists from $1,830 on an 18 month lease, up from $1,812. Still below our $1,902.",
     "say": "Ask what lease term they were quoted. Ours is 2 months free on a 15 month lease, plus $1,200 off move in in Buildings 1 and 2.",
-    "verified": "Dec 3",
-    "verifiedIso": "2026-12-03",
+    "verified": "Dec 4",
+    "verifiedIso": "2026-12-04",
+    "flip": true
+   },
+   {
+    "id": "2026-12-04-jamison-2bed",
+    "rival": "The Jamison",
+    "row": "2 bed from",
+    "from": "$1,899",
+    "to": "$1,799",
+    "fromLabel": "Lowest was",
+    "src": "greystar.com",
+    "headline": "The Jamison 2 bedrooms now start at $1,799",
+    "detail": "Their Restore 2 bedroom (1,176 sq ft) now lists $1,799 base rent ($1,915 with monthly fees), down from $1,899. Ours start at $1,902 base rent.",
+    "say": "Ask what total they were quoted with monthly fees. Ours is 2 months free on a 15 month lease, plus $1,200 off move in in Buildings 1 and 2.",
+    "verified": "Dec 4",
+    "verifiedIso": "2026-12-04",
     "flip": true
    },
    {
@@ -486,51 +509,6 @@
     "verifiedIso": "2026-12-02"
    },
    {
-    "id": "2026-12-02-cielo-special",
-    "rival": "Cielo View",
-    "row": "Special",
-    "from": "Nothing posted",
-    "to": "2 months free on select homes",
-    "fromLabel": "Was",
-    "flip": false,
-    "src": "cieloviewapts.com",
-    "headline": "Cielo View posts 2 months free again",
-    "detail": "Their homepage and floor plans now show 2 months free rent, limited time holiday savings on select homes. Prices unchanged: 1 beds from $1,549, 2 beds from $1,859, Wi Fi included.",
-    "say": "Ask which homes and lease term their offer covers. Ours is 2 months free (50% off 4 months on a 15 month lease), plus $1,200 off move in in Buildings 1 and 2.",
-    "verified": "Dec 2",
-    "verifiedIso": "2026-12-02"
-   },
-   {
-    "id": "2026-12-01-jamison-2bed",
-    "rival": "The Jamison",
-    "row": "2 bed from",
-    "from": "$1,849",
-    "to": "$1,899",
-    "fromLabel": "Lowest was",
-    "flip": true,
-    "src": "greystar.com",
-    "headline": "The Jamison 2 bedrooms now start at $1,899",
-    "detail": "Their lowest 2 bedroom base rent is now $1,899 ($2,015 with monthly fees), up from $1,849. Ours start at $1,902 base rent.",
-    "say": "Ask what total they were quoted. Ours is 2 months free on a 15 month lease, a $350 deposit and an extra $1,200 off in Buildings 1 and 2.",
-    "verified": "Dec 1",
-    "verifiedIso": "2026-12-01"
-   },
-   {
-    "id": "2026-12-01-jamison-1bed",
-    "rival": "The Jamison",
-    "row": "1 bed from",
-    "from": "$1,524",
-    "to": "$1,640",
-    "fromLabel": "Lowest was",
-    "flip": false,
-    "src": "greystar.com",
-    "headline": "The Jamison 1 bedrooms now start at $1,640",
-    "detail": "Their lowest 1 bedroom base rent on greystar.com was $1,640 on Dec 1 ($1,756 with monthly fees), up from $1,524. Our 1 bedrooms start lower at $1,552.",
-    "say": "Our 1 bedrooms start at $1,552 with 2 months free on a 15 month lease and a $350 deposit.",
-    "verified": "Dec 1",
-    "verifiedIso": "2026-12-01"
-   },
-   {
     "id": "2026-11-30-cielo-2bed",
     "rival": "Cielo View",
     "row": "2 bed from",
@@ -544,6 +522,36 @@
     "say": "Our 2 bedrooms start at $1,902, and we add 2 months free on a 15 month lease plus $1,200 off move in in Buildings 1 and 2. Ask what total they were quoted.",
     "verified": "Nov 30",
     "verifiedIso": "2026-11-30"
+   },
+   {
+    "id": "2026-12-04-jamison-1bed",
+    "rival": "The Jamison",
+    "row": "1 bed from",
+    "from": "$1,650",
+    "to": "$1,590",
+    "fromLabel": "Lowest was",
+    "src": "greystar.com",
+    "headline": "The Jamison 1 bedrooms now start at $1,590",
+    "detail": "Their Affinity 1 bedroom (876 sq ft) now lists $1,590 base rent ($1,706 with monthly fees), down from $1,650. Ours still start lower at $1,552.",
+    "say": "Our 1 bedrooms start at $1,552, with 2 months free on a 15 month lease and $1,200 off move in in Buildings 1 and 2.",
+    "verified": "Dec 4",
+    "verifiedIso": "2026-12-04",
+    "flip": false
+   },
+   {
+    "id": "2026-12-02-cielo-special",
+    "rival": "Cielo View",
+    "row": "Special",
+    "from": "Nothing posted",
+    "to": "2 months free on select homes",
+    "fromLabel": "Was",
+    "flip": false,
+    "src": "cieloviewapts.com",
+    "headline": "Cielo View posts 2 months free again",
+    "detail": "Their homepage and floor plans now show 2 months free rent, limited time holiday savings on select homes. Prices unchanged: 1 beds from $1,549, 2 beds from $1,859, Wi Fi included.",
+    "say": "Ask which homes and lease term their offer covers. Ours is 2 months free (50% off 4 months on a 15 month lease), plus $1,200 off move in in Buildings 1 and 2.",
+    "verified": "Dec 2",
+    "verifiedIso": "2026-12-02"
    }
   ]
  },
@@ -627,13 +635,13 @@
    ],
    [
     "The Jamison",
-    "$1,650",
-    "$1,899"
+    "$1,590",
+    "$1,799"
    ],
    [
     "Mosaic at Lake Toho",
     "$1,399",
-    "$1,812"
+    "$1,830"
    ]
   ],
   "srh": [
@@ -788,7 +796,7 @@
     "k": "edge",
     "q": "Where do we stand out against rivals?",
     "a": "From the Stillwater Lakes website: resort style pool, grand clubhouse and fireplace lounge, game room and club room, café with free coffee, fitness center, coworking hub and private offices, two dog parks and pet wash, pond and walking path, courtyard with grills, package lockers, EV charging, garages for rent.<ul><li>Deposit: $350 vs $500 at The Jamison and $500 at Mosaic at Lake Toho.</li><li>Pets: $20 a month and a $200 pet fee, vs $25 a month and a $350 pet fee at The Jamison.</li><li>Studios from $1,486 and townhomes. Cielo View has 1 and 2 bedrooms only.</li></ul>",
-    "s": "Stillwater Lakes and rival websites · checked 12/3"
+    "s": "Stillwater Lakes and rival websites · checked 12/4"
    },
    {
     "k": "ops",
@@ -799,26 +807,26 @@
    {
     "k": "why",
     "q": "Why are tours not signing?",
-    "a": "We cannot see each person’s reason, but here is what they see when they compare you:<ul><li>2 rivals list lower starting base rents on 1 bedrooms: Mosaic at Lake Toho $1,399 and Cielo View $1,549, ours $1,552. The Jamison starts at $1,650.</li><li>Mosaic posts up to 8 weeks free, and Cielo View now posts 2 months free on select homes.</li><li>Cielo View has 77 Google reviews to our 19.</li></ul>What wins them back: 2 months free (50% off 4 months on a 15 month lease), plus $1,200 off move in in Buildings 1 and 2, the $350 deposit, studios and townhomes, and a total cost check (The Jamison adds monthly fees, Mosaic prices an 18 month lease).",
-    "s": "Each community’s website · checked 12/3"
+    "a": "We cannot see each person’s reason, but here is what they see when they compare you:<ul><li>2 rivals list lower starting base rents on 1 bedrooms: Mosaic at Lake Toho $1,399 and Cielo View $1,549, ours $1,552. The Jamison starts at $1,590.</li><li>Mosaic posts up to 8 weeks free, and Cielo View now posts 2 months free on select homes.</li><li>Cielo View has 77 Google reviews to our 19.</li></ul>What wins them back: 2 months free (50% off 4 months on a 15 month lease), plus $1,200 off move in in Buildings 1 and 2, the $350 deposit, studios and townhomes, and a total cost check (The Jamison adds monthly fees, Mosaic prices an 18 month lease).",
+    "s": "Each community’s website · checked 12/4"
    },
    {
     "k": "specials",
     "q": "What specials are rivals running?",
     "a": "Mosaic at Lake Toho: up to 8 weeks free, conditions apply. Cielo View: 2 months free on select homes, limited time holiday savings. The Jamison: no special posted. Stillwater Lakes: 2 months free (50% off 4 months on a 15 month lease), plus $1,200 off move in in Buildings 1 and 2.",
-    "s": "Each community’s website · checked 12/3"
+    "s": "Each community’s website · checked 12/4"
    },
    {
     "k": "rivals",
     "q": "Who are we up against?",
-    "a": "Cielo View (1 beds from $1,549, 2 months free on select homes), The Jamison (from $1,650, no special posted, monthly fees added) and Mosaic at Lake Toho (from $1,399, up to 8 weeks free, conditions apply). Stillwater Lakes 1 beds start at $1,552.",
-    "s": "Each community’s website · checked 12/3"
+    "a": "Cielo View (1 beds from $1,549, 2 months free on select homes), The Jamison (from $1,590, no special posted, monthly fees added) and Mosaic at Lake Toho (from $1,399, up to 8 weeks free, conditions apply). Stillwater Lakes 1 beds start at $1,552.",
+    "s": "Each community’s website · checked 12/4"
    },
    {
     "k": "price",
     "q": "Are we priced right?",
-    "a": "1 bed from: Stillwater Lakes $1,552, Cielo View $1,549, The Jamison $1,650, Mosaic at Lake Toho $1,399.<br>2 bed from: Stillwater Lakes $1,902, Cielo View $1,859, The Jamison $1,899, Mosaic at Lake Toho $1,812.<br>Studios from: Stillwater Lakes $1,486, Mosaic at Lake Toho $1,299. Cielo View has no studios.<br>These are base rents. The Jamison adds mandatory monthly costs, Mosaic prices an 18 month lease and ours is on a 15 month lease, so confirm the term before quoting a difference.",
-    "s": "Each community’s website · checked 12/3"
+    "a": "1 bed from: Stillwater Lakes $1,552, Cielo View $1,549, The Jamison $1,590, Mosaic at Lake Toho $1,399.<br>2 bed from: Stillwater Lakes $1,902, Cielo View $1,859, The Jamison $1,799, Mosaic at Lake Toho $1,830.<br>Studios from: Stillwater Lakes $1,486, Mosaic at Lake Toho $1,299. Cielo View has no studios.<br>These are base rents. The Jamison adds mandatory monthly costs, Mosaic prices an 18 month lease and ours is on a 15 month lease, so confirm the term before quoting a difference.",
+    "s": "Each community’s website · checked 12/4"
    },
    {
     "k": "reviews",
@@ -834,8 +842,8 @@
    }
   ],
   "line": "Specials today: Mosaic up to 8 weeks free, conditions apply. Cielo View 2 months free on select homes. The Jamison posts no special.",
-  "briefSrc": "Websites checked 12/3 · Google scan Nov 20",
-  "checked": "Dec 3",
-  "checkedIso": "2026-12-03"
+  "briefSrc": "Websites checked 12/4 · Google scan Nov 20",
+  "checked": "Dec 4",
+  "checkedIso": "2026-12-04"
  }
 }

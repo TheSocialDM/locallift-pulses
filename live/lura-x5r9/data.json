@@ -1,8 +1,8 @@
 {
  "property": "Lura",
  "city": "Las Vegas, Nevada",
- "updated": "2026-12-03T05:58:00-07:00",
- "updatedLabel": "Dec 3, 5:58 am Phoenix time",
+ "updated": "2026-12-04T05:53:00-07:00",
+ "updatedLabel": "Dec 4, 5:53 am Phoenix time",
  "rv": {
   "rating": "4.8",
   "count": "128",
@@ -10,19 +10,19 @@
  },
  "feed": [
   {
-   "src": "MoveInLocal guide · last 7 days",
-   "date": "Nov 27 to Dec 3",
+   "src": "Lura website",
+   "date": "Dec 4",
    "tone": "info",
-   "title": "5 visits to your guide this week",
-   "body": "5 visits to your guide from Nov 27 to Dec 3, one a day on Nov 27, Nov 28, Nov 30, Dec 1 and Dec 2. No Call, Tour or Apply taps."
+   "title": "1 bedrooms now start at $1,870",
+   "body": "luravegas.com still shows Cyber Monday Rate Drops Extended: 2 months free on a 12 month lease plus up to $2,000 in Look and Lease savings, move in by Dec 28. The A3 plan ($1,770) and the 3 bedroom now list no homes, so 1 bedrooms start at $1,870 base rent (A1, available Jan 22, 2027). 2 bedrooms from $2,650 (B1) and the 1 bedroom penthouse at $3,195 are available now.",
+   "action": "The $1,870 and $1,950 1 bedrooms open Jan 22, after the Dec 28 move in date, so confirm with your manager which homes the offer covers before you quote it."
   },
   {
-   "src": "Lura website",
-   "date": "Dec 2",
-   "tone": "good",
-   "title": "Offer read Dec 2: 2 months free",
-   "body": "luravegas.com now calls it Cyber Monday Rate Drops Extended: 2 months free rent on a 12 month lease plus up to $2,000 in Look and Lease savings. Move in by Dec 28. It lists one bedroom homes from $1,475 a month in effective rent with the offer: that is the A3 plan's $1,770 base rent with 2 months free. The B1 two bedroom starts at $2,650 base rent.",
-   "action": "Lead with the move in date. Ask when they want to move, then show the homes that fit before Dec 28."
+   "src": "MoveInLocal guide · last 7 days",
+   "date": "Nov 28 to Dec 4",
+   "tone": "info",
+   "title": "5 visits to your guide this week",
+   "body": "5 visits to your guide from Nov 28 to Dec 4, one a day on Nov 28, Nov 30, Dec 1, Dec 2 and Dec 3. No Call, Tour or Apply taps."
   },
   {
    "src": "Rival watch · their own sites",
@@ -165,17 +165,17 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 3"
+  "through": "Dec 4"
  },
  "shortLink": "moveinlocal.com/review/lura",
  "talk": {
-  "checked": "Dec 3",
-  "checkedIso": "2026-12-03",
+  "checked": "Dec 4",
+  "checkedIso": "2026-12-04",
   "offer": "2 months free on a 12 month lease, plus up to $2,000 in Look and Lease savings. Move in by Dec 28.",
   "prices": [
    [
-    "$1,770",
-    "1 bed base rent from"
+    "$1,870",
+    "1 bed base rent from, available Jan 22"
    ],
    [
     "$2,650",
@@ -186,13 +186,7 @@
     "penthouse base rent from"
    ]
   ],
-  "more": [
-   [
-    "$2,865",
-    "3 bedroom",
-    "base rent from, homes from Feb 25, 2027"
-   ]
-  ]
+  "more": []
  },
  "followups": [],
  "occupancy": null,
@@ -237,8 +231,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 3",
-  "checkedIso": "2026-12-03",
+  "checked": "Dec 4",
+  "checkedIso": "2026-12-04",
   "items": [
    {
     "name": "Jade",
@@ -266,7 +260,7 @@
      [
       "1 bed from",
       "$1,282",
-      "$1,770",
+      "$1,870",
       "them"
      ],
      [
@@ -303,8 +297,8 @@
     "basis": "Their prices: lowest base rent on mark-taylor.com. The 2 bed price is a listed plan with a waitlist. Monthly charges are added on top.",
     "url": "https://www.mark-taylor.com/apartments/nv/las-vegas/jade-apartments/floor-plans",
     "feesChecked": "Nov 24",
-    "checked": "Dec 3",
-    "checkedIso": "2026-12-03"
+    "checked": "Dec 4",
+    "checkedIso": "2026-12-04"
    },
    {
     "name": "Ainsley at The Collective",
@@ -332,7 +326,7 @@
      [
       "1 bed from",
       "$1,326",
-      "$1,770",
+      "$1,870",
       "them"
      ],
      [
@@ -369,8 +363,8 @@
     "basis": "Their prices: lowest base rent on elysianliving.com. Their all in monthly price adds utilities and fees.",
     "url": "https://www.elysianliving.com/property/ainsley-at-the-collective/floor-plans",
     "feesChecked": "Nov 24",
-    "checked": "Dec 3",
-    "checkedIso": "2026-12-03"
+    "checked": "Dec 4",
+    "checkedIso": "2026-12-04"
    },
    {
     "name": "Flatiron LV",
@@ -389,7 +383,7 @@
      [
       "1 bed from",
       "Ask",
-      "$1,770",
+      "$1,870",
       "ask"
      ],
      [
@@ -408,15 +402,15 @@
     "basis": "Their special: read on flatironlv.com today. Their floor plan prices did not load for our check.",
     "url": "https://www.flatironlv.com/",
     "feesChecked": "Nov 24",
-    "checked": "Dec 3",
-    "checkedIso": "2026-12-03"
+    "checked": "Dec 4",
+    "checkedIso": "2026-12-04"
    }
   ],
   "us": {
    "special": "2 months free on a 12 month lease, plus up to $2,000 in Look and Lease savings. Move in by Dec 28",
    "from": [
     [
-     "$1,770",
+     "$1,870",
      "1 bed"
     ],
     [
@@ -463,18 +457,7 @@
  },
  "uploadUrl": "https://www.dropbox.com/request/gqd6ulyc7cx2btz3lhxj",
  "dbxFolder": "Lura Apartments",
- "reminders": [
-  {
-   "where": "events",
-   "emoji": "🤠",
-   "fx": "spark",
-   "title": "National Finals Rodeo starts Thursday, Dec 3",
-   "body": "Dec 3 to 12 at the Thomas and Mack Center. Expect busy evenings in town. Mention it on tours.",
-   "iso": "2026-12-03",
-   "cta": "See the event page ›",
-   "url": "https://travelnevada.com/events/32227/national-finals-rodeo-las-vegas"
-  }
- ],
+ "reminders": [],
  "shots": [
   {
    "img": "outside",
@@ -529,7 +512,7 @@
   "rv": [
    [
     "Lura",
-    "$1,770",
+    "$1,870",
     "$2,650"
    ],
    [
@@ -699,7 +682,7 @@
     "k": "edge",
     "q": "Where do we stand out against rivals?",
     "a": "From the Lura website: Walk to the Strip over the Harmon Bridge, Sky Lounge with Strip views, free gated garage parking, resort style pool, firepit lounge and BBQ grills, 24/7 athletic center, The Hive coworking, clubhouse and TV lounge, EV charging, 24/7 package lockers, 10 foot ceilings, full size washer and dryer.<ul><li>Google rating: 4.8 on 128 reviews, the highest of the communities on this page.</li><li>Free gated garage parking and a walk to the Strip over the Harmon Bridge.</li><li>Pets: $50 a month and a $500 pet fee, no weight limits, up to 3 pets.</li></ul>",
-    "s": "Lura and rival websites · checked 12/3"
+    "s": "Lura and rival websites · checked 12/4"
    },
    {
     "k": "ops",
@@ -710,26 +693,26 @@
    {
     "k": "why",
     "q": "Why are tours not signing?",
-    "a": "We cannot see each person’s reason, but here is what they see when they compare you:<ul><li>Jade and Ainsley list lower starting base rents. 1 beds: Ainsley $1,326, Jade $1,282, ours $1,770.</li><li>Ainsley posts up to 10 weeks free plus a $1,000 gift card, and Jade up to 8 weeks free.</li></ul>What wins them back: 2 months free on a 12 month lease, plus up to $2,000 in Look and Lease savings. Move in by Dec 28, the walk to the Strip, free garage parking, our 4.8 rating and a total cost check (both add monthly charges on top of base rent).",
-    "s": "Each community’s website · checked 12/3"
+    "a": "We cannot see each person’s reason, but here is what they see when they compare you:<ul><li>Jade and Ainsley list lower starting base rents. 1 beds: Ainsley $1,326, Jade $1,282, ours $1,870.</li><li>Ainsley posts up to 10 weeks free plus a $1,000 gift card, and Jade up to 8 weeks free.</li></ul>What wins them back: 2 months free on a 12 month lease, plus up to $2,000 in Look and Lease savings. Move in by Dec 28, the walk to the Strip, free garage parking, our 4.8 rating and a total cost check (both add monthly charges on top of base rent).",
+    "s": "Each community’s website · checked 12/4"
    },
    {
     "k": "specials",
     "q": "What specials are rivals running?",
     "a": "Ainsley at The Collective: up to 10 weeks free plus a $1,000 gift card, move in by Dec 15, restrictions apply. Jade: up to 8 weeks free on base rent, restrictions apply. Flatiron LV: 1 month free on select move in ready homes, restrictions apply. Lura: 2 months free on a 12 month lease, plus up to $2,000 in Look and Lease savings. Move in by Dec 28.",
-    "s": "Each community’s website · checked 12/3"
+    "s": "Each community’s website · checked 12/4"
    },
    {
     "k": "rivals",
     "q": "Who are we up against?",
-    "a": "Jade on W Twain Ave (1 beds from $1,282, up to 8 weeks free), Ainsley at The Collective on Paradise Rd (1 beds from $1,326, up to 10 weeks free plus a gift card) and Flatiron LV by the Palms (1 month free on select homes). Lura 1 beds start at $1,770.",
-    "s": "Each community’s website · checked 12/3"
+    "a": "Jade on W Twain Ave (1 beds from $1,282, up to 8 weeks free), Ainsley at The Collective on Paradise Rd (1 beds from $1,326, up to 10 weeks free plus a gift card) and Flatiron LV by the Palms (1 month free on select homes). Lura 1 beds start at $1,870.",
+    "s": "Each community’s website · checked 12/4"
    },
    {
     "k": "price",
     "q": "Are we priced right?",
-    "a": "1 bed from: Lura $1,770, Jade $1,282, Ainsley $1,326.<br>2 bed from: Lura $2,650, Jade $1,855 (waitlist plan), Ainsley $1,843.<br>Flatiron LV prices did not load for today’s check.<br>These are base rents. Lura’s website shows totals with $200 in mandatory monthly fees, Jade and Ainsley add their own monthly charges, and specials differ, so compare totals on the same lease term.",
-    "s": "Each community’s website · checked 12/3"
+    "a": "1 bed from: Lura $1,870, Jade $1,282, Ainsley $1,326.<br>2 bed from: Lura $2,650, Jade $1,855 (waitlist plan), Ainsley $1,843.<br>Flatiron LV prices did not load for today’s check.<br>These are base rents. Lura’s website shows totals with $200 in mandatory monthly fees, Jade and Ainsley add their own monthly charges, and specials differ, so compare totals on the same lease term.",
+    "s": "Each community’s website · checked 12/4"
    },
    {
     "k": "reviews",
@@ -745,8 +728,8 @@
    }
   ],
   "line": "Specials today: Ainsley up to 10 weeks free, Jade up to 8 weeks free.",
-  "briefSrc": "Websites checked 12/3 · Google scan Nov 20",
-  "checked": "Dec 3",
-  "checkedIso": "2026-12-03"
+  "briefSrc": "Websites checked 12/4 · Google scan Nov 20",
+  "checked": "Dec 4",
+  "checkedIso": "2026-12-04"
  }
 }

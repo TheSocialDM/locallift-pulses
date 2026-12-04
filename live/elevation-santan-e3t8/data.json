@@ -1,8 +1,8 @@
 {
  "property": "Elevation SanTan",
  "city": "Gilbert, Arizona",
- "updated": "2026-12-03T05:58:00-07:00",
- "updatedLabel": "Dec 3, 5:58 am Phoenix time",
+ "updated": "2026-12-04T05:53:00-07:00",
+ "updatedLabel": "Dec 4, 5:53 am Phoenix time",
  "rv": {
   "rating": "4.4",
   "count": "120",
@@ -118,11 +118,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 3"
+  "through": "Dec 4"
  },
  "talk": {
-  "checked": "Dec 3",
-  "checkedIso": "2026-12-03",
+  "checked": "Dec 4",
+  "checkedIso": "2026-12-04",
   "offer": "Up to 10 weeks free on select homes and lease terms, while supplies last. Ask your manager which homes qualify.",
   "prices": [
    [
@@ -229,11 +229,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 3. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 4. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
     "url": "https://www.flatsatsantan.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 3",
-    "checkedIso": "2026-12-03"
+    "checked": "Dec 4",
+    "checkedIso": "2026-12-04"
    },
    {
     "name": "SanTan by Baron",
@@ -283,11 +283,11 @@
       "ask"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 3. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 4. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
     "url": "https://www.santanbybaron.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 3",
-    "checkedIso": "2026-12-03"
+    "checked": "Dec 4",
+    "checkedIso": "2026-12-04"
    },
    {
     "name": "Redstone at SanTan Village",
@@ -387,23 +387,7 @@
     ]
    ]
   },
-  "changes": [
-   {
-    "id": "2026-11-26-baron-special",
-    "rival": "SanTan by Baron",
-    "row": "Special",
-    "from": "8 weeks free plus 6 months free garage",
-    "to": "Up to 8 weeks free",
-    "fromLabel": "Was",
-    "flip": false,
-    "src": "santanbybaron.com",
-    "headline": "SanTan by Baron now posts up to 8 weeks free",
-    "detail": "Their homepage shows up to 8 weeks free this season. The 6 months free garage is not shown today.",
-    "say": "Ours is up to 10 weeks free on select homes. Ask what they were quoted.",
-    "verified": "Nov 26",
-    "verifiedIso": "2026-11-26"
-   }
-  ]
+  "changes": []
  },
  "market": {
   "rvh": [
@@ -647,9 +631,9 @@
    }
   ],
   "line": "Specials (their own sites Nov 29): The Flats up to 8 weeks free plus fees waived on a same day lease, SanTan by Baron up to 8 weeks free.",
-  "briefSrc": "Rival websites 12/3 (Redstone 12/1) · market data 11/20 · Elevation SanTan website 12/3 · Google Dec 3",
-  "checked": "Dec 3",
-  "checkedIso": "2026-12-03"
+  "briefSrc": "Rival websites 12/4 (Redstone 12/1) · market data 11/20 · Elevation SanTan website 12/4 · Google Dec 4",
+  "checked": "Dec 4",
+  "checkedIso": "2026-12-04"
  },
  "uploadUrl": "https://www.dropbox.com/request/tarrxzwgs7sfi06vmdc0",
  "dbxFolder": "Elevation SanTan",
