@@ -1,8 +1,8 @@
 {
  "property": "Elevation SanTan",
  "city": "Gilbert, Arizona",
- "updated": "2026-12-04T05:53:00-07:00",
- "updatedLabel": "Dec 4, 5:53 am Phoenix time",
+ "updated": "2026-12-05T05:55:00-07:00",
+ "updatedLabel": "Dec 5, 5:55 am Phoenix time",
  "rv": {
   "rating": "4.4",
   "count": "120",
@@ -53,7 +53,7 @@
   [
    "4.4",
    "Google rating",
-   "120 reviews, read Nov 29"
+   "120 reviews, read Dec 5"
   ],
   [
    "96.6%",
@@ -121,8 +121,8 @@
   "through": "Dec 4"
  },
  "talk": {
-  "checked": "Dec 4",
-  "checkedIso": "2026-12-04",
+  "checked": "Dec 5",
+  "checkedIso": "2026-12-05",
   "offer": "Up to 10 weeks free on select homes and lease terms, while supplies last. Ask your manager which homes qualify.",
   "prices": [
    [
@@ -232,8 +232,8 @@
     "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 4. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
     "url": "https://www.flatsatsantan.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 4",
-    "checkedIso": "2026-12-04"
+    "checked": "Dec 5",
+    "checkedIso": "2026-12-05"
    },
    {
     "name": "SanTan by Baron",
@@ -286,8 +286,8 @@
     "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 4. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
     "url": "https://www.santanbybaron.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 4",
-    "checkedIso": "2026-12-04"
+    "checked": "Dec 5",
+    "checkedIso": "2026-12-05"
    },
    {
     "name": "Redstone at SanTan Village",
