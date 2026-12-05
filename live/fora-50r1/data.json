@@ -1,8 +1,8 @@
 {
  "property": "Fora",
  "city": "Las Vegas, Nevada",
- "updated": "2026-12-04T05:53:00-07:00",
- "updatedLabel": "Dec 4, 5:53 am Phoenix time",
+ "updated": "2026-12-05T05:55:00-07:00",
+ "updatedLabel": "Dec 5, 5:55 am Phoenix time",
  "rv": {
   "rating": "4.5",
   "count": "135",
@@ -11,17 +11,39 @@
  "feed": [
   {
    "src": "Rival watch · their own sites",
-   "date": "Dec 4",
-   "tone": "info",
-   "title": "The Pearl 1 bedrooms now from $1,383",
-   "body": "Read today: The Pearl at St. Rose 1 bedrooms now start at $1,383 (was $1,349), 2 bedrooms still $1,378, no rent until 2027. Positano (6 weeks free on select homes plus a $250 look and lease bonus on select 2 and 3 bedrooms) and Marlowe South Las Vegas ($1,540 and $1,895, no special posted) are unchanged."
+   "date": "Dec 5",
+   "tone": "warn",
+   "title": "Positano now starts below us on 1 bedrooms",
+   "body": "Read today: Positano lists a 735 sq ft 1 bedroom from $1,439 base rent (was $1,580) and a 1,034 sq ft 2 bedroom from $1,404 (was $1,450), on a 15 month lease, with 6 weeks free on select homes. The Pearl 1 bedrooms now from $1,377 (was $1,383). Marlowe South Las Vegas unchanged ($1,540 and $1,895).",
+   "action": "Lead with size and the offer: our 1 bedrooms are 805 sq ft, moving in now means $0 rent until 2027 on qualifying homes, and covered parking is free. Ask what total and term they were quoted."
   },
   {
    "src": "MoveInLocal guide · last 7 days",
-   "date": "Nov 28 to Dec 4",
+   "date": "Nov 29 to Dec 5",
    "tone": "info",
-   "title": "1 visit to your guide this week",
-   "body": "1 visit to your guide on Nov 30, and no Call, Tour or Apply taps from Nov 28 to Dec 4."
+   "title": "2 visits to your guide this week",
+   "body": "2 visits to your guide, both on Nov 30, and no Call, Tour or Apply taps from Nov 29 to Dec 5."
+  },
+  {
+   "src": "Weekly Pulse · Google Maps",
+   "date": "Dec 4",
+   "tone": "good",
+   "title": "1st at your front door",
+   "body": "On \"apartments for rent las vegas\" you are 1st at your door for the seventh scan running, in the top three at 4 of 49 map points (5 on Nov 27) and inside the top 20 at 6."
+  },
+  {
+   "src": "Weekly Pulse · AI answers",
+   "date": "Dec 4",
+   "tone": "info",
+   "title": "AI answers name you in 12 of 96",
+   "body": "All three assistants answered this week, up from 10 of 96 on the Oct 3 panel the score rests on."
+  },
+  {
+   "src": "Rival watch · their own sites",
+   "date": "Dec 4",
+   "tone": "info",
+   "title": "The Pearl 1 bedrooms now from $1,383",
+   "body": "Read Dec 4: The Pearl at St. Rose 1 bedrooms now start at $1,383 (was $1,349), 2 bedrooms still $1,378, no rent until 2027. Positano (6 weeks free on select homes plus a $250 look and lease bonus on select 2 and 3 bedrooms) and Marlowe South Las Vegas ($1,540 and $1,895, no special posted) are unchanged."
   },
   {
    "src": "Rival watch · their own sites",
@@ -30,34 +52,12 @@
    "title": "Two rivals post big specials",
    "body": "The Pearl at St. Rose: no rent until 2027, restrictions apply; 1 bedrooms from $1,350, 2 bedrooms now from $1,378 (was $1,388). Positano: 6 weeks free on select homes plus a $250 look and lease bonus on select 2 and 3 bedrooms, move in by Dec 31. Marlowe South Las Vegas: no special posted on their listing Dec 2.",
    "action": "Ask what total monthly price, home size and lease term they were quoted, then compare it with ours on the same terms."
-  },
-  {
-   "src": "Fora website",
-   "date": "Dec 2",
-   "tone": "good",
-   "title": "Offer read Dec 2: $0 rent until 2027",
-   "body": "foravegas.com shows \"Move In Now and Pay $0 Rent Until 2027\" and \"Move In 2027 for 1 Month FREE Rent\". Base rents start at $1,568 for a 1 bedroom (A1, $1,738 a month total with required monthly fees; select 1 beds are already reduced and do not get the extra month free) and $1,987 for a 2 bedroom (B1, $2,157 total). The C1 three bedroom is $3,338 base rent.",
-   "action": "Ask the move in date first. Now means $0 rent until 2027, a 2027 move in means 1 month free. Confirm which homes qualify with your manager."
-  },
-  {
-   "src": "Weekly Pulse · Google Maps",
-   "date": "Nov 27",
-   "tone": "good",
-   "title": "1st at your front door",
-   "body": "On \"apartments for rent las vegas\" you are 1st at your door for the sixth scan running, in the top three at 5 of 49 map points (4 on Nov 20) and inside the top 20 at 6."
-  },
-  {
-   "src": "Weekly Pulse · AI answers",
-   "date": "Nov 27",
-   "tone": "info",
-   "title": "AI answers name you in 8 of 64",
-   "body": "7 of them recommend you. On the same two assistants, Nov 20 named you in 9."
   }
  ],
  "score": {
-  "index": 61,
+  "index": 60,
   "prev": 61,
-  "date": "Nov 27 Weekly Pulse",
+  "date": "Dec 4 Weekly Pulse",
   "parts": [
    [
     "Reputation",
@@ -69,11 +69,11 @@
    ],
    [
     "Map",
-    23
+    21
    ],
    [
     "Website",
-    86
+    84
    ],
    [
     "AI answers",
@@ -85,26 +85,26 @@
   [
    "4.5",
    "Google rating",
-   "135 reviews, read Nov 29"
+   "135 reviews, read Dec 5"
   ],
   [
    "1st",
    "At your front door",
-   "Google Maps, Nov 27"
+   "Google Maps, Dec 4"
   ],
   [
-   "8 of 64",
+   "12 of 96",
    "AI answers name you",
-   "Panel of Nov 27"
+   "Panel of Dec 4"
   ],
   [
    "6 of 49",
    "Map points in top 20",
-   "Scan of Nov 27"
+   "Scan of Dec 4"
   ]
  ],
  "rivals": {
-  "date": "Nov 27 map scan",
+  "date": "Dec 4 map scan",
   "rows": [
    [
     "The Pearl at St. Rose",
@@ -117,32 +117,32 @@
     "Arista",
     "4.5",
     61,
-    10,
-    32
+    11,
+    31
    ],
    [
     "Desert Sky",
     "4.4",
-    151,
-    13,
-    42
+    152,
+    11,
+    41
    ],
    [
     "Evolve",
     "4.4",
-    539,
-    7,
-    28
+    540,
+    6,
+    27
    ],
    [
     "Fora (you)",
     "4.5",
     135,
-    5,
+    4,
     6
    ]
   ],
-  "note": "Map ranks from the Nov 27 scan. Review counts as last read."
+  "note": "Map ranks from the Dec 4 scan. Review counts as last read."
  },
  "ask": {
   "title": "This week: ask for one review",
@@ -167,8 +167,8 @@
  },
  "shortLink": "moveinlocal.com/review/fora",
  "talk": {
-  "checked": "Dec 4",
-  "checkedIso": "2026-12-04",
+  "checked": "Dec 5",
+  "checkedIso": "2026-12-05",
   "offer": "Black Friday Flash Sale: move in now and pay $0 rent through Dec 31, 2026, or move in during 2027 for 1 month free rent. Select 1 beds are already reduced and do not get the extra month free.",
   "prices": [
    [
@@ -229,8 +229,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 4",
-  "checkedIso": "2026-12-04",
+  "checked": "Dec 5",
+  "checkedIso": "2026-12-05",
   "items": [
    {
     "name": "The Pearl at St. Rose",
@@ -238,7 +238,7 @@
     "special": "No rent until 2027, restrictions apply",
     "from": [
      [
-      "$1,383",
+      "$1,377",
       "1 bed"
      ],
      [
@@ -246,7 +246,7 @@
       "2 bed"
      ]
     ],
-    "fees": "Their floor plans page lists base rent only: 1 bed (708 sq ft) from $1,383, 2 bed (965 sq ft) from $1,378, 3 bed (1,072 sq ft) from $1,567. Deposit and pet fees not posted there.",
+    "fees": "Their floor plans page lists base rent only: 1 bed (708 sq ft) from $1,377, 2 bed (965 sq ft) from $1,378, 3 bed (1,072 sq ft) from $1,567. Deposit and pet fees not posted there.",
     "tip": "Their offer matches ours, and their base rents start lower on smaller homes: a 708 sq ft 1 bed against our 805, a 965 sq ft 2 bed against our 1,150. Compare size and total. Fora has the speakeasy lounge, Sky Lounge with mountain views, coworking studios and free covered parking.",
     "vs": [
      [
@@ -257,7 +257,7 @@
      ],
      [
       "1 bed from",
-      "$1,383",
+      "$1,377",
       "$1,568",
       "them"
      ],
@@ -301,8 +301,8 @@
     "basis": "Their prices: lowest base rent on rentthepearl.com today. Google rating: review count from the Nov 27 Pulse.",
     "url": "https://www.rentthepearl.com/floorplans",
     "feesChecked": "Nov 24",
-    "checked": "Dec 4",
-    "checkedIso": "2026-12-04"
+    "checked": "Dec 5",
+    "checkedIso": "2026-12-05"
    },
    {
     "name": "Positano",
@@ -310,16 +310,16 @@
     "special": "6 weeks free on select homes plus a $250 look and lease bonus on select 2 and 3 bedrooms, move in by Dec 31, restrictions apply",
     "from": [
      [
-      "$1,580",
+      "$1,439",
       "1 bed"
      ],
      [
-      "$1,450",
+      "$1,404",
       "2 bed"
      ]
     ],
-    "fees": "Their site also shows a total monthly price with mandatory charges: 1 bed (751 sq ft) from $1,686, 2 bed (995 sq ft) from $1,544.",
-    "tip": "Their base rents start lower on smaller homes: a 751 sq ft 1 bed against our 805, a 995 sq ft 2 bed against our 1,150. Ask which homes their 6 weeks covers and the lease term. Fora has the speakeasy lounge, coworking studios and free covered parking.",
+    "fees": "Their site also shows a total monthly price with mandatory charges: 1 bed (735 sq ft) from $1,545, 2 bed (1,034 sq ft) from $1,510.",
+    "tip": "Their base rents now start lower on both bed types, on a 15 month lease: a 735 sq ft 1 bed against our 805, a 1,034 sq ft 2 bed against our 1,150. Ask which homes their 6 weeks covers and the lease term. Fora has the speakeasy lounge, coworking studios and free covered parking.",
     "vs": [
      [
       "Special",
@@ -329,25 +329,25 @@
      ],
      [
       "1 bed from",
-      "$1,580",
+      "$1,439",
       "$1,568",
-      "us"
+      "them"
      ],
      [
       "2 bed from",
-      "$1,450",
+      "$1,404",
       "$1,987",
       "them"
      ],
      [
       "1 bed size",
-      "751 sq ft",
+      "735 sq ft",
       "805 sq ft",
       "us"
      ],
      [
       "2 bed size",
-      "995 sq ft",
+      "1,034 sq ft",
       "1,150 sq ft",
       "us"
      ],
@@ -364,11 +364,11 @@
       "ask"
      ]
     ],
-    "basis": "Their prices: lowest base rent on ovationco.com today. Their total monthly price adds $106 in mandatory charges. Google rating: Nov 20 map scan.",
+    "basis": "Their prices: lowest base rent on ovationco.com Dec 5, 15 month lease. Their total monthly price adds $106 in mandatory charges. Google rating: Nov 20 map scan.",
     "url": "https://ovationco.com/property/positano/apartments/",
     "feesChecked": "Nov 24",
-    "checked": "Dec 4",
-    "checkedIso": "2026-12-04"
+    "checked": "Dec 5",
+    "checkedIso": "2026-12-05"
    },
    {
     "name": "Marlowe South Las Vegas",
@@ -421,8 +421,8 @@
     "basis": "Their prices: lowest base rent on greystar.com today. Google rating: Nov 20 map scan.",
     "url": "https://www.greystar.com/properties/las-vegas-nv/marlowe-south-las-vegas/floorplans",
     "feesChecked": "Nov 24",
-    "checked": "Dec 4",
-    "checkedIso": "2026-12-04"
+    "checked": "Dec 5",
+    "checkedIso": "2026-12-05"
    }
   ],
   "us": {
@@ -460,33 +460,48 @@
   },
   "changes": [
    {
-    "id": "2026-12-04-pearl-1bed",
-    "rival": "The Pearl at St. Rose",
+    "id": "2026-12-05-positano-1bed",
+    "rival": "Positano",
     "row": "1 bed from",
-    "from": "$1,349",
-    "to": "$1,383",
+    "from": "$1,580",
+    "to": "$1,439",
     "fromLabel": "Lowest was",
-    "src": "rentthepearl.com",
-    "headline": "The Pearl 1 bedrooms now start at $1,383",
-    "detail": "Their A1 one bedroom (708 sq ft) now lists $1,383, up from $1,349, with 1 available. Our 1 bedrooms start at $1,568 (805 sq ft).",
-    "say": "Compare size and total: our 1 bedrooms are 805 sq ft, moving in now means $0 rent until 2027 here too, and covered parking is free.",
-    "verified": "Dec 4",
-    "verifiedIso": "2026-12-04",
+    "src": "ovationco.com",
+    "headline": "Positano 1 bedrooms now start at $1,439",
+    "detail": "Their lowest 1 bedroom (735 sq ft, 15 month lease) now lists $1,439 base rent ($1,545 with mandatory charges), below our $1,568. Yesterday their lowest was $1,580.",
+    "say": "Our 1 bedrooms are 805 sq ft, moving in now means $0 rent until 2027 on qualifying homes, and covered parking is free. Ask what total and term they were quoted.",
+    "verified": "Dec 5",
+    "verifiedIso": "2026-12-05",
     "flip": true
    },
    {
-    "id": "2026-12-03-positano-2bed",
+    "id": "2026-12-05-positano-2bed",
     "rival": "Positano",
     "row": "2 bed from",
-    "from": "$1,465",
-    "to": "$1,450",
+    "from": "$1,450",
+    "to": "$1,404",
     "fromLabel": "Lowest was",
     "src": "ovationco.com",
-    "headline": "Positano 2 bedrooms now start at $1,450",
-    "detail": "Their lowest listed 2 bedroom now shows $1,450 base rent, below the $1,465 they showed before. Our 2 bedrooms start at $1,987 (1,150 sq ft).",
-    "say": "Ask the size and lease term behind that price. Ours is $0 rent until 2027 when you move in now, plus the speakeasy lounge, coworking studios and covered parking.",
-    "verified": "Dec 3",
-    "verifiedIso": "2026-12-03",
+    "headline": "Positano 2 bedrooms now start at $1,404",
+    "detail": "Their lowest 2 bedroom (1,034 sq ft, 15 month lease) now lists $1,404 base rent ($1,510 with mandatory charges), down from $1,450. Ours start at $1,987 for 1,150 sq ft.",
+    "say": "Compare size and total: our 2 bedrooms are 1,150 sq ft, and moving in now means $0 rent until 2027 on qualifying homes.",
+    "verified": "Dec 5",
+    "verifiedIso": "2026-12-05",
+    "flip": true
+   },
+   {
+    "id": "2026-12-05-pearl-1bed",
+    "rival": "The Pearl at St. Rose",
+    "row": "1 bed from",
+    "from": "$1,383",
+    "to": "$1,377",
+    "fromLabel": "Lowest was",
+    "src": "rentthepearl.com",
+    "headline": "The Pearl 1 bedrooms now start at $1,377",
+    "detail": "Their A1 one bedroom (708 sq ft) now lists $1,377, down from $1,383, with 1 available. Our 1 bedrooms start at $1,568 (805 sq ft).",
+    "say": "Compare size and total: our 1 bedrooms are 805 sq ft, moving in now means $0 rent until 2027 at Fora on qualifying homes, and covered parking is free.",
+    "verified": "Dec 5",
+    "verifiedIso": "2026-12-05",
     "flip": true
    },
    {
@@ -568,13 +583,13 @@
    ],
    [
     "The Pearl at St. Rose",
-    "$1,383",
+    "$1,377",
     "$1,378"
    ],
    [
     "Positano",
-    "$1,580",
-    "$1,450"
+    "$1,439",
+    "$1,404"
    ],
    [
     "Marlowe South Las Vegas",
@@ -590,7 +605,7 @@
   "sr": [],
   "pts": [
    "Our offer: Black Friday Flash Sale, move in now and pay $0 rent through Dec 31, 2026, or move in during 2027 for 1 month free rent (select 1 beds already reduced, no extra month), plus extra savings for Preferred Employers and First Responders. Confirm which homes qualify with your manager.",
-   "The Pearl lists a lower starting 1 bed base rent, and both list lower 2 bed rents, on smaller homes, so compare size and total on the same lease term.",
+   "The Pearl, Positano and Marlowe list lower starting 1 bed base rents, and The Pearl and Positano list lower 2 bed rents, on smaller homes, so compare size and total on the same lease term.",
    "Our 4.5 Google rating is above The Pearl and Positano. Lead with the speakeasy lounge, bigger homes and free covered parking."
   ],
   "cards": [
@@ -602,7 +617,7 @@
     ],
     "h": "Use these on every tour",
     "b": "Speakeasy style lounge, Sky Lounge with mountain views, free covered parking, resort style pool, premium gym with spin and yoga, coworking studios, resident media room, BBQ stations and firepit lounge, dog park and pet spa, four EV chargers, smart home with keyless entry, full size washer and gas dryer, 9 foot ceilings, walk in closets.",
-    "src": "Fora and rival websites · checked 11/29",
+    "src": "Fora and rival websites · checked 12/5",
     "cmp": {
      "cols": [
       "Fora",
@@ -620,13 +635,13 @@
        "1 bed sq ft",
        "805",
        "708",
-       "751"
+       "735"
       ],
       [
        "2 bed sq ft",
        "1,150",
        "965",
-       "995"
+       "1,034"
       ]
      ]
     },
@@ -650,7 +665,7 @@
     ],
     "h": "The Pearl matches our offer",
     "b": "Fora: Black Friday Flash Sale, move in now and pay $0 rent through Dec 31, 2026, or move in during 2027 for 1 month free rent (select 1 beds already reduced, no extra month), plus extra savings for Preferred Employers and First Responders. Confirm which homes qualify with your manager. The Pearl at St. Rose: no rent until 2027, restrictions apply. Positano: 6 weeks free on select homes plus a $250 look and lease bonus on select 2 and 3 bedrooms, move in by Dec 31, restrictions apply. Marlowe South Las Vegas: no special posted on their listing today.",
-    "src": "Each community’s website · checked 11/29",
+    "src": "Each community’s website · checked 12/5",
     "list": [
      [
       "Fora",
@@ -683,8 +698,8 @@
     ],
     "h": "The Pearl and Positano list lower starting rents",
     "t": "rivals",
-    "src": "Each community’s website · checked 11/29",
-    "more": "Base rents on smaller homes: their 1 and 2 bedrooms are 54 to 185 square feet smaller than ours. Positano adds mandatory monthly charges on top. Marlowe lists 1 beds from $1,540 and 2 beds from $1,895."
+    "src": "Each community’s website · checked 12/5",
+    "more": "Base rents on smaller homes: their 1 and 2 bedrooms are 70 to 185 square feet smaller than ours. Positano adds mandatory monthly charges on top. Marlowe lists 1 beds from $1,540 and 2 beds from $1,895."
    },
    {
     "lab": "GOOGLE REVIEWS",
@@ -694,7 +709,7 @@
     ],
     "h": "Our 4.5 beats The Pearl and Positano",
     "b": "Our rating is 4.5 from 135 Google reviews. The Pearl at St. Rose is at 4.1 (267), Positano 4.3 (161) and Marlowe South Las Vegas 4.9 (74).",
-    "src": "Google reviews Nov 29 · The Pearl from the Nov 27 Pulse · other rival ratings from the Nov 20 map scan",
+    "src": "Google reviews Dec 5 · rival ratings from the Dec 4 Weekly Pulse",
     "stats": [
      [
       "4.5",
@@ -718,12 +733,12 @@
      "Signal"
     ],
     "h": "AI assistants name Fora",
-    "b": "Named in 8 of 64 answers to renter questions.",
-    "src": "AI answer panel · Nov 27",
+    "b": "Named in 12 of 96 answers to renter questions.",
+    "src": "AI answer panel · Dec 4",
     "stats": [
      [
-      "8",
-      "of 64 AI answers name you"
+      "12",
+      "of 96 AI answers name you"
      ]
     ]
    }
@@ -732,8 +747,8 @@
    {
     "k": "edge",
     "q": "Where do we stand out against rivals?",
-    "a": "From the Fora website: Speakeasy style lounge, Sky Lounge with mountain views, free covered parking, resort style pool, premium gym with spin and yoga, coworking studios, resident media room, BBQ stations and firepit lounge, dog park and pet spa, four EV chargers, smart home with keyless entry, full size washer and gas dryer, 9 foot ceilings, walk in closets.<ul><li>Google rating: 4.5 on 135 reviews, above The Pearl at St. Rose and Positano.</li><li>Bigger homes: our 1 bed is 805 sq ft and our B1 2 bed is 1,150 sq ft, against 708 and 965 at The Pearl and 751 and 995 at Positano.</li><li>Free covered parking. Marlowe lists covered parking at $25 a month.</li><li>Pets: $50 a month and a $500 pet fee, no weight limits, up to 3 pets.</li></ul>",
-    "s": "Fora and rival websites · checked 12/4"
+    "a": "From the Fora website: Speakeasy style lounge, Sky Lounge with mountain views, free covered parking, resort style pool, premium gym with spin and yoga, coworking studios, resident media room, BBQ stations and firepit lounge, dog park and pet spa, four EV chargers, smart home with keyless entry, full size washer and gas dryer, 9 foot ceilings, walk in closets.<ul><li>Google rating: 4.5 on 135 reviews, above The Pearl at St. Rose and Positano.</li><li>Bigger homes: our 1 bed is 805 sq ft and our B1 2 bed is 1,150 sq ft, against 708 and 965 at The Pearl and 735 and 1,034 at Positano.</li><li>Free covered parking. Marlowe lists covered parking at $25 a month.</li><li>Pets: $50 a month and a $500 pet fee, no weight limits, up to 3 pets.</li></ul>",
+    "s": "Fora and rival websites · checked 12/5"
    },
    {
     "k": "ops",
@@ -744,42 +759,42 @@
    {
     "k": "why",
     "q": "Why are tours not signing?",
-    "a": "We cannot see each person’s reason, but here is what they see when they compare you:<ul><li>The Pearl and Marlowe list lower starting base rents; Positano is lower on 2 beds only. 1 bedroom from: The Pearl $1,383, Fora $1,568, Positano $1,580.</li><li>The Pearl runs a similar no rent until 2027 offer, and Positano posts 6 weeks free on select homes.</li></ul>What wins them back: our offer (Black Friday Flash Sale, $0 rent through Dec 31, 2026 or 1 month free on a 2027 move in), bigger homes, free covered parking, the speakeasy lounge, our 4.5 rating and a total cost check on the same size and term. Confirm which homes qualify with your manager.",
-    "s": "Each community’s website · checked 12/4"
+    "a": "We cannot see each person’s reason, but here is what they see when they compare you:<ul><li>The Pearl, Positano and Marlowe list lower starting base rents. 1 bedroom from: The Pearl $1,377, Positano $1,439, Fora $1,568.</li><li>The Pearl runs a similar no rent until 2027 offer, and Positano posts 6 weeks free on select homes.</li></ul>What wins them back: our offer (Black Friday Flash Sale, $0 rent through Dec 31, 2026 or 1 month free on a 2027 move in), bigger homes, free covered parking, the speakeasy lounge, our 4.5 rating and a total cost check on the same size and term. Confirm which homes qualify with your manager.",
+    "s": "Each community’s website · checked 12/5"
    },
    {
     "k": "specials",
     "q": "What specials are rivals running?",
     "a": "The Pearl at St. Rose: no rent until 2027, restrictions apply. Positano: 6 weeks free on select homes plus a $250 look and lease bonus on select 2 and 3 bedrooms, move in by Dec 31, restrictions apply. Marlowe South Las Vegas: no special posted on their listing today. Fora: Black Friday Flash Sale, move in now and pay $0 rent through Dec 31, 2026, or move in during 2027 for 1 month free rent (select 1 beds already reduced, no extra month), plus extra savings for Preferred Employers and First Responders. Confirm which homes qualify with your manager.",
-    "s": "Each community’s website · checked 12/4"
+    "s": "Each community’s website · checked 12/5"
    },
    {
     "k": "rivals",
     "q": "Who are we up against?",
-    "a": "The Pearl at St. Rose, 0.35 miles away (1 bed homes from $1,383, no rent until 2027), Positano down Jeffreys St (1 bed homes from $1,580, 6 weeks free on select homes) and Marlowe South Las Vegas on S Las Vegas Blvd (1 bed from $1,540, no special posted). Fora 1 bed homes start at $1,568.",
-    "s": "Each community’s website · checked 12/4"
+    "a": "The Pearl at St. Rose, 0.35 miles away (1 bed homes from $1,377, no rent until 2027), Positano down Jeffreys St (1 bed homes from $1,439, 6 weeks free on select homes) and Marlowe South Las Vegas on S Las Vegas Blvd (1 bed from $1,540, no special posted). Fora 1 bed homes start at $1,568.",
+    "s": "Each community’s website · checked 12/5"
    },
    {
     "k": "price",
     "q": "Are we priced right?",
-    "a": "1 bedroom from: Fora $1,568, The Pearl $1,383, Positano $1,580.<br>2 bedroom from: Fora $1,987, The Pearl $1,378, Positano $1,450.<br>Marlowe: 1 bedroom from $1,540, 2 bedroom from $1,895.<br>These are base rents, and our homes are larger. Fora’s website shows totals with $170 in required monthly fees, Positano adds its own mandatory charges, and specials differ, so compare totals on the same size and lease term.",
-    "s": "Each community’s website · checked 12/4"
+    "a": "1 bedroom from: Fora $1,568, The Pearl $1,377, Positano $1,439.<br>2 bedroom from: Fora $1,987, The Pearl $1,378, Positano $1,404.<br>Marlowe: 1 bedroom from $1,540, 2 bedroom from $1,895.<br>These are base rents, and our homes are larger. Fora’s website shows totals with $170 in required monthly fees, Positano adds its own mandatory charges, and specials differ, so compare totals on the same size and lease term.",
+    "s": "Each community’s website · checked 12/5"
    },
    {
     "k": "reviews",
     "q": "How are our reviews?",
     "a": "4.5 stars from 135 Google reviews, 128 of them answered. The Pearl at St. Rose 4.1 (267), Positano 4.3 (161), Marlowe South Las Vegas 4.9 (74). The Pearl holds the top three at the most map points near us. Every review request counts.",
-    "s": "Google reviews Nov 29 · The Pearl from the Nov 27 Pulse · others from the Nov 20 map scan"
+    "s": "Google reviews Dec 5 · rival ratings from the Dec 4 Weekly Pulse"
    },
    {
     "k": "ai",
     "q": "Is AI sending renters our way?",
-    "a": "AI assistants named Fora in 8 of 64 answers to renter questions, and 7 of them recommend Fora. On the same two assistants, Nov 20 named Fora in 9.",
-    "s": "AI answer panel · Nov 27"
+    "a": "AI assistants named Fora in 12 of 96 answers to renter questions, with all three assistants answering.",
+    "s": "AI answer panel · Dec 4"
    }
   ],
   "line": "Specials today: The Pearl no rent until 2027, Positano 6 weeks free on select homes.",
-  "briefSrc": "Websites checked 12/4 · Google scan Nov 20",
+  "briefSrc": "Websites checked 12/5 · Google scan Dec 4",
   "checked": "Dec 4",
   "checkedIso": "2026-12-04"
  }
