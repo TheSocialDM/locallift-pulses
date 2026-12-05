@@ -68,7 +68,7 @@ a{color:inherit}
 <div class="flip" id="flip" role="button" tabindex="0" aria-label="Flip to see The SocialDM business card">
 <span class="fc fr"><img src="/michael/multifamily/michael-wide.jpg" alt="Michael Shad"><img class="mk" src="/michael/sdm-logo.png" alt="The SocialDM"></span>
 <span class="fc bk"><img class="lg" src="/michael/sdm-logo.png" alt="The SocialDM"><b>Michael Shad</b><em>Founder &amp; CEO</em><span class="tg">Get found. Get chosen. Stay ahead.</span><span class="bkb"><a class="bkgo" href="https://www.thesocialdm.com" data-ev="click" data-l="Website (card back)">Visit thesocialdm.com</a><a class="bkv" href="#intro" data-ev="video_open" data-l="card back">&#9654; 40 sec intro</a></span><span class="cx">Tap card to flip back</span></span>
-<span class="fh">Tap to flip</span>
+<a class="vp" href="#intro" data-ev="video_open" data-l="photo pill"><i></i>Meet The SocialDM <b>0:40</b></a><span class="fh">Tap to flip</span>
 </div>
 <div class="nm"><h1>Michael Shad</h1><p class="ti">Founder &amp; CEO · The SocialDM</p><i class="rule"></i><p class="ln">Helping apartment communities get found, chosen and leased on Google and in AI answers.</p>
 <p class="sv"><span>SEO</span><span>AEO</span><span>GEO</span><span>Local visibility</span></p></div>
@@ -193,7 +193,7 @@ document.addEventListener('click',ev=>{const a=ev.target.closest('a,button');if(
  if(e){T(e,a.dataset.l||'');return;}
  if(a.tagName==='A'&&a.href)T('click',(a.textContent||'').trim().replace(/\s+/g,' ').slice(0,60));});
 const f=document.getElementById('flip');const flp=()=>{f.classList.toggle('on');T('flip',f.classList.contains('on')?'to back':'to front');};
-f.addEventListener('click',e=>{const a=e.target.closest('a');if(a){if(a.classList.contains('bkv')){e.preventDefault();document.getElementById('ivb').click();}return;}flp();});
+f.addEventListener('click',e=>{const a=e.target.closest('a');if(a){if(a.classList.contains('bkv')||a.classList.contains('vp')){e.preventDefault();document.getElementById('ivb').click();}return;}flp();});
 f.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flp();}});
 const m=document.getElementById('vm'),v=document.getElementById('vv'),en=document.getElementById('ve');let marks={};
 document.getElementById('ivb').addEventListener('click',()=>{m.hidden=false;en.hidden=true;v.currentTime=0;v.play().then(()=>T('video_play')).catch(()=>{});});
@@ -242,6 +242,19 @@ v.addEventListener('ended',()=>{if(!marks[100]){marks[100]=1;T('video_100pct');}
 .flip .bkgo{background:#fff;color:#0b0a0d}.flip .bkv{background:rgba(255,255,255,.14);color:#fff}
 .flip .cx{margin-top:8px!important;font-size:11px!important;letter-spacing:.12em;text-transform:uppercase;color:#8e8a93}
 .flip .bk b,.flip .bk em{display:none}.flip .lg{width:26%!important;margin-bottom:4px!important}.flip .tg{font-size:13.5px!important;max-width:30ch!important;color:#eceaf0!important}
+
+.iv{display:none!important}
+.flip .vp{position:absolute;left:12px;bottom:12px;z-index:3;display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 12px 0 6px;border-radius:999px;background:rgba(20,18,22,.42);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);color:#fff;text-decoration:none;font-size:12.5px;font-weight:500;letter-spacing:.01em}
+.flip .vp i{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#fff}
+.flip .vp i::after{content:"";margin-left:2px;border-left:7px solid #111;border-top:4.5px solid transparent;border-bottom:4.5px solid transparent}
+.flip .vp b{font-weight:500;color:rgba(255,255,255,.7)}
+.flip.on .vp{opacity:0;pointer-events:none}
+.fh{left:auto!important;right:12px!important;top:auto!important;bottom:16px!important;font-size:10px!important;padding:5px 9px!important}
+.hl a.web{background:transparent!important;color:#1d1d1f!important;box-shadow:inset 0 0 0 1px rgba(29,29,31,.22);font-weight:500!important;font-size:15px!important;min-height:44px!important;padding:0 22px!important;letter-spacing:.01em}
+.hl a.web svg{stroke:#1d1d1f!important;width:14px!important;height:14px!important}
+.flip .bkgo{background:#f7f4ef!important;color:#1d1d1f!important;font-weight:500!important}
+.flip .bkv{background:transparent!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.28);font-weight:500!important}
+.flip .bkb a{min-height:36px!important;font-size:12.5px!important;padding:0 14px!important}
 .flip{outline:none}.flip:focus-visible{outline:2px solid var(--link);outline-offset:3px}
 
 </style>
