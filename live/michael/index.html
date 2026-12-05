@@ -7,7 +7,8 @@
 <meta property="og:description" content="Get found and chosen on Google and in AI answers. The SocialDM, LocalLift and LocalLift Signature.">
 <meta property="og:image" content="https://live.thesocialdm.com/michael/michael.jpg">
 <meta name="robots" content="noindex">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0b0a0d">
 <style>
 /* VOICE: quiet executive card, Apple leadership page restraint
    IDEA: an Apple leadership bio page on a phone
@@ -15,28 +16,31 @@
    COLOUR and TYPE: white, black, Apple grays only; system San Francisco on Apple devices, Inter elsewhere
    LAYOUT: one column, portrait, name, four quiet actions, then the work, proof, connect */
 :root{color-scheme:light dark;--bg:light-dark(#fff,#000);--card:light-dark(#f5f5f7,#1c1c1e);--ink:light-dark(#1d1d1f,#f5f5f7);--mut:light-dark(#6e6e73,#98989d);--line:light-dark(#d2d2d7,#38383a);--btn:light-dark(#1d1d1f,#f5f5f7);--btnt:light-dark(#fff,#000);--link:light-dark(#0066cc,#2997ff)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--bg:#0b0a0d;--card:#18161b;--ink:#f6f3ee;--mut:#a9a4ad;--line:#2b2830;--btn:#f6f3ee;--btnt:#0b0a0d;--link:#ff9a6c;--brand:linear-gradient(90deg,#e8531f,#d4145a 55%,#9e1f63)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.47 -apple-system,BlinkMacSystemFont,"SF Pro Text","Inter",system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.01em;overflow-x:clip}
+body{margin:0;background:radial-gradient(90% 50% at 50% -5%,#3a1424 0%,rgba(58,20,36,0) 70%),var(--bg);background-attachment:fixed;color:var(--ink);font:17px/1.47 -apple-system,BlinkMacSystemFont,"SF Pro Text","Inter",system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.01em;overflow-x:clip}
 .wrap{max-width:520px;margin:0 auto;padding:max(18px,env(safe-area-inset-top)) 16px max(28px,env(safe-area-inset-bottom))}
 h1,h2,h3{margin:0;line-height:1.1;text-wrap:balance}
 a{color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body><div class="wrap">
 
-<style>
-.hero{text-align:center;padding-top:8px}
-.ph{width:min(72vw,300px);aspect-ratio:4/5;margin:0 auto;border-radius:18px;overflow:hidden;background:var(--card)}
-.ph img{width:100%;height:100%;object-fit:cover;display:block}
-.nm h1{margin-top:22px;font-size:40px;font-weight:600;letter-spacing:-.03em}
-.ti{margin:6px 0 0;font-size:19px;color:var(--mut);font-weight:500}
-.ln{margin:14px auto 0;max-width:30ch;font-size:19px;line-height:1.4;font-weight:500}
+ <style>
+.hero{padding-top:4px}
+.hc{border-radius:26px;overflow:hidden;background:var(--card);box-shadow:0 30px 80px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.06)}
+.nm{text-align:center;padding:6px 20px 24px}
+.nm h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(28px,8.4vw,42px);letter-spacing:.1em;white-space:nowrap;text-transform:uppercase;margin:0}
+.ti{margin:8px 0 0;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--mut);font-weight:500}
+.rule{display:block;width:56px;height:2px;margin:16px auto;border-radius:2px;background:var(--brand)}
+.ln{margin:0 auto;max-width:30ch;font-size:18px;line-height:1.4;color:#e9e5df}
+.sv{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.sv span{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;padding:7px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.14);color:#e9e5df;background:rgba(255,255,255,.03)}
 </style>
 <style>
-.flip{all:unset;display:block;cursor:pointer;perspective:1400px;width:min(72vw,300px);aspect-ratio:4/5;margin:0 auto;background:none!important;overflow:visible!important}
-.flip .fc{position:absolute;inset:0;border-radius:18px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.flip{all:unset;display:block;cursor:pointer;perspective:1400px;width:100%;aspect-ratio:1/1.05;margin:0}
+.flip .fc{position:absolute;inset:0;border-radius:0;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
 .flip{position:relative}
-.flip .fr{background:var(--card)}.flip .fr img{width:100%;height:100%;object-fit:cover;display:block}
+.flip .fr{background:var(--card)}.flip .fr>img:first-child{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}.flip .fr::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;background:linear-gradient(transparent,var(--card))}.flip .mk{position:absolute;top:16px;right:16px;width:64px;height:auto;filter:drop-shadow(0 2px 8px rgba(0,0,0,.6));z-index:1}
 .flip .bk{transform:rotateY(180deg);background:radial-gradient(120% 80% at 50% 0%,#2a1420 0%,#0b0b0d 60%);color:#f5f5f7;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:24px;text-align:center;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
 .flip .bk::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.10) 45%,transparent 60%);pointer-events:none}
 .flip .lg{width:62%;height:auto;margin-bottom:14px}
@@ -45,7 +49,7 @@ a{color:inherit}
 .flip .cx{margin-top:14px;font-size:13px;color:#9a9aa0;line-height:1.5}
 .flip.on .fr{transform:rotateY(-180deg)}.flip.on .bk{transform:rotateY(0)}
 .flip:focus-visible .fc{outline:2px solid var(--link);outline-offset:3px}
-.fh{margin:10px 0 0;font-size:13px;color:var(--mut)}
+.fh{position:absolute;left:16px;top:16px;z-index:2;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#fff;padding:6px 10px;border-radius:999px;background:rgba(0,0,0,.38);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:opacity .4s}.flip.on .fh{opacity:0}
 .iv{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:14px;width:100%;margin:22px 0 0;padding:10px;border-radius:18px;background:var(--card)}
 .iv .th{position:relative;flex:none;width:64px;height:84px;border-radius:12px;overflow:hidden;background:#222}
 .iv .th img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transform:scale(1.6);transform-origin:50% 30%}
@@ -60,21 +64,22 @@ a{color:inherit}
 .vm .end a{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:999px;text-decoration:none;font-weight:600;background:rgba(255,255,255,.16);color:#fff;backdrop-filter:blur(12px)}
 .vm .end a.go{background:#fff;color:#000}
 </style>
-<section class="hero">
-<button class="ph flip" id="flip" aria-label="Flip card to see The SocialDM business card" data-ev="flip">
-<span class="fc fr"><img src="/michael/michael.jpg" alt="Michael Shad"></span>
-<span class="fc bk"><img class="lg" src="/michael/sdm-logo.png" alt="The SocialDM"><b>Michael Shad</b><em>Founder and CEO</em><span class="tg">Get found and chosen on Google, Google Business Profile and in AI answers.</span><span class="cx">thesocialdm.com<br>info@thesocialdm.com</span></span>
+<section class="hero"><div class="hc">
+<button class="flip" id="flip" aria-label="Flip to see The SocialDM business card" data-ev="flip">
+<span class="fc fr"><img src="/michael/michael.jpg" alt="Michael Shad"><img class="mk" src="/michael/sdm-logo.png" alt="The SocialDM"></span>
+<span class="fc bk"><img class="lg" src="/michael/sdm-logo.png" alt="The SocialDM"><b>Michael Shad</b><em>Founder &amp; CEO</em><span class="tg">Helping businesses get found, chosen and remembered on Google, in AI search and across today’s top platforms.</span><span class="cx">thesocialdm.com<br>info@thesocialdm.com</span></span>
+<span class="fh">Tap to flip</span>
 </button>
-<p class="fh">Tap the photo to flip</p>
-<div class="nm"><h1>Michael Shad</h1><p class="ti">Founder and CEO, The SocialDM</p><p class="ln">Helping businesses get found and chosen on Google and in AI answers.</p></div>
-</section>
+<div class="nm"><h1>Michael Shad</h1><p class="ti">Founder &amp; CEO · The SocialDM</p><i class="rule"></i><p class="ln">Helping businesses get found, chosen and remembered on Google, in AI search and across today’s top platforms.</p>
+<p class="sv"><span>SEO</span><span>AEO</span><span>GEO</span><span>Local visibility</span></p></div>
+</div></section>
 
 <style>
 .acts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:28px 0 8px}
-.acts a,.acts button{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:13px;font-weight:500;text-align:center;color:var(--ink)}
-.acts i{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--card)}
+.acts a,.acts button{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;text-align:center;color:var(--ink)}
+.acts i{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--card);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
 .acts svg{width:24px;height:24px;stroke:var(--ink);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.acts .pri i{background:var(--btn)}.acts .pri svg{stroke:var(--btnt)}
+.acts .pri i{background:var(--brand);box-shadow:0 8px 24px rgba(212,20,90,.35)}.acts .pri svg{stroke:#fff}
 .acts :focus-visible i{outline:2px solid var(--link);outline-offset:3px}
 .tip{font-size:13px;color:var(--mut);text-align:center;margin:10px 0 0}
 </style>
@@ -97,13 +102,13 @@ a{color:inherit}
 </div></div>
 
 <style>
-.sec{margin-top:52px;padding-top:28px;border-top:1px solid var(--line)}.sec h2{font-size:28px;font-weight:600;letter-spacing:-.02em;margin-bottom:16px}
-.br{padding:22px;border-radius:18px;background:var(--card);margin-bottom:12px}
+.sec{margin-top:52px;padding-top:28px;border-top:1px solid var(--line)}.sec h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:30px;font-weight:600;letter-spacing:.04em;margin-bottom:16px}
+.br{padding:22px;border-radius:18px;background:var(--card);margin-bottom:12px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
 .br .k{display:block;font-size:14px;font-weight:600;color:var(--mut);margin-bottom:6px}
 .br h3{font-size:22px;font-weight:600;letter-spacing:-.02em}.br p{margin:8px 0 14px;color:var(--mut);font-size:16px}
 .br .row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px}
 .br .row a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-size:16px;color:var(--link)}
-.br .row a.go{padding:0 20px;border-radius:999px;background:var(--btn);color:var(--btnt);font-weight:500}
+.br .row a.go{padding:0 20px;border-radius:999px;background:var(--brand);color:#fff;font-weight:500}
 .br .row a:not(.go)::after{content:" \203A";margin-left:4px}
 .chips{margin:0 0 18px;color:var(--mut);font-size:16px}.chips span+span::before{content:"\00B7";margin-right:14px}
 </style>
@@ -171,12 +176,17 @@ document.getElementById('share').addEventListener('click',async()=>{
 });
 }
 </script>
+<style>.sb{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:8;display:flex;align-items:center;gap:12px;max-width:496px;margin:0 auto;padding:10px 10px 10px 16px;border-radius:20px;background:rgba(24,22,27,.86);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 12px 40px rgba(0,0,0,.5),inset 0 0 0 1px rgba(255,255,255,.08);transform:translateY(140%);transition:transform .5s cubic-bezier(.2,.8,.2,1)}.sb.up{transform:none}.sb span{flex:1;font-size:14px;line-height:1.3}.sb b{display:block;font-size:15px}.sb a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--brand);color:#fff;text-decoration:none;font-weight:600}.sb button{all:unset;cursor:pointer;color:var(--mut);padding:8px;font-size:18px}</style>
+<div class="sb" id="sb" role="region" aria-label="Save contact"><span><b>Save Michael to your contacts</b>One tap, no typing.</span><a href="/michael/michael-shad.vcf" download="Michael Shad.vcf" data-ev="save_contact" data-l="bar">Save</a><button id="sbx" aria-label="Dismiss">✕</button></div>
 <script>
 {
 const C='universal',P=new URLSearchParams(location.search);
 let V='';try{V=localStorage.getItem('sdmv')||Math.random().toString(36).slice(2,10);localStorage.setItem('sdmv',V);}catch(e){V='anon';}
 const T=(e,l)=>{try{const b=JSON.stringify({c:C,e,l:l||'',s:P.get('s')||'',t:P.get('to')||'',v:V});if(!navigator.sendBeacon||!navigator.sendBeacon('/api/card',new Blob([b],{type:'application/json'})))fetch('/api/card',{method:'POST',body:b,headers:{'Content-Type':'application/json'},keepalive:true});}catch(x){}};
 T('open');
+const sb=document.getElementById('sb');if(P.get('s')||P.get('to'))setTimeout(()=>sb.classList.add('up'),1200);
+document.getElementById('sbx').addEventListener('click',()=>sb.classList.remove('up'));
+sb.querySelector('a').addEventListener('click',()=>setTimeout(()=>sb.classList.remove('up'),400));
 document.addEventListener('click',ev=>{const a=ev.target.closest('a,button');if(!a)return;const e=a.dataset.ev;
  if(e){T(e,a.dataset.l||'');return;}
  if(a.tagName==='A'&&a.href)T('click',(a.textContent||'').trim().replace(/\s+/g,' ').slice(0,60));});
