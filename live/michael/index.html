@@ -79,7 +79,7 @@ a{color:inherit}
 <a id="txt" data-ev="text_it" href="sms:&body=Michael%20Shad%2C%20The%20SocialDM%3A%20https%3A%2F%2Flive.thesocialdm.com%2Fmichael%3Fs%3Dtext"><i><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></i>Text it</a>
 </nav>
 <p class="tip">Hold phones close: tap Share, then AirDrop.</p>
-<div class="hl"><a class="web" href="https://www.thesocialdm.com" data-ev="click" data-l="Website (card)">Visit thesocialdm.com<svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a href="mailto:info@thesocialdm.com">info@thesocialdm.com</a></div>
+<div class="hl"><a class="web" href="https://www.thesocialdm.com" data-ev="click" data-l="Website (card)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>Website</a><a class="em" href="mailto:info@thesocialdm.com" data-ev="click" data-l="Email (card)"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email</a></div>
 </div></section>
 
 <style>
@@ -261,6 +261,13 @@ v.addEventListener('ended',()=>{if(!marks[100]){marks[100]=1;T('video_100pct');}
 .flip .bkgo svg{width:13px;height:13px;fill:none;stroke:#141216;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .flip .bkv{background:rgba(255,255,255,.07)!important;color:#fff!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)!important;backdrop-filter:blur(8px)}
 .flip .bkv i{width:0;height:0;border-left:7px solid #fff;border-top:4.5px solid transparent;border-bottom:4.5px solid transparent}
+
+.hl{display:grid!important;grid-template-columns:1fr 1fr;gap:10px!important;flex-direction:row!important;padding:18px 0 22px!important}
+.hl a.web,.hl a.em{display:flex!important;align-items:center;justify-content:center;gap:8px;height:46px;min-height:46px!important;padding:0 12px!important;border-radius:12px;font-size:14.5px!important;font-weight:600!important;letter-spacing:.005em;text-decoration:none;border:0!important}
+.hl a.web{background:#1d1d1f!important;color:#f7f4ef!important;box-shadow:0 6px 16px rgba(0,0,0,.18)!important}
+.hl a.em{background:#ece7df!important;color:#1d1d1f!important;box-shadow:none!important}
+.hl a svg{width:17px!important;height:17px!important;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hl a.web svg{stroke:#f7f4ef!important}.hl a.em svg{stroke:#1d1d1f!important}
 .flip{outline:none}.flip:focus-visible{outline:2px solid var(--link);outline-offset:3px}
 
 </style>
