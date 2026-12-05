@@ -32,8 +32,40 @@ a{color:inherit}
 .ti{margin:6px 0 0;font-size:19px;color:var(--mut);font-weight:500}
 .ln{margin:14px auto 0;max-width:30ch;font-size:19px;line-height:1.4;font-weight:500}
 </style>
+<style>
+.flip{all:unset;display:block;cursor:pointer;perspective:1400px;width:min(72vw,300px);aspect-ratio:4/5;margin:0 auto;background:none!important;overflow:visible!important}
+.flip .fc{position:absolute;inset:0;border-radius:18px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.flip{position:relative}
+.flip .fr{background:var(--card)}.flip .fr img{width:100%;height:100%;object-fit:cover;display:block}
+.flip .bk{transform:rotateY(180deg);background:radial-gradient(120% 80% at 50% 0%,#2a1420 0%,#0b0b0d 60%);color:#f5f5f7;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:24px;text-align:center;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.flip .bk::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.10) 45%,transparent 60%);pointer-events:none}
+.flip .lg{width:62%;height:auto;margin-bottom:14px}
+.flip .bk b{font-size:24px;font-weight:600;letter-spacing:-.02em}.flip .bk em{font-style:normal;color:#b0b0b5;font-size:15px}
+.flip .tg{margin-top:12px;font-size:13px;color:#d6d6db;max-width:24ch;line-height:1.35}
+.flip .cx{margin-top:14px;font-size:13px;color:#9a9aa0;line-height:1.5}
+.flip.on .fr{transform:rotateY(-180deg)}.flip.on .bk{transform:rotateY(0)}
+.flip:focus-visible .fc{outline:2px solid var(--link);outline-offset:3px}
+.fh{margin:10px 0 0;font-size:13px;color:var(--mut)}
+.iv{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:14px;width:100%;margin:22px 0 0;padding:10px;border-radius:18px;background:var(--card)}
+.iv .th{position:relative;flex:none;width:64px;height:84px;border-radius:12px;overflow:hidden;background:#222}
+.iv .th img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transform:scale(1.6);transform-origin:50% 30%}
+.iv .th::after{content:"";position:absolute;inset:0;margin:auto;width:0;height:0;border-left:14px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;filter:drop-shadow(0 1px 3px rgba(0,0,0,.6))}
+.iv b{display:block;font-size:17px;font-weight:600;color:var(--ink)}.iv>span>span{display:block;font-size:14px;color:var(--mut)}
+.vm{position:fixed;inset:0;z-index:10;background:#000;display:grid;place-items:center}.vm[hidden]{display:none}
+.vm video{width:100%;height:100%;max-width:min(100vw,56.25vh);object-fit:contain;background:#000}
+.vm .x{all:unset;cursor:pointer;position:absolute;top:max(14px,env(safe-area-inset-top));right:14px;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.18);color:#fff;display:grid;place-items:center;font-size:22px;backdrop-filter:blur(8px)}
+.vm .lgo{position:absolute;top:max(18px,env(safe-area-inset-top));left:16px;width:72px;opacity:.95}
+.vm .end{position:absolute;left:0;right:0;bottom:max(20px,env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:10px;padding:0 20px;max-width:420px;margin:0 auto}
+.vm .end[hidden]{display:none}
+.vm .end a{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:999px;text-decoration:none;font-weight:600;background:rgba(255,255,255,.16);color:#fff;backdrop-filter:blur(12px)}
+.vm .end a.go{background:#fff;color:#000}
+</style>
 <section class="hero">
-<div class="ph"><img src="/michael/multifamily/michael.jpg" alt="Michael Shad"></div>
+<button class="ph flip" id="flip" aria-label="Flip card to see The SocialDM business card" data-ev="flip">
+<span class="fc fr"><img src="/michael/multifamily/michael.jpg" alt="Michael Shad"></span>
+<span class="fc bk"><img class="lg" src="/michael/sdm-logo.png" alt="The SocialDM"><b>Michael Shad</b><em>Founder and CEO</em><span class="tg">Helping apartment communities get found, chosen and leased.</span><span class="cx">thesocialdm.com<br>info@thesocialdm.com</span></span>
+</button>
+<p class="fh">Tap the photo to flip</p>
 <div class="nm"><h1>Michael Shad</h1><p class="ti">Founder and CEO, The SocialDM</p><p class="ln">Helping apartment communities get found, chosen and leased on Google and in AI answers.</p></div>
 </section>
 
@@ -47,12 +79,22 @@ a{color:inherit}
 .tip{font-size:13px;color:var(--mut);text-align:center;margin:10px 0 0}
 </style>
 <nav class="acts" aria-label="Card actions">
-<a class="pri" href="/michael/multifamily/michael-shad.vcf" download="Michael Shad.vcf"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></i>Save contact</a>
-<button id="share"><i><svg viewBox="0 0 24 24"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></i>Share</button>
-<button id="qrb"><i><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M20 20h-3v-3M14 20h.01"/></svg></i>QR code</button>
-<a id="txt" href="sms:&body=Michael%20Shad%2C%20The%20SocialDM%3A%20https%3A%2F%2Flive.thesocialdm.com%2Fmichael%2Fmultifamily"><i><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></i>Text it</a>
+<a class="pri" data-ev="save_contact" href="/michael/multifamily/michael-shad.vcf" download="Michael Shad.vcf"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></i>Save contact</a>
+<button id="share" data-ev="share"><i><svg viewBox="0 0 24 24"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></i>Share</button>
+<button id="qrb" data-ev="qr_shown"><i><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M20 20h-3v-3M14 20h.01"/></svg></i>QR code</button>
+<a id="txt" data-ev="text_it" href="sms:&body=Michael%20Shad%2C%20The%20SocialDM%3A%20https%3A%2F%2Flive.thesocialdm.com%2Fmichael%2Fmultifamily%3Fs%3Dtext"><i><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></i>Text it</a>
 </nav>
 <p class="tip">Hold phones close: tap Share, then AirDrop.</p>
+<button class="iv" id="ivb" data-ev="video_open"><span class="th"><img src="https://cms-toolkit-public-artifacts.artlist.io/content/video/video-thumbnails/generated-thumbnail-94dd5b8b-19f6-4e02-8ae9-02f5104cd892.jpg" alt=""></span><span><b>Meet The SocialDM in 40 seconds</b><span>Watch how we help businesses get found and chosen</span></span></button>
+<div class="vm" id="vm" hidden role="dialog" aria-modal="true" aria-label="The SocialDM intro video">
+<video id="vv" playsinline controls preload="none" poster="https://cms-toolkit-public-artifacts.artlist.io/content/video/video-thumbnails/generated-thumbnail-94dd5b8b-19f6-4e02-8ae9-02f5104cd892.jpg" src="https://cms-toolkit-artifacts.artlist.io/content/-e-x-t-e-r-n-a-l_-i-m-a-g-e_-t-o_-v-i-d-e-o-v1/media__1/-e-x-t-e-r-n-a-l_-i-m-a-g-e_-t-o_-v-i-d-e-o-40107fa9-596c-47e0-b544-dd57c4eb73de.mp4?Expires=2111839737&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=Tz52h8HKHyjdrBDcm4dPEigMYclzsDmQgnSZDGYRpjmyyZHCLfnuAsSbdsIZ7MP8Fx3H2W1n4JJRrMZzTkndhjsbTxhuA1Cr6F1gUtlBF1eHoaP2h0-umtHf35UC-2ByhZj3Q6p580FXVB3Fqk9S-OzYH1CrotbylLbdrx9GaW3n~kRf3J5jglR0ViBKK57YtPXoxW61Ttgnn0ASJwmT7w5-YOfjbEOnxrsSsPM2BA3t7-HL8QFWKJ04OeyRIB7L8PLPtqXy5sx~1xawnjhyQrsz8GYbHWb7hNNb~gw7eaNrBkrb7yF~aYRU8-F9kY1NaLsEW~OHBDuCN07SNmdmUg__"></video>
+<img class="lgo" src="/michael/sdm-logo.png" alt="The SocialDM">
+<button class="x" id="vx" aria-label="Close video">✕</button>
+<div class="end" id="ve" hidden>
+<a class="go" href="https://www.thesocialdm.com/contact" data-ev="click" data-l="Book a call (video)">Book a call</a>
+<a href="https://www.thesocialdm.com" data-ev="click" data-l="Explore The SocialDM (video)">Explore The SocialDM</a>
+<a href="https://www.thesocialdm.com/results" data-ev="click" data-l="See our results (video)">See our results</a>
+</div></div>
 
 <style>
 .sec{margin-top:52px;padding-top:28px;border-top:1px solid var(--line)}.sec h2{font-size:28px;font-weight:600;letter-spacing:-.02em;margin-bottom:16px}
@@ -124,10 +166,29 @@ document.getElementById('qrx').addEventListener('click',()=>{q.hidden=true;});
 q.addEventListener('click',e=>{if(e.target===q)q.hidden=true;});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')q.hidden=true;});
 document.getElementById('share').addEventListener('click',async()=>{
- const d={title:'Michael Shad, The SocialDM',text:'Michael Shad, Founder and CEO, The SocialDM',url:U};
+ const d={title:'Michael Shad, The SocialDM',text:'Michael Shad, Founder and CEO, The SocialDM',url:U+'?s=share'};
  try{if(navigator.share){await navigator.share(d);return;}}catch(e){if(e&&e.name==='AbortError')return;}
  try{await navigator.clipboard.writeText(U);document.getElementById('share').lastChild.textContent='Link copied';}catch(e){q.hidden=false;}
 });
+}
+</script>
+<script>
+{
+const C='multifamily',P=new URLSearchParams(location.search);
+let V='';try{V=localStorage.getItem('sdmv')||Math.random().toString(36).slice(2,10);localStorage.setItem('sdmv',V);}catch(e){V='anon';}
+const T=(e,l)=>{try{const b=JSON.stringify({c:C,e,l:l||'',s:P.get('s')||'',t:P.get('to')||'',v:V});if(!navigator.sendBeacon||!navigator.sendBeacon('/api/card',new Blob([b],{type:'application/json'})))fetch('/api/card',{method:'POST',body:b,headers:{'Content-Type':'application/json'},keepalive:true});}catch(x){}};
+T('open');
+document.addEventListener('click',ev=>{const a=ev.target.closest('a,button');if(!a)return;const e=a.dataset.ev;
+ if(e){T(e,a.dataset.l||'');return;}
+ if(a.tagName==='A'&&a.href)T('click',(a.textContent||'').trim().replace(/\s+/g,' ').slice(0,60));});
+const f=document.getElementById('flip');f.addEventListener('click',()=>f.classList.toggle('on'));
+const m=document.getElementById('vm'),v=document.getElementById('vv'),en=document.getElementById('ve');let marks={};
+document.getElementById('ivb').addEventListener('click',()=>{m.hidden=false;en.hidden=true;v.currentTime=0;v.play().then(()=>T('video_play')).catch(()=>{});});
+const close=()=>{v.pause();m.hidden=true;};
+document.getElementById('vx').addEventListener('click',close);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!m.hidden)close();});
+v.addEventListener('timeupdate',()=>{if(!v.duration)return;const p=Math.floor(v.currentTime/v.duration*4)*25;if(p>=25&&!marks[p]){marks[p]=1;T('video_'+p+'pct');}});
+v.addEventListener('ended',()=>{if(!marks[100]){marks[100]=1;T('video_100pct');}en.hidden=false;});
 }
 </script>
 </body></html>
