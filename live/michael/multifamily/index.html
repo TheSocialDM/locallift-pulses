@@ -67,7 +67,7 @@ a{color:inherit}
 <section class="hero"><div class="hc">
 <div class="flip" id="flip" role="button" tabindex="0" aria-label="Flip to see The SocialDM business card">
 <span class="fc fr"><img src="/michael/multifamily/michael-wide.jpg" alt="Michael Shad"><img class="mk" src="/michael/sdm-logo.png" alt="The SocialDM"></span>
-<span class="fc bk"><img class="lg" src="/michael/sdm-logo.png" alt="The SocialDM"><b>Michael Shad</b><em>Founder &amp; CEO</em><span class="tg">Get found. Get chosen. Stay ahead.</span><span class="bkb"><a class="bkgo" href="https://www.thesocialdm.com" data-ev="click" data-l="Website (card back)">Visit thesocialdm.com</a><a class="bkv" href="#intro" data-ev="video_open" data-l="card back">&#9654; 40 sec intro</a></span><span class="cx">Tap card to flip back</span></span>
+<span class="fc bk"><img class="lg" src="/michael/sdm-logo.png" alt="The SocialDM"><b>Michael Shad</b><em>Founder &amp; CEO</em><span class="tg">Get found. Get chosen. Stay ahead.</span><span class="bkb"><a class="bkgo" href="https://www.thesocialdm.com" data-ev="click" data-l="Website (card back)">Website<svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="bkv" href="#intro" data-ev="video_open" data-l="card back"><i></i>Watch intro</a></span><span class="cx">Tap card to flip back</span></span>
 <a class="vp" href="#intro" data-ev="video_open" data-l="photo pill"><i></i>Meet The SocialDM <b>0:40</b></a><span class="fh">Tap to flip</span>
 </div>
 <div class="nm"><h1>Michael Shad</h1><p class="ti">Founder &amp; CEO · The SocialDM</p><i class="rule"></i><p class="ln">Helping apartment communities get found, chosen and leased on Google and in AI answers.</p>
@@ -255,6 +255,13 @@ v.addEventListener('ended',()=>{if(!marks[100]){marks[100]=1;T('video_100pct');}
 .flip .bkgo{background:#f7f4ef!important;color:#1d1d1f!important;font-weight:500!important}
 .flip .bkv{background:transparent!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.28);font-weight:500!important}
 .flip .bkb a{min-height:36px!important;font-size:12.5px!important;padding:0 14px!important}
+
+.flip .bkb{display:grid!important;grid-template-columns:1fr 1fr;gap:10px!important;width:min(86%,300px);margin-top:14px!important}
+.flip .bkb a{justify-content:center;gap:7px;height:40px;min-height:40px!important;padding:0 12px!important;border-radius:12px!important;font-size:13.5px!important;font-weight:600!important;letter-spacing:.01em}
+.flip .bkgo{background:linear-gradient(180deg,#fbf9f6,#ece7df)!important;color:#141216!important;box-shadow:0 6px 18px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.9)}
+.flip .bkgo svg{width:13px;height:13px;fill:none;stroke:#141216;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.flip .bkv{background:rgba(255,255,255,.07)!important;color:#fff!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)!important;backdrop-filter:blur(8px)}
+.flip .bkv i{width:0;height:0;border-left:7px solid #fff;border-top:4.5px solid transparent;border-bottom:4.5px solid transparent}
 .flip{outline:none}.flip:focus-visible{outline:2px solid var(--link);outline-offset:3px}
 
 </style>
