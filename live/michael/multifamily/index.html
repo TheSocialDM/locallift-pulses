@@ -260,7 +260,7 @@ v.addEventListener('ended',()=>{if(!marks[100]){marks[100]=1;T('video_100pct');}
 .flip .bkb a{justify-content:center;gap:7px;height:40px;min-height:40px!important;padding:0 12px!important;border-radius:12px!important;font-size:13.5px!important;font-weight:600!important;letter-spacing:.01em}
 .flip .bkgo{background:linear-gradient(180deg,#fbf9f6,#ece7df)!important;color:#141216!important;box-shadow:0 6px 18px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.9)}
 .flip .bkgo svg{width:13px;height:13px;fill:none;stroke:#141216;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.flip .bkv{background:rgba(255,255,255,.07)!important;color:#fff!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)!important;backdrop-filter:blur(8px)}
+.flip .bkv{background:rgba(255,255,255,.07)!important;color:#fff!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)!important}
 .flip .bkv i{width:0;height:0;border-left:7px solid #fff;border-top:4.5px solid transparent;border-bottom:4.5px solid transparent}
 
 .hl{display:grid!important;grid-template-columns:1fr 1fr;gap:10px!important;flex-direction:row!important;padding:18px 0 22px!important}
@@ -269,6 +269,12 @@ v.addEventListener('ended',()=>{if(!marks[100]){marks[100]=1;T('video_100pct');}
 .hl a.em{background:#ece7df!important;color:#1d1d1f!important;box-shadow:none!important}
 .hl a svg{width:17px!important;height:17px!important;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .hl a.web svg{stroke:#f7f4ef!important}.hl a.em svg{stroke:#1d1d1f!important}
+
+/* Safari: hide the face that is turned away so nothing bleeds through mirrored */
+.flip .fc{transition:transform .8s cubic-bezier(.2,.7,.2,1),visibility 0s linear .4s!important}
+.flip .bk{visibility:hidden}.flip.on .bk{visibility:visible}
+.flip.on .fr{visibility:hidden}
+.flip .fr,.flip .bk{-webkit-transform-style:flat;transform-style:flat}
 .flip{outline:none}.flip:focus-visible{outline:2px solid var(--link);outline-offset:3px}
 
 </style>
