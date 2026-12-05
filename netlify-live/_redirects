@@ -25,4 +25,6 @@
 /elevation-santan  /elevation-santan-e3t8/v3/  301
 /elevation-santan-demo  /elevation-santan-e3t8/demo/  301
 /meet/elevation-santan/:name  https://thesocialdm.github.io/locallift-pulses/team/elevation-santan/leasing/?by=:name&src=link  302
+/michael/multifamily  https://thesocialdm.github.io/locallift-pulses/live/michael/multifamily/  200
+/michael  https://thesocialdm.github.io/locallift-pulses/live/michael/  200
 /*             https://thesocialdm.github.io/locallift-pulses/live/:splat  200
