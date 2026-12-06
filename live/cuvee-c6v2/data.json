@@ -1,8 +1,8 @@
 {
  "property": "Cuvee",
  "city": "Glendale, Arizona",
- "updated": "2026-12-05T05:55:00-07:00",
- "updatedLabel": "Dec 5, 5:55 am Phoenix time",
+ "updated": "2026-12-06T05:54:00-07:00",
+ "updatedLabel": "Dec 6, 5:54 am Phoenix time",
  "rv": {
   "rating": "3.4",
   "count": "106",
@@ -14,10 +14,10 @@
    "date": "Dec 4",
    "tone": "warn",
    "title": "Broadstone Westgate now offers up to $1,500 off on 2 bedrooms",
-   "body": "Read today: Broadstone Westgate shows up to 12 weeks free base rent plus up to $1,500 off move in costs for 2 bedroom homes, move in by Dec 31 (was up to $1,000 off). Glen 91: 12 weeks free on 1 bedrooms or 10 weeks on 2 bedrooms. Prose Desert River: up to 12 weeks free base rent."
+   "body": "Read Dec 4: Broadstone Westgate shows up to 12 weeks free base rent plus up to $1,500 off move in costs for 2 bedroom homes, move in by Dec 31 (was up to $1,000 off). Glen 91: 12 weeks free on 1 bedrooms or 10 weeks on 2 bedrooms. Prose Desert River: up to 12 weeks free base rent."
   },
   {
-   "src": "Google reviews · read today",
+   "src": "Google reviews · read Dec 4",
    "date": "Dec 4",
    "tone": "info",
    "title": "No new reviews, 3.4 stars on 106",
@@ -44,7 +44,7 @@
   [
    "3.4",
    "Google rating",
-   "106 reviews, read Dec 5"
+   "106 reviews, read Dec 6"
   ],
   [
    "90.6%",
@@ -116,11 +116,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 4"
+  "through": "Dec 5"
  },
  "talk": {
-  "checked": "Dec 5",
-  "checkedIso": "2026-12-05",
+  "checked": "Dec 6",
+  "checkedIso": "2026-12-06",
   "offer": "Up to 11 weeks free plus 6 months free parking, limited time. Ask your manager which homes and lease terms qualify.",
   "prices": [
    [
@@ -172,8 +172,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 5",
-  "checkedIso": "2026-12-05",
+  "checked": "Dec 6",
+  "checkedIso": "2026-12-06",
   "items": [
    {
     "name": "Broadstone Westgate",
@@ -226,8 +226,8 @@
     "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Dec 4. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 29.",
     "url": "https://www.broadstonewestgate.com/",
     "feesChecked": "Nov 21",
-    "checked": "Dec 5",
-    "checkedIso": "2026-12-05"
+    "checked": "Dec 6",
+    "checkedIso": "2026-12-06"
    },
    {
     "name": "Glen 91",
@@ -280,8 +280,8 @@
     "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Dec 4. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 29.",
     "url": "https://www.glen91.com/",
     "feesChecked": "Nov 21",
-    "checked": "Dec 5",
-    "checkedIso": "2026-12-05"
+    "checked": "Dec 6",
+    "checkedIso": "2026-12-06"
    },
    {
     "name": "Prose Desert River",
@@ -334,8 +334,8 @@
     "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Dec 4. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 29.",
     "url": "https://www.prosedesertriver.com/",
     "feesChecked": "Nov 21",
-    "checked": "Dec 5",
-    "checkedIso": "2026-12-05"
+    "checked": "Dec 6",
+    "checkedIso": "2026-12-06"
    }
   ],
   "us": {
@@ -387,7 +387,7 @@
     "fromLabel": "Was",
     "src": "broadstonewestgate.com",
     "headline": "Broadstone Westgate raised its move in offer on 2 bedrooms",
-    "detail": "Their homepage now says move in by December 31 for up to 12 weeks free base rent plus up to $1,500 off move in costs for 2 bedroom homes. Yesterday it said up to $1,000 off.",
+    "detail": "Their homepage now says move in by December 31 for up to 12 weeks free base rent plus up to $1,500 off move in costs for 2 bedroom homes. On Dec 3 it said up to $1,000 off.",
     "say": "Ours is up to 11 weeks free plus 6 months free parking. Ask what lease term and total they were quoted, then show the rooftop terrace and the two pools.",
     "verified": "Dec 4",
     "verifiedIso": "2026-12-04",
@@ -708,19 +708,6 @@
    "tip": "Stand across the drive so the whole building fits."
   }
  ],
- "notice": {
-  "id": "2026-11-25-welcome",
-  "until": "2026-12-05",
-  "emoji": "👋",
-  "title": "Welcome to LocalLift Live",
-  "points": [
-   "Today's talk track, rival prices and objections and answers live here.",
-   "Start a tour from the Tour tab and tap what you show. It all lands on Send my day to my desk.",
-   "Ask for a Google review at every move in, renewal and closed work order. Show the QR code, it takes under 30 seconds."
-  ],
-  "act": "tour",
-  "cta": "Open Tour mode ›"
- },
  "team": {
   "month": "November",
   "updated": "Nov 25",

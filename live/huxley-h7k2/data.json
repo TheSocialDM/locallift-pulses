@@ -1,8 +1,8 @@
 {
  "property": "Huxley Scottsdale",
  "city": "Scottsdale, Arizona",
- "updated": "2026-12-05T05:55:00-07:00",
- "updatedLabel": "Dec 5, 5:55 am Phoenix time",
+ "updated": "2026-12-06T05:54:00-07:00",
+ "updatedLabel": "Dec 6, 5:54 am Phoenix time",
  "rv": {
   "rating": "4.5",
   "count": "29",
@@ -11,9 +11,9 @@
  "feed": [
   {
    "src": "Rival watch · their own sites",
-   "date": "Dec 5",
+   "date": "Dec 6",
    "tone": "info",
-   "title": "Rival specials, read Dec 5",
+   "title": "Rival specials, read Dec 6",
    "body": "Residences Kierland: up to 8 weeks free, plus a chance to win a $1,000 flight credit. Broadstone Scottsdale Quarter: up to 8 weeks free rent on select apartments. The Core Scottsdale: reduced 2 bedroom rates plus 50% off the first 3 months.",
    "action": "Our up to 11 weeks free on select lease terms is the longest free rent of the group. Ask what total and term they were quoted."
   },
@@ -46,7 +46,7 @@
   [
    "4.5",
    "Google rating",
-   "29 reviews, read Dec 5"
+   "29 reviews, read Dec 6"
   ],
   [
    "3.4",
@@ -118,11 +118,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 4"
+  "through": "Dec 5"
  },
  "talk": {
-  "checked": "Dec 5",
-  "checkedIso": "2026-12-05",
+  "checked": "Dec 6",
+  "checkedIso": "2026-12-06",
   "offer": "Up to 11 weeks free, limited time, on select lease terms. Ask your manager which homes qualify.",
   "prices": [
    [
@@ -179,8 +179,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 5",
-  "checkedIso": "2026-12-05",
+  "checked": "Dec 6",
+  "checkedIso": "2026-12-06",
   "items": [
    {
     "name": "Broadstone Scottsdale Quarter",
@@ -236,11 +236,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 5. Fees: market data Nov 20. Huxley offer from its website Nov 29. Ratings: market data Nov 20, Huxley read on Google Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 6. Fees: market data Nov 20. Huxley offer from its website Nov 29. Ratings: market data Nov 20, Huxley read on Google Nov 29.",
     "url": "https://www.broadstonescottsdalequarter.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 5",
-    "checkedIso": "2026-12-05"
+    "checked": "Dec 6",
+    "checkedIso": "2026-12-06"
    },
    {
     "name": "The Core Scottsdale",
@@ -296,11 +296,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 5. Fees: market data Nov 20. Huxley offer from its website Nov 29. Ratings: market data Nov 20, Huxley read on Google Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 6. Fees: market data Nov 20. Huxley offer from its website Nov 29. Ratings: market data Nov 20, Huxley read on Google Nov 29.",
     "url": "https://www.corescottsdaleapartments.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 5",
-    "checkedIso": "2026-12-05"
+    "checked": "Dec 6",
+    "checkedIso": "2026-12-06"
    },
    {
     "name": "Residences Kierland",
@@ -356,11 +356,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 5. Fees: market data Nov 20. Huxley offer from its website Nov 29. Ratings: market data Nov 20, Huxley read on Google Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 6. Fees: market data Nov 20. Huxley offer from its website Nov 29. Ratings: market data Nov 20, Huxley read on Google Nov 29.",
     "url": "https://www.residenceskierland.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 5",
-    "checkedIso": "2026-12-05"
+    "checked": "Dec 6",
+    "checkedIso": "2026-12-06"
    }
   ],
   "us": {
@@ -501,7 +501,7 @@
     ],
     "h": "Our 11 weeks free leads the specials nearby",
     "b": "Broadstone Scottsdale Quarter now posts up to 8 weeks free on select apartments, and Residences Kierland up to 8 weeks plus a chance to win a $1,000 flight credit. The Core Scottsdale pairs reduced 2 bedroom rates with 50% off the first 3 months.",
-    "src": "Rival websites 12/5 · Huxley website 12/5",
+    "src": "Rival websites 12/6 · Huxley website 12/6",
     "list": [
      [
       "Huxley Scottsdale",
@@ -609,7 +609,7 @@
     "k": "specials",
     "q": "What specials are rivals running?",
     "a": "Broadstone Scottsdale Quarter: up to 8 weeks free on select apartments. The Core Scottsdale: reduced 2 bedroom rates plus 50% off the first 3 months. Residences Kierland: up to 8 weeks free plus a chance to win a $1,000 flight credit. Ours: up to 11 weeks free on select lease terms.",
-    "s": "Rival websites 12/5 · Huxley website 12/5"
+    "s": "Rival websites 12/6 · Huxley website 12/6"
    },
    {
     "k": "rivals",
@@ -627,7 +627,7 @@
     "k": "reviews",
     "q": "How are our reviews?",
     "a": "4.5 stars from 29 Google reviews. The five newest are all 5 stars and every one has a reply.",
-    "s": "Google · read Dec 5"
+    "s": "Google · read Dec 6"
    },
    {
     "k": "ai",
@@ -636,7 +636,7 @@
     "s": "LocalLift Live"
    }
   ],
-  "line": "Specials (their own sites Dec 5): Broadstone up to 8 weeks free on select apartments, Residences Kierland up to 8 weeks free plus a $1,000 flight credit giveaway, The Core 50% off the first 3 months.",
+  "line": "Specials (their own sites Dec 6): Broadstone up to 8 weeks free on select apartments, Residences Kierland up to 8 weeks free plus a $1,000 flight credit giveaway, The Core 50% off the first 3 months.",
   "briefSrc": "Market data 11/20 · Huxley website 12/4 · Google Dec 4",
   "checked": "Dec 4",
   "checkedIso": "2026-12-04"
@@ -713,19 +713,6 @@
    "tip": "A happy pup with the owner's OK."
   }
  ],
- "notice": {
-  "id": "2026-11-25-welcome",
-  "until": "2026-12-05",
-  "emoji": "👋",
-  "title": "Welcome to LocalLift Live",
-  "points": [
-   "Today's talk track, rival prices and objections and answers live here.",
-   "Start a tour from the Tour tab and tap what you show. It all lands on Send my day to my desk.",
-   "Ask for a Google review at every move in, renewal and closed work order. Show the QR code, it takes under 30 seconds."
-  ],
-  "act": "tour",
-  "cta": "Open Tour mode ›"
- },
  "team": {
   "month": "November",
   "updated": "Nov 25",
