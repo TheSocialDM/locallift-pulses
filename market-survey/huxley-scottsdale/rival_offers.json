@@ -2,183 +2,165 @@
  "rivals": {
   "The Aston Scottsdale": {
    "site": "https://astonnorthscottsdale.com/",
-   "read": "2026-11-29",
+   "read": "2026-12-06",
    "offer_on_site": false,
-   "offer": "No offer on its home page",
-   "page_text": "No offer shown on its website (website, 11/29)",
+   "offer": "",
+   "page_text": "No offer shown on its website (website, 12/6)",
    "unreachable": false,
-   "reason": "",
-   "reread_by_auditor_E": true
+   "reason": ""
   },
   "The Core Scottsdale": {
    "site": "https://www.corescottsdaleapartments.com/",
-   "read": "2026-11-29",
+   "read": "2026-12-06",
    "offer_on_site": true,
-   "offer": "Enjoy Reduced 2 Bedroom Rates + 50% Off Your First 3 Months! Restrictions apply.",
-   "page_text": "Enjoy Reduced 2 Bedroom Rates + 50% Off Your First 3 Months! Restrictions apply. (website, 11/29)",
+   "offer": "Enjoy Reduced 2 Bedroom Rates + 50% Off Your First 3 Months!",
+   "page_text": "Enjoy Reduced 2 Bedroom Rates + 50% Off Your First 3 Months! (website, 12/6)",
    "unreachable": false,
-   "reason": "",
-   "reread_by_auditor_E": true
+   "reason": ""
   },
   "Vitri": {
    "site": "https://www.vitriapartments.com/",
-   "read": "2026-11-29",
+   "read": "2026-12-06",
    "offer_on_site": true,
    "offer": "Get Up To 6 Weeks FREE! *Restrictions Apply.",
-   "page_text": "Get Up To 6 Weeks FREE! Restrictions Apply. (website, 11/29)",
+   "page_text": "Get Up To 6 Weeks FREE! Restrictions Apply. (website, 12/6)",
    "unreachable": false,
-   "reason": "",
-   "reread_by_auditor_E": true
+   "reason": ""
   },
   "Broadstone Scottsdale Quarter": {
-   "site": "https://www.broadstonescottsdalequarter.com/",
-   "read": "2026-11-29",
+   "site": "https://www.broadstonescottsdalequarter.com/broadstone-scottsdale-quarter-scottsdale-az",
+   "read": "2026-12-06",
    "offer_on_site": true,
-   "offer": "Get Up to 8 WEEKS FREE RENT on select apartments! Book a tour now! T&Cs Apply",
-   "page_text": "Get Up to 8 WEEKS FREE RENT on select apartments! (website, 11/29)",
+   "offer": "Get Up to 8 WEEKS FREE RENT on select apartments! Book a tour now! *T&Cs Apply",
+   "page_text": "Get Up to 8 WEEKS FREE RENT on select apartments! Terms and conditions apply. (website, 12/6)",
    "unreachable": false,
-   "reason": "",
-   "reread_by_auditor_E": true
+   "reason": ""
   },
   "Scottsdale Grand": {
    "site": "https://www.livescottsdalegrand.com/",
-   "read": "2026-11-29",
+   "read": "2026-12-06",
    "offer_on_site": true,
-   "offer": "Limited Time Special! Up to 10 Weeks FREE [carried from page, not re-read by auditor E]",
-   "page_text": "Limited Time Special! Up to 10 Weeks FREE (website, 11/29)",
+   "offer": "Up to 10 Weeks FREE | Limited-Time Special: Make your move and take advantage of incredible limited-time savings! Studios starting at $1,399 1 Bedrooms starting at $1,599 2 Bedrooms starting at $2,649 PLUS, get up to 10 WEEKS FREE! Tour today and lock in your new home before this offer is gone!",
+   "page_text": "Limited Time Special: Studios starting at $1,399, 1 Bedrooms starting at $1,599, 2 Bedrooms starting at $2,649 PLUS, get up to 10 WEEKS FREE! (website, 12/6)",
    "unreachable": false,
-   "reason": "",
-   "reread_by_auditor_E": false
+   "reason": ""
   },
   "The District at Scottsdale": {
    "site": "https://www.thedistrictatscottsdaleapartments.com/",
-   "read": "2026-11-29",
+   "read": "2026-12-06",
    "offer_on_site": false,
-   "offer": "No offer shown on its website [carried from page, not re-read by auditor E]",
-   "page_text": "No offer shown on its website (website, 11/29)",
+   "offer": "",
+   "page_text": "No offer shown on its website (website, 12/6)",
    "unreachable": false,
-   "reason": "",
-   "reread_by_auditor_E": false
+   "reason": ""
   },
   "IMT North Scottsdale": {
    "site": "https://imtresidential.com/properties/imt-north-scottsdale/",
-   "read": "2026-11-29",
+   "read": "2026-12-06",
    "offer_on_site": true,
-   "offer": "LOOK & LEASE: Receive 6 weeks free rent when you apply within 24 hours of your tour.* Offer expires on 11/30/26. 12-month minimum lease term applies.",
-   "page_text": "Look and Lease: 6 weeks free rent when you apply within 24 hours of your tour; 12 month minimum lease; offer expires 11/30/26 (website, 11/29)",
+   "offer": "LOOK & LEASE: Receive 6 weeks free rent when you apply within 24 hours of your tour.* *Restrictions apply; offer subject to change at any time. Offer expires on 12/14/26. Special offer only applies to base rent and not any fees included in Total Monthly Price.",
+   "page_text": "Look and Lease: Receive 6 weeks free rent when you apply within 24 hours of your tour. Offer expires on 12/14/26; base rent only (website, 12/6)",
    "unreachable": false,
-   "reason": "",
-   "reread_by_auditor_E": true
+   "reason": ""
   },
   "Soltra Kierland": {
    "site": "https://soltrakierland.com/",
-   "read": "2026-11-29",
+   "read": "2026-12-06",
    "offer_on_site": true,
-   "offer": "Up to 2 months Free Base Rent on Select Units! Min lease term applies. [carried from page, not re-read by auditor E]",
-   "page_text": "Up to 2 months Free Base Rent on Select Units! Min lease term applies. (website, 11/29)",
+   "offer": "Up to 2 months Free Base Rent on Select Units! Pricing, availability & specials subject to change. Min lease term applies. Other costs & fees excl.",
+   "page_text": "Up to 2 months Free Base Rent on Select Units! Min lease term applies. Other costs and fees excluded. (website, 12/6)",
    "unreachable": false,
-   "reason": "",
-   "reread_by_auditor_E": false
+   "reason": ""
   },
   "The Quincy at Kierland": {
    "site": "https://www.thequincyatkierland.com/",
-   "read": "2026-11-29",
+   "read": "2026-12-06",
    "offer_on_site": true,
-   "offer": "UP TO 10 WEEKS FREE + UP FRONT SAVINGS. Restrictions apply. Expires on December 18, 2026",
-   "page_text": "UP TO 10 WEEKS FREE + UP FRONT SAVINGS. Restrictions apply. Expires December 18, 2026. (website, 11/29)",
+   "offer": "UP TO 10 WEEKS FREE + UP FRONT SAVINGS. Restrictions apply. Contact leasing for details. Expires on December 18, 2026",
+   "page_text": "UP TO 10 WEEKS FREE + UP FRONT SAVINGS. Restrictions apply. Expires on December 18, 2026 (website, 12/6)",
    "unreachable": false,
-   "reason": "",
-   "reread_by_auditor_E": true
+   "reason": ""
   },
   "Manor Scottsdale": {
-   "site": "https://www.manorscottsdaleapts.com/",
-   "read": "2026-11-29",
+   "site": "https://manorscottsdaleapts.com/",
+   "read": "2026-12-06",
    "offer_on_site": true,
-   "offer": "Lease Now & Receive 10 Weeks Free Pricing Starting at $1,778 *restrictions apply",
-   "page_text": "Lease Now and Receive 10 Weeks Free. Pricing Starting at $1,778. Restrictions apply (website, 11/29)",
+   "offer": "Special Limited-Time Savings: Lease Now & Receive 10 Weeks Free Pricing Starting at $1,778 *restrictions apply",
+   "page_text": "Special Limited Time Savings: Lease Now and Receive 10 Weeks Free. Pricing Starting at $1,778. Restrictions apply (website, 12/6)",
    "unreachable": false,
-   "reason": "",
-   "reread_by_auditor_E": true
+   "reason": ""
   },
   "Modera Kierland": {
    "site": "https://www.moderakierland.com/",
-   "read": "2026-11-29",
-   "offer_on_site": false,
-   "offer": "No offer shown on its website [carried from page, not re-read by auditor E] (auditor E attempt failed: site returned a client error)",
-   "page_text": "No offer shown on its website (website, 11/29)",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "ENJOY UP TO 12 WEEKS FREE!* New residents enjoy up to 12 weeks of rent free living when you move in by 12/15/26! *Restrictions Apply. Speak with a Team Member for More Information!",
+   "page_text": "ENJOY UP TO 12 WEEKS FREE! New residents enjoy up to 12 weeks of rent free living when you move in by 12/15/26! Restrictions Apply. (website, 12/6)",
    "unreachable": false,
-   "reason": "",
-   "reread_by_auditor_E": false
+   "reason": ""
   },
   "Modera Reserve": {
    "site": "https://www.moderareserve.com/",
-   "read": "2026-11-29",
+   "read": "2026-12-06",
    "offer_on_site": true,
-   "offer": "Holiday Special: Up to 12 weeks free + $500! [carried from page, not re-read by auditor E]",
-   "page_text": "Holiday Special: Up to 12 weeks free + $500! (website, 11/29)",
+   "offer": "HOLIDAY SPECIAL: UP TO 12 WEEKS FREE + $500!* Find your new home at Modera Reserve and enjoy up to 12 weeks free. Plus, move in by December 30, 2026, and receive an additional $500 credit! 1BR and 2BR homes receive 8 weeks free on qualifying 15+ month leases, while 3BR homes receive 12 weeks free on qualifying 13+ month leases. *Restrictions apply.",
+   "page_text": "HOLIDAY SPECIAL: UP TO 12 WEEKS FREE + $500! 1BR and 2BR homes receive 8 weeks free on qualifying 15+ month leases; 3BR homes receive 12 weeks free on qualifying 13+ month leases; move in by December 30, 2026 for an additional $500 credit. Restrictions apply. (website, 12/6)",
    "unreachable": false,
-   "reason": "",
-   "reread_by_auditor_E": false
+   "reason": ""
   },
   "Residences Kierland": {
-   "site": "https://www.residenceskierland.com/",
-   "read": "2026-11-29",
+   "site": "https://residenceskierland.com/",
+   "read": "2026-12-06",
    "offer_on_site": true,
-   "offer": "Up to 8 Weeks Free! LIMITED TIME OFFER! [carried from page, not re-read by auditor E]",
-   "page_text": "Up to 8 Weeks Free! LIMITED TIME OFFER! (website, 11/29)",
+   "offer": "Up to 8 Weeks FREE + a $1,000 Flight Credit Giveaway!* Enjoy up to 8 weeks FREE and a chance to win a $1,000 flight credit. Your next adventure awaits! *Restrictions May Apply. See Associate For Details.",
+   "page_text": "Up to 8 Weeks FREE + a $1,000 Flight Credit Giveaway! Restrictions May Apply. (website, 12/6)",
    "unreachable": false,
-   "reason": "",
-   "reread_by_auditor_E": false
+   "reason": ""
   },
   "The Halsten at Chauncey Lane": {
-   "site": "https://thehalsten.com/",
-   "read": "2026-11-29",
+   "site": "https://www.mark-taylor.com/apartments/az/scottsdale/the-halsten/",
+   "read": "2026-12-06",
    "offer_on_site": true,
-   "offer": "Up to 8 weeks free on select homes! Restrictions apply [carried from page, not re-read by auditor E]",
-   "page_text": "Up to 8 weeks free on select homes! Restrictions apply (website, 11/29)",
+   "offer": "Special Promotion: Up to 8 weeks free on select homes!* *Restrictions apply",
+   "page_text": "Up to 8 weeks free on select homes! Restrictions apply (website, 12/6)",
    "unreachable": false,
-   "reason": "",
-   "reread_by_auditor_E": false
+   "reason": ""
   },
   "The View at Cascade": {
    "site": "https://www.theviewatcascade.com/",
-   "read": "2026-11-29",
+   "read": "2026-12-06",
    "offer_on_site": true,
-   "offer": "6 to 8 weeks free on select units. Contact for details [carried from page, not re-read by auditor E]",
-   "page_text": "6 to 8 weeks free on select units. Contact for details (website, 11/29)",
+   "offer": "Special Savings! Act Now. 6 to 8 weeks free on select units. *Contact for details",
+   "page_text": "Special Savings! Act Now. 6 to 8 weeks free on select units. Contact for details. (website, 12/6)",
    "unreachable": false,
-   "reason": "",
-   "reread_by_auditor_E": false
+   "reason": ""
   },
   "Maxwell on 66th": {
-   "site": "https://www.maxwellon66.com/",
-   "read": "2026-11-29",
-   "offer_on_site": false,
-   "offer": "No offer shown on its website [carried from page, not re-read by auditor E]",
-   "page_text": "No offer shown on its website (website, 11/29)",
+   "site": "https://maxwellon66.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Up To 10 Weeks Free Base Rent! Up to 10 weeks free base rent on all homes! For full details, connect with one of our Leasing Professionals – we’re happy to help! *Other costs & fees excluded. 12-month minimum lease term required.",
+   "page_text": "Up To 10 Weeks Free Base Rent on all homes! Other costs and fees excluded. 12 month minimum lease term required. (website, 12/6)",
    "unreachable": false,
-   "reason": "",
-   "reread_by_auditor_E": false
+   "reason": ""
   },
   "Sunela": {
    "site": "https://livesunela.com/",
-   "read": "2026-11-29",
-   "offer_on_site": false,
-   "offer": "No offer on its home page",
-   "page_text": "No offer shown on its website (website, 11/29)",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "UP TO 3 MONTHS FREE BASE RENT* Up to 3 Months Free Base Rent on Select Floor Plans When You Lease By 12/15/26! Min. term & restrictions apply. Other costs & fees excluded. Offer may change.",
+   "page_text": "Up to 3 Months Free Base Rent on Select Floor Plans When You Lease By 12/15/26! Min. term and restrictions apply. Other costs and fees excluded. (website, 12/6)",
    "unreachable": false,
-   "reason": "",
-   "reread_by_auditor_E": true
+   "reason": ""
   },
   "Azur": {
    "site": "https://azurcitynorth.com/",
-   "read": "2026-11-29",
-   "offer_on_site": false,
-   "offer": "No offer on its home page; only a pet policy popup",
-   "page_text": "No offer shown on its website (website, 11/29)",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Up to 3 Months Free Base Rent! Warm Up to Winter Savings! Take advantage of up to 3 months free base rent for a limited time! Restrictions apply, other costs & fees excluded. Available on minimum 12 month lease terms.",
+   "page_text": "Up to 3 Months Free Base Rent! Warm Up to Winter Savings! Restrictions apply, other costs and fees excluded. Available on minimum 12 month lease terms. (website, 12/6)",
    "unreachable": false,
-   "reason": "",
-   "reread_by_auditor_E": true
+   "reason": ""
   }
  }
 }
