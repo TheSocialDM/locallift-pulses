@@ -1,0 +1,73 @@
+{
+ "slug": "2026-11-monthly",
+ "monthly": {
+  "month": "November 2026",
+  "pub_date": "Published December 6, 2026",
+  "market": "United States, with a Phoenix and Seattle lens",
+  "headline": "National rents sat above a year earlier in the latest reports, while Phoenix readings split by source.",
+  "summary": "Three national rent measures all showed rents above a year earlier, though two of them also showed rents slipping month to month. Phoenix is harder to read: RealPage says annual increases have returned to the Phoenix market, while Apartment List's city of Phoenix figure and the BLS Phoenix area index still point lower.",
+  "signals": [
+   {
+    "stat": "+1.7%",
+    "label": "U.S. rents from a year earlier, October; biggest annual gain since May 2023, though rents fell 0.7% in the month",
+    "source": "RealPage Analytics, Nov 6, 2026"
+   },
+   {
+    "stat": "+1.4%",
+    "label": "U.S. advertised rent from a year earlier, October ($1,777, up $1 in the month); occupancy 94.3%",
+    "source": "Yardi Matrix, Nov 26, 2026"
+   },
+   {
+    "stat": "+0.5%",
+    "label": "U.S. rents from a year earlier, November, though down 0.6% in the month; concessions of a free month or more on 33% of properties",
+    "source": "Apartment List, Dec 1, 2026"
+   },
+   {
+    "stat": "433,000",
+    "label": "Annual rate of starts in buildings with five or more units, October; up 22% from a year earlier, inside the margin of error. Permits 475,000",
+    "source": "U.S. Census Bureau and HUD, Nov 18, 2026"
+   }
+  ],
+  "local": {
+   "evidence": [
+    "RealPage: annual rent increases have returned to the Phoenix market, at 0.4% in October.",
+    "Apartment List: rents in the city of Phoenix down 2.1% from a year earlier in November, and down 0.6% in the month.",
+    "BLS: Phoenix area rent of primary residence index down 1.4% from August to October; Seattle area up 1.0% over the same two months."
+   ],
+   "limitation": "Sources differ in geography, month and method, so their Phoenix readings cannot be compared directly. No public Phoenix renewal figure was found."
+  },
+  "decisions": [
+   "Which rent index looks most like your own competition, and what did your new lease rents do this fall?",
+   "Are renewal offers anchored to a national headline or to the community's own recent leases?",
+   "Which 2027 budget assumption (occupancy, rent, concessions or turnover) would move the result most if it missed?"
+  ],
+  "watch": [
+   {
+    "indicator": "Census new residential construction, November (5+ unit starts and permits)",
+    "date": "Dec 17, 2026",
+    "date_status": "Confirmed",
+    "owner": "LocalLift research desk"
+   },
+   {
+    "indicator": "Apartment List December data: city of Phoenix year over year",
+    "date": "Late Dec 2026",
+    "date_status": "Estimated",
+    "owner": "LocalLift research desk"
+   },
+   {
+    "indicator": "BLS Phoenix and Seattle area CPI, rent of primary residence",
+    "date": "Jan 13, 2027",
+    "date_status": "Confirmed",
+    "owner": "LocalLift research desk"
+   }
+  ],
+  "method": "Figures come from each publisher's own public release and were checked against it. Rent measures differ by source, so figures are compared within a source; Census changes inside the margin of error are not treated as significant. Interpretation lines are ours and logged in the Signal Ledger. RealPage's November update and NMHC's October survey are held until readable on the publisher's own page.",
+  "sources": [
+   "RealPage Analytics, October 2026 data update, Nov 6, 2026",
+   "Yardi Matrix, National Multifamily Market Report, October 2026, Nov 26, 2026",
+   "Apartment List, National Rent Report, November 2026 data, Dec 1, 2026",
+   "U.S. Census Bureau and HUD, New Residential Construction, October 2026, Nov 18, 2026",
+   "U.S. Bureau of Labor Statistics, CPI, Phoenix and Seattle areas, Nov 10, 2026"
+  ]
+ }
+}
