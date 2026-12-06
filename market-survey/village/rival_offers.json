@@ -121,7 +121,7 @@
    "site": "https://www.decron.com/apartments/az/gilbert/the-wyatt/",
    "read": "2026-12-06",
    "offer_on_site": true,
-   "offer": "Free Rent This Holiday Season–Make Memories, Not Bills! Receive Up To 6 Weeks Free Rent On Select Apartment Homes. Minimum 12-month lease required. While supplies last. Other restrictions may apply.",
+   "offer": "Free Rent This Holiday Season\u2013Make Memories, Not Bills! Receive Up To 6 Weeks Free Rent On Select Apartment Homes. Minimum 12-month lease required. While supplies last. Other restrictions may apply.",
    "page_text": "Receive Up To 6 Weeks Free Rent On Select Apartment Homes. Minimum 12 month lease required. While supplies last. (website, 12/6)",
    "unreachable": false,
    "reason": ""
@@ -136,13 +136,13 @@
    "reason": ""
   },
   "Bungalows at San Tan Village": {
-   "site": "https://www.bungalowsatsantanvillage.com/",
+   "site": "https://www.marigoldsantan.com/",
    "read": "2026-12-06",
-   "offer_on_site": false,
-   "offer": "",
-   "page_text": "Not yet checked (its website could not be read on 12/6)",
-   "unreachable": true,
-   "reason": "Site returned 'Domain does not exist.' on two loads 12/6"
+   "offer_on_site": true,
+   "offer": "Up to 8 Weeks FREE on All Homes! Effective Rates Starting at Just $1,456/Month! *Restrictions Apply. Contact Office for Details.",
+   "page_text": "Up to 8 Weeks FREE on All Homes! Effective Rates Starting at Just $1,456/Month! Restrictions Apply. Contact Office for Details. (website, 12/6; it now markets itself as Marigold Ranch at San Tan Village)",
+   "unreachable": false,
+   "reason": "Old domain bungalowsatsantanvillage.com does not resolve; same property (2120 E Ray Rd, Gilbert) now runs marigoldsantan.com, whose portal and footer links still say Bungalows at San Tan Village"
   },
   "The Stately Queen Creek": {
    "site": "https://thestatelyqc.com/",
@@ -184,7 +184,7 @@
    "site": "https://www.annexatcadence.com/",
    "read": "2026-12-06",
    "offer_on_site": true,
-   "offer": "Limited Time Special! Moving Made Easy — Enjoy Up to 10 Weeks of Free Rent on Select Units, limited time only! 3 Bedroom rent as low as $2199 plus waived app & admin look and lease special!!",
+   "offer": "Limited Time Special! Moving Made Easy \u2014 Enjoy Up to 10 Weeks of Free Rent on Select Units, limited time only! 3 Bedroom rent as low as $2199 plus waived app & admin look and lease special!!",
    "page_text": "Up to 10 Weeks of Free Rent on Select Units, limited time only! 3 Bedroom rent as low as $2,199 plus waived app and admin look and lease special! (website, 12/6)",
    "unreachable": false,
    "reason": ""
@@ -211,7 +211,7 @@
    "site": "https://www.decron.com/apartments/az/mesa/the-reserve-at-eastmark/",
    "read": "2026-12-06",
    "offer_on_site": true,
-   "offer": "Free Rent This Holiday Season–Make Memories, Not Bills! Receive Up To 4 Weeks + $1000 Free On Select Apartment Homes. Minimum 12-month lease required. While supplies last. Other restrictions may apply.",
+   "offer": "Free Rent This Holiday Season\u2013Make Memories, Not Bills! Receive Up To 4 Weeks + $1000 Free On Select Apartment Homes. Minimum 12-month lease required. While supplies last. Other restrictions may apply.",
    "page_text": "Receive Up To 4 Weeks + $1000 Free On Select Apartment Homes. Minimum 12 month lease required. While supplies last. (website, 12/6)",
    "unreachable": false,
    "reason": ""

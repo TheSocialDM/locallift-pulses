@@ -238,7 +238,7 @@ footer{font-size:12px;color:var(--muted);border-top:1px solid var(--line);paddin
   <div class="card"><div class="tbl"><table id="paceT"></table></div><p class="note">Outside data, counted the same way for every property. See the note under the Summary numbers.</p></div>
 </section>
 <section id="sp" data-tab="Specials" hidden>
-  <h2>Specials</h2><p class="line">Each property&#x27;s offer is read from its own website on 12/6, Soren&#x27;s included; Liam and Nordic Tower show Not yet checked because their sites would not load. Rival effective rents use the discounts in the listing data, current as of 12/5/2026, except Ellinor Ballard: its website shows 4 weeks free while the data shows no discount, so its effective rent spreads the 4 weeks over 12 months (7.7% off). Soren&#x27;s uses the special on its own website (12/6), $1,000 off the first month spread over 12 months ($83 a month, 3.3% off at its average asking rent).</p>
+  <h2>Specials</h2><p class="line">Each property&#x27;s offer is read from its own website on 12/6, Soren&#x27;s included; Liam and Nordic Tower show Not yet checked: the website addresses on file for them would not load on 12/6 and no current website was found, so they have no website link. Rival effective rents use the discounts in the listing data, current as of 12/5/2026, except Ellinor Ballard: its website shows 4 weeks free while the data shows no discount, so its effective rent spreads the 4 weeks over 12 months (7.7% off). Soren&#x27;s uses the special on its own website (12/6), $1,000 off the first month spread over 12 months ($83 a month, 3.3% off at its average asking rent).</p>
   <div class="card"><div class="tbl"><table id="spT"></table></div></div>
 </section>
 <section id="rivals" data-tab="Rival Marketing" hidden>
@@ -309,7 +309,7 @@ const SP=[["__ME__","$1000 Off First Month! Limited time offer, $1000 off first 
 // app, admin, amenity/mo, petRent, petFee, petDeposit, covered, garage, more
 const FE={"__ME__":[14,0,0,45,0,0,0,0,0],"AMLI Mark24":[30,0,0,50,0,200,0,0,0],"Ballard Yards":[45,0,0,50,0,300,0,250,0],"The Wilcox":[50,0,0,50,0,300,0,0,0],"Ballard Lofts":[46,0,0,35,0,300,0,165,0],"Odin":[0,0,0,50,0,0,0,0,0],"Liam":[36,0,0,50,0,300,0,0,0],"Ellinor Ballard":[36,0,0,50,50,300,0,150,0],"LEVA on Market":[46,0,0,35,350,200,0,0,0],"Vive":[10,0,0,50,0,0,0,0,0],"Nordic Tower":[55,0,0,0,0,0,0,0,0],"Arrive Belay & Arrive Noba":[37,0,0,50,0,0,0,100,0],"Koi":[50,0,0,50,0,300,0,0,0],"Lillehammer Apartments":[40,125,0,25,0,300,0,0,0],"Contour":[34,0,0,50,0,300,0,0,0],"Lanterman Apartments":[49,0,0,50,0,300,0,0,0],"Parla":[49,0,0,35,0,400,0,125,0]};
 const FUNC={};
-const URL={"__ME__":"https://www.sorenapts.com/","AMLI Mark24":"https://www.amli.com/apartments/seattle/ballard-apartments/amli-mark24","Ballard Yards":"https://ballardyards.com/","The Wilcox":"https://www.thewilcoxballard.com/","Ballard Lofts":"https://www.ballardpublic.com/","Odin":"https://www.equityapartments.com/seattle/ballard/odin-apartments","Liam":"https://www.ettaballard.com/","Ellinor Ballard":"https://ellinorballard.com/","LEVA on Market":"https://www.bellballard.com/","Vive":"https://www.viveballard.com/","Nordic Tower":"https://www.chinookballard.com/","Arrive Belay & Arrive Noba":"https://arrivebelay.prospectportal.com/","Koi":"https://www.koiseattle.com/","Lillehammer Apartments":"https://www.lillehammerballard.com/","Contour":"https://www.contourseattle.com/","Lanterman Apartments":"https://www.lantermanapts.com/","Parla":"https://www.parlaapts.com/"};
+const URL={"__ME__":"https://www.sorenapts.com/","AMLI Mark24":"https://www.amli.com/apartments/seattle/ballard-apartments/amli-mark24","Ballard Yards":"https://ballardyards.com/","The Wilcox":"https://www.thewilcoxballard.com/","Ballard Lofts":"https://www.ballardpublic.com/","Odin":"https://www.equityapartments.com/seattle/ballard/odin-apartments","Ellinor Ballard":"https://ellinorballard.com/","LEVA on Market":"https://www.bellballard.com/","Vive":"https://www.viveballard.com/","Arrive Belay & Arrive Noba":"https://arrivebelay.prospectportal.com/","Koi":"https://www.koiseattle.com/","Lillehammer Apartments":"https://www.lillehammerballard.com/","Contour":"https://www.contourseattle.com/","Lanterman Apartments":"https://www.lantermanapts.com/","Parla":"https://www.parlaapts.com/"};
 const GOO={"__ME__":[3.1,14],"AMLI Mark24":[3.0,35],"Ballard Yards":[3.9,22],"The Wilcox":[3.4,35],"Ballard Lofts":[5.0,4],"Odin":[4.5,19],"Liam":[3.9,19],"Ellinor Ballard":[4.9,81],"LEVA on Market":[3.9,46],"Vive":[3.2,22],"Nordic Tower":[2.9,30],"Arrive Belay & Arrive Noba":[4.4,64],"Koi":[3.5,29],"Lillehammer Apartments":[5.0,23],"Contour":[3.9,33],"Lanterman Apartments":[4.6,21],"Parla":[4.4,22]};
 const DEP={"__ME__":"$650"};
 const STO={"__ME__":"$75/mo","AMLI Mark24":"$125/mo","Ballard Yards":"$40/mo","Ballard Lofts":"$65/mo","Liam":"$60/mo","Ellinor Ballard":"$85/mo","LEVA on Market":"$50/mo"};
@@ -319,6 +319,7 @@ const GR=[["__ME__",0.5],["AMLI Mark24",0],["Ballard Yards",-0.6],["The Wilcox",
 const GMKT=-0.6;
 const TOP5=["Koi","AMLI Mark24","Vive","The Wilcox","Lanterman Apartments"];
 const CHEAP=["Koi","Vive"];
+const TQ=(x,d)=>Math.round(x*10**d),TR=(vals,v,d=0)=>{const n=vals.filter(x=>TQ(x,d)>TQ(v,d)).length+1;return (vals.filter(x=>TQ(x,d)===TQ(v,d)).length>1?"tied for #":"#")+n};
 const ORD=n=>{const s=["th","st","nd","rd"],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0])};
 {const _tf=Number.prototype.toFixed;Number.prototype.toFixed=function(d){const v=Number(this);return _tf.call(v+(v>=0?1:-1)*1e-9,d)};}
 const $=n=>"$"+Math.round(n).toLocaleString("en-US");
@@ -355,7 +356,7 @@ const flag=(d,hiBad,tol)=>Math.abs(d)<=tol?["In line","good"]:(d>0)===hiBad?[hiB
 // price check per bedroom type
 function check(data){
   const c=data.slice(1),m=data[0],ar=avg(c.map(r=>r[2])),an=avg(c.map(r=>r[4])),apsf=avg(c.map(r=>r[2]/r[3]));
-  const da=(m[2]-ar)/ar,dn=(m[4]-an)/an,rk=(i)=>[...data].sort((a,b)=>b[i]-a[i]).indexOf(m)+1;
+  const da=(m[2]-ar)/ar,dn=(m[4]-an)/an,rk=(i)=>TR(data.map(r=>r[i]),m[i]);
   let cls,tag,tip;
   if(da>.03&&dn<-.03){cls="warn";tag="High asking, low NER";tip="Average asking rent is above rivals; after the special it is below. Averages mix home sizes; see the floor plan check.";}
   else if(da>.03){cls="bad";tag="Above average";tip="Average asking rent is above the rival average. Averages mix home sizes; see the floor plan check for like for like.";}
@@ -368,7 +369,7 @@ BKEYS.forEach(b=>{const t=BT[b],d=BB[b],k=check(d);
   id("checks").insertAdjacentHTML("beforeend",`<div class="chk ${k.cls}"><div class="hd"><b>${BS[b]}</b><span class="pc ${k.cls}">${k.tag}</span></div>
   <div class="rows"><span>Asking Rent</span><span>${$(k.m[2])} vs ${$(k.ar)}</span><span class="${k.da>.03?"neg":""}">${pct(k.da)}</span>
   <span>Effective Rent (NER)</span><span>${$(k.m[4])} vs ${$(k.an)}</span><span class="${k.dn<-.03?"neg":""}">${pct(k.dn)}</span>
-  <span>Rank</span><span>#${k.rA} asking · #${k.rN} NER</span><span>of ${k.n}</span></div><p>${k.tip}</p></div>`);});
+  <span>Rank</span><span>${k.rA} asking · ${k.rN} NER</span><span>of ${k.n}</span></div><p>${k.tip}</p></div>`);});
 // floor plans vs market (summary)
 const gp=p=>MKT[p[0]]?(p[4]-MKT[p[0]])/MKT[p[0]]:null;
 const ptag=v=>v===null?`<span class="pc warn">Not listed now</span>`:v>=.03?`<span class="pc bad">High</span>`:v<=-.03?`<span class="pc warn">Low</span>`:`<span class="pc good">At market</span>`;
@@ -381,7 +382,7 @@ function board(sec,title,data,b){
   const rk=f=>[...rows].sort(f).indexOf(m)+1,A=f=>avg(c.map(f));
   const plans=FP.filter(p=>String(p[11])===b);
   const el=id(sec);
-  const K=check(data);el.innerHTML=`<h2>${title} by Property <span class="pc ${K.cls}" style="vertical-align:3px">${K.tag}</span></h2><div class="tiles"><div class="tile"><span class="lbl">Lowest Rent</span><span class="big">${$(Math.min(...c.map(r=>r.rent)))}</span><span class="vs">${SH} <b>${$(m.rent)}</b></span></div><div class="tile"><span class="lbl">Lowest Sq Ft</span><span class="big">${Math.min(...c.map(r=>r.sf)).toLocaleString()}</span><span class="vs">${SH} <b>${m.sf.toLocaleString()}</b></span></div><div class="tile"><span class="lbl">Lowest Rent / Sq Ft</span><span class="big">$${Math.min(...c.map(r=>r.rent/r.sf)).toFixed(2)}</span><span class="vs">${SH} <b>$${(m.rent/m.sf).toFixed(2)}</b></span></div><div class="tile"><span class="lbl">Avg NER / Sq Ft</span><span class="big">$${avg(c.map(r=>r.ner/r.sf)).toFixed(2)}</span><span class="vs">${SH} <b>$${(m.ner/m.sf).toFixed(2)}</b></span></div></div><p class="line">${SH} is <b>#${rk((a,b)=>b.rent-a.rent)} of ${rows.length}</b> on asking rent and <b>#${rk((a,b)=>b.ner-a.ner)}</b> on effective rent (NER).</p><div class="card" id="${sec}c"></div>`;
+  const K=check(data);el.innerHTML=`<h2>${title} by Property <span class="pc ${K.cls}" style="vertical-align:3px">${K.tag}</span></h2><div class="tiles"><div class="tile"><span class="lbl">Lowest Rent</span><span class="big">${$(Math.min(...c.map(r=>r.rent)))}</span><span class="vs">${SH} <b>${$(m.rent)}</b></span></div><div class="tile"><span class="lbl">Lowest Sq Ft</span><span class="big">${Math.min(...c.map(r=>r.sf)).toLocaleString()}</span><span class="vs">${SH} <b>${m.sf.toLocaleString()}</b></span></div><div class="tile"><span class="lbl">Lowest Rent / Sq Ft</span><span class="big">$${Math.min(...c.map(r=>r.rent/r.sf)).toFixed(2)}</span><span class="vs">${SH} <b>$${(m.rent/m.sf).toFixed(2)}</b></span></div><div class="tile"><span class="lbl">Avg NER / Sq Ft</span><span class="big">$${avg(c.map(r=>r.ner/r.sf)).toFixed(2)}</span><span class="vs">${SH} <b>$${(m.ner/m.sf).toFixed(2)}</b></span></div></div><p class="line">${SH} is <b>${TR(rows.map(r=>r.rent),m.rent)} of ${rows.length}</b> on asking rent and <b>${TR(rows.map(r=>r.ner),m.ner)}</b> on effective rent (NER).</p><div class="card" id="${sec}c"></div>`;
   const box=id(sec+"c");
   function draw(){
     const s=[...rows].sort({rent:(a,b)=>b.rent-a.rent,ner:(a,b)=>b.ner-a.ner,d:(a,b)=>a.d-b.d}[key]);
@@ -415,8 +416,8 @@ id("faT").innerHTML=`<thead><tr><th class="l">Week of</th><th>Studio</th><th>1 b
 
 // property metric rankings
 BKEYS.forEach(b=>{const t=BT[b],d=BB[b];
-  const M=[["Asking Rent",r=>r[2],v=>$(v)],["Asking Rent / Sq Ft",r=>r[2]/r[3],v=>"$"+v.toFixed(2)],["Effective Rent (NER)",r=>r[4],v=>$(v)],["NER / Sq Ft",r=>r[4]/r[3],v=>"$"+v.toFixed(2)]];
-  id("rankBox").insertAdjacentHTML("beforeend",`<h2 style="font-size:16px;margin:4px 0 6px">${t}</h2><div class="rk">${M.map(([n,f,fmt])=>{const s=[...d].sort((a,b)=>f(b)-f(a)),pos=s.findIndex(r=>r[0]===ME)+1;return `<div class="card"><h3>${n} <span class="pc ${pos<=Math.ceil(s.length/3)?"bad":pos>Math.floor(s.length*2/3)?"warn":"good"}">#${pos} of ${s.length}</span></h3><div class="tbl"><table><tbody>${s.map((r,i)=>`<tr class="${r[0]===ME?"me":""}"><td class="l" style="width:26px">${i+1}</td><td class="n" style="min-width:0">${nm(r[0])}</td><td>${fmt(f(r))}</td></tr>`).join("")}</tbody></table></div></div>`}).join("")}</div>`);
+  const M=[["Asking Rent",r=>r[2],v=>$(v),0],["Asking Rent / Sq Ft",r=>r[2]/r[3],v=>"$"+v.toFixed(2),2],["Effective Rent (NER)",r=>r[4],v=>$(v),0],["NER / Sq Ft",r=>r[4]/r[3],v=>"$"+v.toFixed(2),2]];
+  id("rankBox").insertAdjacentHTML("beforeend",`<h2 style="font-size:16px;margin:4px 0 6px">${t}</h2><div class="rk">${M.map(([n,f,fmt,dp])=>{const s=[...d].sort((a,b)=>f(b)-f(a)),vals=s.map(f),pos=vals.filter(x=>TQ(x,dp)>TQ(f(d[0]),dp)).length+1;return `<div class="card"><h3>${n} <span class="pc ${pos<=Math.ceil(s.length/3)?"bad":pos>Math.floor(s.length*2/3)?"warn":"good"}">${TR(vals,f(d[0]),dp)} of ${s.length}</span></h3><div class="tbl"><table><tbody>${s.map((r,i)=>`<tr class="${r[0]===ME?"me":""}"><td class="l" style="width:26px">${vals.filter(x=>TQ(x,dp)>TQ(f(r),dp)).length+1}</td><td class="n" style="min-width:0">${nm(r[0])}</td><td>${fmt(f(r))}</td></tr>`).join("")}</tbody></table></div></div>`}).join("")}</div>`);
 });
 // market snapshot
 (function(){

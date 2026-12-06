@@ -159,7 +159,7 @@ footer{font-size:12px;color:var(--muted);border-top:1px solid var(--line);paddin
   <ul class="acts">
     <li><b>Hold price, lead with value</b>No price checked plan listed now is above market for its size; S2 now lists about 7% below market at $1,525 on the website (12/6), and its home in the listing data has been on the market 237 days. Exposure is 12.0% against a 7.7% rival average; lead ads with the special and what the homes offer rather than cutting price.</li>
     <li><b>Lead with the low fees</b>Decibel on 12th&#x27;s website lists a $14 application fee and no move in admin fee, vs a $67 average among rivals that publish fees. Lead with the low fees and the website special of up to 10 weeks free in ads and tours.</li>
-    <li><b>Market S1, S2, A5, B2 and B3</b>Each lists below market rent for its size, and the website shows one home available now in each (website 12/6). They are the homes with the most room under market.</li>
+    <li><b>Market S1, S2, A5, B2 and B3</b>Each lists below market rent for its size. The website (12/6) shows one home in each: S1 and B2 available now, S2 from 12/11, A5 from 12/22 and B3 from 3/9/2027. They are the homes with the most room under market.</li>
   </ul>
   <h2>Who is taking the renters: the 5 rivals leasing fastest</h2>
   <p class="line">Picked because they are signing the most leases: each signs 0.8 to 1.8 a week, against 0.2 a week at Decibel on 12th. Full explanation on the Rival Marketing tab.</p>
@@ -320,6 +320,7 @@ const GR=[["__ME__",0.4],["Vantage Park",-0.6],["Metroline Flats",-1.5],["Barcla
 const GMKT=0.7;
 const TOP5=["Cypress","Pratt Park Apartments","REO Flats","Jack Apartments","Zig"];
 const CHEAP=[];
+const TQ=(x,d)=>Math.round(x*10**d),TR=(vals,v,d=0)=>{const n=vals.filter(x=>TQ(x,d)>TQ(v,d)).length+1;return (vals.filter(x=>TQ(x,d)===TQ(v,d)).length>1?"tied for #":"#")+n};
 const ORD=n=>{const s=["th","st","nd","rd"],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0])};
 {const _tf=Number.prototype.toFixed;Number.prototype.toFixed=function(d){const v=Number(this);return _tf.call(v+(v>=0?1:-1)*1e-9,d)};}
 const $=n=>"$"+Math.round(n).toLocaleString("en-US");
@@ -356,7 +357,7 @@ const flag=(d,hiBad,tol)=>Math.abs(d)<=tol?["In line","good"]:(d>0)===hiBad?[hiB
 // price check per bedroom type
 function check(data){
   const c=data.slice(1),m=data[0],ar=avg(c.map(r=>r[2])),an=avg(c.map(r=>r[4])),apsf=avg(c.map(r=>r[2]/r[3]));
-  const da=(m[2]-ar)/ar,dn=(m[4]-an)/an,rk=(i)=>[...data].sort((a,b)=>b[i]-a[i]).indexOf(m)+1;
+  const da=(m[2]-ar)/ar,dn=(m[4]-an)/an,rk=(i)=>TR(data.map(r=>r[i]),m[i]);
   let cls,tag,tip;
   if(da>.03&&dn<-.03){cls="warn";tag="High asking, low NER";tip="Average asking rent is above rivals; after the special it is below. Averages mix home sizes; see the floor plan check.";}
   else if(da>.03){cls="bad";tag="Above average";tip="Average asking rent is above the rival average. Averages mix home sizes; see the floor plan check for like for like.";}
@@ -369,7 +370,7 @@ BKEYS.forEach(b=>{const t=BT[b],d=BB[b],k=check(d);
   id("checks").insertAdjacentHTML("beforeend",`<div class="chk ${k.cls}"><div class="hd"><b>${BS[b]}</b><span class="pc ${k.cls}">${k.tag}</span></div>
   <div class="rows"><span>Asking Rent</span><span>${$(k.m[2])} vs ${$(k.ar)}</span><span class="${k.da>.03?"neg":""}">${pct(k.da)}</span>
   <span>Effective Rent (NER)</span><span>${$(k.m[4])} vs ${$(k.an)}</span><span class="${k.dn<-.03?"neg":""}">${pct(k.dn)}</span>
-  <span>Rank</span><span>#${k.rA} asking · #${k.rN} NER</span><span>of ${k.n}</span></div><p>${k.tip}</p></div>`);});
+  <span>Rank</span><span>${k.rA} asking · ${k.rN} NER</span><span>of ${k.n}</span></div><p>${k.tip}</p></div>`);});
 // floor plans vs market (summary)
 const ASK=p=>p[4]==null?`Call for details<br><span class="sm">website, 12/6</span>`:$(p[4])+(p[10]?"":"°")+WEB(p);const PSF=p=>p[4]==null?"·":"$"+(p[4]/p[3]).toFixed(2);const NER=p=>p[5]==null?"·":$(p[5]);
 const gp=p=>MKT[p[0]]?(p[4]-MKT[p[0]])/MKT[p[0]]:null;
@@ -383,7 +384,7 @@ function board(sec,title,data,b){
   const rk=f=>[...rows].sort(f).indexOf(m)+1,A=f=>avg(c.map(f));
   const plans=FP.filter(p=>String(p[11])===b);
   const el=id(sec);
-  const K=check(data);el.innerHTML=`<h2>${title} by Property <span class="pc ${K.cls}" style="vertical-align:3px">${K.tag}</span></h2><div class="tiles"><div class="tile"><span class="lbl">Lowest Rent</span><span class="big">${$(Math.min(...c.map(r=>r.rent)))}</span><span class="vs">${SH} <b>${$(m.rent)}</b></span></div><div class="tile"><span class="lbl">Lowest Sq Ft</span><span class="big">${Math.min(...c.map(r=>r.sf)).toLocaleString()}</span><span class="vs">${SH} <b>${m.sf.toLocaleString()}</b></span></div><div class="tile"><span class="lbl">Lowest Rent / Sq Ft</span><span class="big">$${Math.min(...c.map(r=>r.rent/r.sf)).toFixed(2)}</span><span class="vs">${SH} <b>$${(m.rent/m.sf).toFixed(2)}</b></span></div><div class="tile"><span class="lbl">Avg NER / Sq Ft</span><span class="big">$${avg(c.map(r=>r.ner/r.sf)).toFixed(2)}</span><span class="vs">${SH} <b>$${(m.ner/m.sf).toFixed(2)}</b></span></div></div><p class="line">${SH} is <b>#${rk((a,b)=>b.rent-a.rent)} of ${rows.length}</b> on asking rent and <b>#${rk((a,b)=>b.ner-a.ner)}</b> on effective rent (NER).</p><div class="card" id="${sec}c"></div>`;
+  const K=check(data);el.innerHTML=`<h2>${title} by Property <span class="pc ${K.cls}" style="vertical-align:3px">${K.tag}</span></h2><div class="tiles"><div class="tile"><span class="lbl">Lowest Rent</span><span class="big">${$(Math.min(...c.map(r=>r.rent)))}</span><span class="vs">${SH} <b>${$(m.rent)}</b></span></div><div class="tile"><span class="lbl">Lowest Sq Ft</span><span class="big">${Math.min(...c.map(r=>r.sf)).toLocaleString()}</span><span class="vs">${SH} <b>${m.sf.toLocaleString()}</b></span></div><div class="tile"><span class="lbl">Lowest Rent / Sq Ft</span><span class="big">$${Math.min(...c.map(r=>r.rent/r.sf)).toFixed(2)}</span><span class="vs">${SH} <b>$${(m.rent/m.sf).toFixed(2)}</b></span></div><div class="tile"><span class="lbl">Avg NER / Sq Ft</span><span class="big">$${avg(c.map(r=>r.ner/r.sf)).toFixed(2)}</span><span class="vs">${SH} <b>$${(m.ner/m.sf).toFixed(2)}</b></span></div></div><p class="line">${SH} is <b>${TR(rows.map(r=>r.rent),m.rent)} of ${rows.length}</b> on asking rent and <b>${TR(rows.map(r=>r.ner),m.ner)}</b> on effective rent (NER).</p><div class="card" id="${sec}c"></div>`;
   const box=id(sec+"c");
   function draw(){
     const s=[...rows].sort({rent:(a,b)=>b.rent-a.rent,ner:(a,b)=>b.ner-a.ner,d:(a,b)=>a.d-b.d}[key]);
@@ -417,8 +418,8 @@ id("faT").innerHTML=`<thead><tr><th class="l">Week of</th><th>Studio</th><th>1 b
 
 // property metric rankings
 BKEYS.forEach(b=>{const t=BT[b],d=BB[b];
-  const M=[["Asking Rent",r=>r[2],v=>$(v)],["Asking Rent / Sq Ft",r=>r[2]/r[3],v=>"$"+v.toFixed(2)],["Effective Rent (NER)",r=>r[4],v=>$(v)],["NER / Sq Ft",r=>r[4]/r[3],v=>"$"+v.toFixed(2)]];
-  id("rankBox").insertAdjacentHTML("beforeend",`<h2 style="font-size:16px;margin:4px 0 6px">${t}</h2><div class="rk">${M.map(([n,f,fmt])=>{const s=[...d].sort((a,b)=>f(b)-f(a)),pos=s.findIndex(r=>r[0]===ME)+1;return `<div class="card"><h3>${n} <span class="pc ${pos<=Math.ceil(s.length/3)?"bad":pos>Math.floor(s.length*2/3)?"warn":"good"}">#${pos} of ${s.length}</span></h3><div class="tbl"><table><tbody>${s.map((r,i)=>`<tr class="${r[0]===ME?"me":""}"><td class="l" style="width:26px">${i+1}</td><td class="n" style="min-width:0">${nm(r[0])}</td><td>${fmt(f(r))}</td></tr>`).join("")}</tbody></table></div></div>`}).join("")}</div>`);
+  const M=[["Asking Rent",r=>r[2],v=>$(v),0],["Asking Rent / Sq Ft",r=>r[2]/r[3],v=>"$"+v.toFixed(2),2],["Effective Rent (NER)",r=>r[4],v=>$(v),0],["NER / Sq Ft",r=>r[4]/r[3],v=>"$"+v.toFixed(2),2]];
+  id("rankBox").insertAdjacentHTML("beforeend",`<h2 style="font-size:16px;margin:4px 0 6px">${t}</h2><div class="rk">${M.map(([n,f,fmt,dp])=>{const s=[...d].sort((a,b)=>f(b)-f(a)),vals=s.map(f),pos=vals.filter(x=>TQ(x,dp)>TQ(f(d[0]),dp)).length+1;return `<div class="card"><h3>${n} <span class="pc ${pos<=Math.ceil(s.length/3)?"bad":pos>Math.floor(s.length*2/3)?"warn":"good"}">${TR(vals,f(d[0]),dp)} of ${s.length}</span></h3><div class="tbl"><table><tbody>${s.map((r,i)=>`<tr class="${r[0]===ME?"me":""}"><td class="l" style="width:26px">${vals.filter(x=>TQ(x,dp)>TQ(f(r),dp)).length+1}</td><td class="n" style="min-width:0">${nm(r[0])}</td><td>${fmt(f(r))}</td></tr>`).join("")}</tbody></table></div></div>`}).join("")}</div>`);
 });
 // market snapshot
 (function(){

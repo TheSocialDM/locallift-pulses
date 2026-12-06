@@ -149,7 +149,7 @@ footer{font-size:12px;color:var(--muted);border-top:1px solid var(--line);paddin
    <li><b>Price check.</b> Price problem or marketing problem? <span>Size adjusted, using website prices where they differ (12/6), none of the 6 price checked plans listed now asks 3% or more above market: 1 is at market and 5 are below. Price is not the main question this week. The website shows the lowest price per plan; the data shows the average listed price.</span></li>
    <li><b>Floor plan comps.</b> Which homes are off? <span>At market: Ellipse 2 Bedroom 1 Bath. Below market: Ellipse Open 1 Bedroom, Ellipse 1 Bedroom + Nook, Helix 1 Bedroom + Walk In Closet, Helix 1 Bedroom with Large Kitchen and Helix 2 Bedroom + Den. Website prices, 12/6.</span></li>
    <li><b>Cost to move in.</b> <span id="miTxt"></span></li>
-   <li><b>Who is taking the renters.</b> <span>The 5 rivals signing the most leases: Augusta Apartments, Rooster Apartments, Prexy Apartments, Ivy Ridge Apartments and TraVigne On Eleventh Avenue. Only the first four lease faster than Helix Ellipse; TraVigne On Eleventh Avenue takes fifth place on leased % among the rivals at 0.2 a week.</span></li>
+   <li><b>Who is taking the renters.</b> <span>The 5 rivals signing the most leases: Augusta Apartments, Rooster Apartments, Prexy Apartments, Ivy Ridge Apartments and TraVigne On Eleventh Avenue. Only the first four lease faster than Helix Ellipse; TraVigne On Eleventh Avenue takes fifth place at 0.2 a week, the most leased of the rivals at that pace.</span></li>
   </ol></div>
   <h2>Price check</h2>
   <div class="checks" id="checks"></div>
@@ -405,7 +405,7 @@ id("fpT").innerHTML=`<thead><tr><th class="l">Plan</th><th class="l">Type</th><t
 
 // units
 const ULs=[...UL].sort((a,b)=>(b[4]||0)-(a[4]||0));
-{const k=UL.filter(u=>u[4]>=140).length;id("unitL").innerHTML=`${SH} has <b>${UL.length}</b> ${UL.length===1?"home":"homes"} listed online now. ${k?`<b>${k}</b> ${k===1?"has":"have"}`:"None has"} been listed over 140 days.`;}
+{const k=UL.filter(u=>u[4]>=140).length;id("unitL").innerHTML=`${SH} has <b>${UL.length}</b> ${UL.length===1?"home":"homes"} listed online now. ${k?`<b>${k}</b> ${k===1?"has":"have"}`:"None has"} been listed over 140 days. The website (12/6) also shows 1 Helix 1 Bedroom with Large Kitchen home at $1,829 that is not in the listing data, so the floor plan tables count 10 homes listed.`;}
 id("ulT").innerHTML=`<thead><tr><th class="l">Unit</th><th class="l">Plan</th><th class="l">Type</th><th>Sq ft</th><th>Days Listed</th><th>Listed Since</th><th>Asking Rent</th><th>Asking Rent / Sq Ft</th><th>Effective Rent (NER)</th><th>Market rent</th><th>Ask vs market</th></tr></thead><tbody>${ULs.map(r=>{const d=r[8]?r[6]-r[8]:null;return `<tr class="${r[4]>=140?"me":""}"><td class="n">${r[0]}</td><td class="l">${r[1]}</td><td class="l">${r[2]}</td><td>${r[3].toLocaleString()}</td><td class="${r[4]>=140?"neg":""}">${r[4]??"·"}</td><td>${r[5]}</td><td>${$(r[6])}</td><td>$${(r[6]/r[3]).toFixed(2)}</td><td>${$(r[7])}</td><td>${r[8]?$(r[8]):"·"}</td><td class="${d>0?"neg":"pos"}">${d===null?"·":(d>0?"+":d<0?"−":"")+$(Math.abs(d))}</td></tr>`}).join("")}</tbody>`;
 
 // new listings
