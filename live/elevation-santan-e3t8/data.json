@@ -1,8 +1,8 @@
 {
  "property": "Elevation SanTan",
  "city": "Gilbert, Arizona",
- "updated": "2026-12-06T05:54:00-07:00",
- "updatedLabel": "Dec 6, 5:54 am Phoenix time",
+ "updated": "2026-12-07T05:54:00-07:00",
+ "updatedLabel": "Dec 7, 5:54 am Phoenix time",
  "rv": {
   "rating": "4.4",
   "count": "120",
@@ -33,27 +33,13 @@
    "title": "Our offer: up to 10 weeks free",
    "body": "elevationsantan.com shows up to 10 weeks free on select homes. Studios from $1,465 (S1), 1 bedroom homes from $1,530 (A3) and 2 bedroom homes from $1,875 (B2).",
    "action": "Ask the move in date and lease term first, then confirm which homes qualify with your manager."
-  },
-  {
-   "src": "Market Survey",
-   "date": "Nov 22",
-   "tone": "good",
-   "title": "96.6% leased, above rivals",
-   "body": "Elevation SanTan is 96.6% leased against a 95.6% rival average, so fewer leases a week (1.4) is expected. Leases counted Oct 18 to Nov 21."
-  },
-  {
-   "src": "Google listing",
-   "date": "Nov 22",
-   "tone": "info",
-   "title": "436 website clicks from Google",
-   "body": "From Oct 26 to Nov 22 the Google listing was seen 4,040 times and drove 436 website clicks, 398 direction requests and 53 call taps."
   }
  ],
  "tiles": [
   [
    "4.4",
    "Google rating",
-   "120 reviews, read Dec 6"
+   "120 reviews, read Dec 7"
   ],
   [
    "96.6%",
@@ -118,11 +104,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 5"
+  "through": "Dec 6"
  },
  "talk": {
-  "checked": "Dec 6",
-  "checkedIso": "2026-12-06",
+  "checked": "Dec 7",
+  "checkedIso": "2026-12-07",
   "offer": "Up to 10 weeks free on select homes and lease terms, while supplies last. Ask your manager which homes qualify.",
   "prices": [
    [
@@ -178,8 +164,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 6",
-  "checkedIso": "2026-12-06",
+  "checked": "Dec 7",
+  "checkedIso": "2026-12-07",
   "items": [
    {
     "name": "The Flats At SanTan",
@@ -229,11 +215,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 4. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 7. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
     "url": "https://www.flatsatsantan.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 6",
-    "checkedIso": "2026-12-06"
+    "checked": "Dec 7",
+    "checkedIso": "2026-12-07"
    },
    {
     "name": "SanTan by Baron",
@@ -283,11 +269,11 @@
       "ask"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 4. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 7. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
     "url": "https://www.santanbybaron.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 6",
-    "checkedIso": "2026-12-06"
+    "checked": "Dec 7",
+    "checkedIso": "2026-12-07"
    },
    {
     "name": "Redstone at SanTan Village",
@@ -340,8 +326,8 @@
     "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Specials and fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Their special from their own website Dec 6 (now listed on mark-taylor.com). Elevation SanTan offer and fees from its website Nov 29.",
     "url": "https://www.mark-taylor.com/apartments/az/gilbert/redstone-at-san-tan-village/floor-plans/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 6",
-    "checkedIso": "2026-12-06"
+    "checked": "Dec 7",
+    "checkedIso": "2026-12-07"
    }
   ],
   "us": {

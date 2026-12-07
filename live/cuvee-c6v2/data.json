@@ -1,8 +1,8 @@
 {
  "property": "Cuvee",
  "city": "Glendale, Arizona",
- "updated": "2026-12-06T05:54:00-07:00",
- "updatedLabel": "Dec 6, 5:54 am Phoenix time",
+ "updated": "2026-12-07T05:54:00-07:00",
+ "updatedLabel": "Dec 7, 5:54 am Phoenix time",
  "rv": {
   "rating": "3.4",
   "count": "106",
@@ -31,20 +31,13 @@
    "title": "Our offer: up to 11 weeks free plus 6 months free parking",
    "body": "livecuvee.com shows up to 11 weeks free plus 6 months free parking, limited time. 1 bedroom homes from $1,294 (Petit Verdot A6) and 2 bedroom homes from $1,650 (Malbec B2).",
    "action": "Ask the move in date and lease term first, then confirm which homes qualify with your manager."
-  },
-  {
-   "src": "Google listing",
-   "date": "Nov 22",
-   "tone": "info",
-   "title": "314 website clicks from Google",
-   "body": "From Oct 26 to Nov 22 the Google listing was seen 1,187 times and drove 314 website clicks, 341 direction requests and 86 call taps."
   }
  ],
  "tiles": [
   [
    "3.4",
    "Google rating",
-   "106 reviews, read Dec 6"
+   "106 reviews, read Dec 7"
   ],
   [
    "90.6%",
@@ -116,11 +109,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 5"
+  "through": "Dec 6"
  },
  "talk": {
-  "checked": "Dec 6",
-  "checkedIso": "2026-12-06",
+  "checked": "Dec 7",
+  "checkedIso": "2026-12-07",
   "offer": "Up to 11 weeks free plus 6 months free parking, limited time. Ask your manager which homes and lease terms qualify.",
   "prices": [
    [
@@ -172,8 +165,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 6",
-  "checkedIso": "2026-12-06",
+  "checked": "Dec 7",
+  "checkedIso": "2026-12-07",
   "items": [
    {
     "name": "Broadstone Westgate",
@@ -223,11 +216,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Dec 4. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Dec 7. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 29.",
     "url": "https://www.broadstonewestgate.com/",
     "feesChecked": "Nov 21",
-    "checked": "Dec 6",
-    "checkedIso": "2026-12-06"
+    "checked": "Dec 7",
+    "checkedIso": "2026-12-07"
    },
    {
     "name": "Glen 91",
@@ -277,11 +270,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Dec 4. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Dec 7. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 29.",
     "url": "https://www.glen91.com/",
     "feesChecked": "Nov 21",
-    "checked": "Dec 6",
-    "checkedIso": "2026-12-06"
+    "checked": "Dec 7",
+    "checkedIso": "2026-12-07"
    },
    {
     "name": "Prose Desert River",
@@ -331,11 +324,11 @@
       "us"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Dec 4. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Dec 7. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 29.",
     "url": "https://www.prosedesertriver.com/",
     "feesChecked": "Nov 21",
-    "checked": "Dec 6",
-    "checkedIso": "2026-12-06"
+    "checked": "Dec 7",
+    "checkedIso": "2026-12-07"
    }
   ],
   "us": {
