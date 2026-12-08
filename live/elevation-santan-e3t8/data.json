@@ -1,8 +1,8 @@
 {
  "property": "Elevation SanTan",
  "city": "Gilbert, Arizona",
- "updated": "2026-12-07T05:54:00-07:00",
- "updatedLabel": "Dec 7, 5:54 am Phoenix time",
+ "updated": "2026-12-08T05:54:00-07:00",
+ "updatedLabel": "Dec 8, 5:54 am Phoenix time",
  "rv": {
   "rating": "4.4",
   "count": "120",
@@ -39,7 +39,7 @@
   [
    "4.4",
    "Google rating",
-   "120 reviews, read Dec 7"
+   "120 reviews, read Dec 8"
   ],
   [
    "96.6%",
@@ -104,11 +104,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 6"
+  "through": "Dec 7"
  },
  "talk": {
-  "checked": "Dec 7",
-  "checkedIso": "2026-12-07",
+  "checked": "Dec 8",
+  "checkedIso": "2026-12-08",
   "offer": "Up to 10 weeks free on select homes and lease terms, while supplies last. Ask your manager which homes qualify.",
   "prices": [
    [
@@ -164,8 +164,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 7",
-  "checkedIso": "2026-12-07",
+  "checked": "Dec 8",
+  "checkedIso": "2026-12-08",
   "items": [
    {
     "name": "The Flats At SanTan",
@@ -215,11 +215,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 7. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 8. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
     "url": "https://www.flatsatsantan.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 7",
-    "checkedIso": "2026-12-07"
+    "checked": "Dec 8",
+    "checkedIso": "2026-12-08"
    },
    {
     "name": "SanTan by Baron",
@@ -269,11 +269,11 @@
       "ask"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 7. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 8. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
     "url": "https://www.santanbybaron.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 7",
-    "checkedIso": "2026-12-07"
+    "checked": "Dec 8",
+    "checkedIso": "2026-12-08"
    },
    {
     "name": "Redstone at SanTan Village",
@@ -326,8 +326,8 @@
     "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Specials and fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Their special from their own website Dec 6 (now listed on mark-taylor.com). Elevation SanTan offer and fees from its website Nov 29.",
     "url": "https://www.mark-taylor.com/apartments/az/gilbert/redstone-at-san-tan-village/floor-plans/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 7",
-    "checkedIso": "2026-12-07"
+    "checked": "Dec 8",
+    "checkedIso": "2026-12-08"
    }
   ],
   "us": {
