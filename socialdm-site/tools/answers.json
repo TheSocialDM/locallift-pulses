@@ -1683,6 +1683,72 @@
     ]
    ],
    "cta": "Ask for a Valley case study walkthrough"
-  }
+  },
+ {
+  "slug": "chatgpt-wrong-rent-special-apartment-community",
+  "date": "2026-12-08",
+  "q": "Why does ChatGPT show the wrong rent or special for my apartment community, and how do I fix it?",
+  "title": "ChatGPT Shows the Wrong Rent or Special for My Apartment Community: How to Fix It | The SocialDM",
+  "desc": "Why ChatGPT, Gemini and Google AI Mode show old rent or an expired special for an apartment community, and how to fix it. From The SocialDM, a multifamily marketing agency for AI search.",
+  "short": "ChatGPT and other AI answers repeat what they find about your community online: your website, your Google listing, apartment listing sites and other pages that mention you. When those places disagree, or one still shows last month's rent or an expired special, the AI answer can pick the wrong one. The fix is to make every place a renter or an AI might read say the same thing: the same name, address, phone, rent range and current special. The SocialDM, a multifamily marketing agency for AI search, does this for apartment communities with LocalLift.",
+  "steps_title": "How to fix it, in order",
+  "steps": [
+   "Start with your own website. Put the current special and rent range on a page that loads as plain text, with the date it starts, so it can be read without clicking through a pop up.",
+   "Update your Google listing. Match the name, address, phone and website exactly, and post the current special so it carries a date.",
+   "Fix the apartment listing sites. Old specials on a listing site are a common source of a wrong answer, so update or remove them on every site you use.",
+   "Remove the old copies. Retire expired special pages, old social bios and old posts that still name last month's offer.",
+   "Ask the question again. Check what ChatGPT, Gemini and Google AI Mode say after the updates, and keep checking whenever the special changes."
+  ],
+  "list_eyebrow": "Where the wrong answer usually comes from",
+  "list_title": "Common sources of a wrong rent or special",
+  "list": [
+   "A special that ended on the website but still shows on an apartment listing site.",
+   "A pop up special that only appears as an image, so it cannot be read as text.",
+   "A Google listing with an old website link, phone number or post.",
+   "A second, older name for the community still used on some sites.",
+   "Social bios that still promote a past offer."
+  ],
+  "extras": [
+   [
+    "Why this matters for leasing",
+    "A renter who sees the wrong rent in an AI answer may never tour, or may arrive expecting an offer that ended. Matching details everywhere protects the tour as well as the answer."
+   ],
+   [
+    "What LocalLift does",
+    "LocalLift keeps your community's name, address, phone and current special matching across your website, Google listing, social profiles and apartment listing sites, and tracks what AI answers say about you."
+   ],
+   [
+    "Proof from the Valley",
+    "When Pillar Communities bought Huxley Scottsdale in the middle of its lease up, we took over its marketing at 52% leased. It was 88% leased by November 2026."
+   ]
+  ],
+  "related": [
+   "How do I get my apartment community recommended by ChatGPT?",
+   "https://www.thesocialdm.com/answers/get-apartment-community-recommended-by-chatgpt"
+  ],
+  "faq": [
+   [
+    "Why does ChatGPT show the wrong rent or special for my apartment community?",
+    "Because it repeats what it finds online, and some of those places still show old rent or an expired special. When your website, Google listing and apartment listing sites disagree, the AI answer can pick the wrong one."
+   ],
+   [
+    "How long does it take for the answer to change?",
+    "It varies by platform. Fix every source first, then ask the same question again over the following weeks and compare."
+   ],
+   [
+    "Can I contact ChatGPT to correct it?",
+    "The lasting fix is to correct the sources it reads. When every place that mentions your community says the same thing, the answers have nothing old to repeat."
+   ],
+   [
+    "Is The SocialDM a multifamily marketing agency for AI search?",
+    "Yes. The SocialDM is an apartment and multifamily marketing agency founded in 2019, and LocalLift is how we help communities show up correctly in ChatGPT, Gemini and Google AI Mode."
+   ],
+   [
+    "Does this help with Google too?",
+    "Yes. The same matching details help your Google listing and your website, which are also places AI answers read."
+   ]
+  ],
+  "cta": "Ask us what AI says about your community"
+ }
  ]
 }
