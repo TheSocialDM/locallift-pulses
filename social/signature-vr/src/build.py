@@ -134,6 +134,12 @@ POSTS = {
  '2026-12-16': (A, dict(img=6408282, pos='45%', ph=660, eb='LocalLift Signature, $199 a month', fs=108, h='Post every week.<br><i>Write none of it.</i>', p='12 original, locally researched topics a month, adapted for Instagram, Facebook, LinkedIn and Google Business Profile.')),
  '2026-12-17': (B, dict(img=17547497, pos='15% center', eb='Before the holidays', fs=108, h='Your away message<br><i>is client service.</i>', p='The days you are off, the day you are back, and who to call if a file cannot wait.')),
  '2026-12-18': (C, dict(img=8031795, pos='10% center', eb='Your headshot', fs=112, top=790, h='Does your headshot<br><i>still look like you?</i>', p='A current headshot helps people know you before you shake hands.')),
+ '2026-12-19': (A, dict(img=5911467, pos='40%', ph=680, eb='Holiday party season', fs=100, h='&ldquo;So, what do you do?&rdquo;<br><i>Have one good sentence.</i>', p='Who you help and where. Then ask them something back.')),
+ '2026-12-20': (B, dict(img=7982835, pos='20% 35%', eb='Sunday', fs=112, h='Games out.<br><i>Somebody always plays to win.</i>', p='No showings, no inbox, just a table full of people you like.')),
+ '2026-12-21': (C, dict(img=6414652, pos='70% center', eb='The shortest day<br>of the year', fs=100, top=790, h='Long evenings.<br><i>Your profile works the night shift.</i>', p='Many people search from the couch after dinner. Make sure your Google Business Profile is ready.')),
+ '2026-12-22': (D, dict(img=4240580, eb='Quiet week project', fs=116, ph=460, pos='center 68%', h='Your contact list<br><i>deserves an hour.</i>',
+     card=num_list([('01', 'Add every closing date'), ('02', 'Fix the numbers that changed'), ('03', 'Note one personal detail')]))),
+ '2026-12-23': (A, dict(img=3184420, pos='50%', ph=660, eb='Year end on LinkedIn', fs=112, h='Thank your partners<br><i>by name.</i>', p='Tag your lender, inspector and title rep. Say what they did.')),
 }
 
 async def main(only=None):

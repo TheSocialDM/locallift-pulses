@@ -379,3 +379,73 @@ Who took your favorite headshot?
 See what Google's AI says about agents in your area. Free AI Visibility Report in the first comment.
 
 #Headshots #RealEstateAgent #RealtorTips #PersonalBrand #RealEstateMarketing
+
+## 2026-12-19 | signature-vr-2026-12-19.png | none
+Holiday party season comes with one question you will hear all night: so, what do you do?
+
+"I sell real estate" is true, and it usually ends the conversation. One plain sentence about who you help and where tends to start one.
+
+Here is an example we made up to show the idea (not a real agent): "I help people on the east side of town buy their first home, and a lot of them call me again when they need more room."
+
+Then ask them something back, and enjoy the party.
+
+What is your one sentence answer?
+
+#HolidayParty #RealtorLife #AgentLife #RealEstateAgent #Networking
+
+## 2026-12-20 | signature-vr-2026-12-20.png | none
+The best Sunday in December might be the one where the games come out.
+
+Connect Four, a deck of cards, the puzzle that has been missing one piece for years. Someone will take it far too seriously, and that is half the fun.
+
+No showings, no inbox, just a table full of people you like.
+
+What game always comes out at your house this time of year?
+
+#FamilyGameNight #SundayFunday #RealtorLife #SlowSunday #AgentLife
+
+## 2026-12-21 | signature-vr-2026-12-21.png | Curious what Google's AI says about agents in your area? Free AI Visibility Report: https://localliftsignature.com/?utm_source=facebook&utm_campaign=vr_profile
+Today is the shortest day of the year, which means long evenings.
+
+Evenings are often when people do their looking: on the couch after dinner, phone in hand, searching for the agent a friend mentioned. You are not at your desk, but your Google Business Profile is.
+
+A quick check you can do tonight:
+Do your hours match when you actually pick up?
+Does the website link work?
+Do your photos and your latest post look like this year?
+Do your newest reviews have a reply?
+
+Fix one thing tonight.
+
+Curious what Google's AI says about agents in your area? Free AI Visibility Report in the first comment.
+
+#GoogleBusinessProfile #RealEstateAgent #RealtorTips #WinterSolstice #RealEstateMarketing
+
+## 2026-12-22 | signature-vr-2026-12-22.png | none
+Here is a small job for the quiet days before Christmas: give your contact list an hour.
+
+Three things worth doing:
+Add a closing date to every past client, so you remember their home anniversary next year.
+Fix the names, numbers and emails that have changed.
+Add one personal detail you would hate to forget: the dog's name, the kitchen they always wanted, the restaurant they always recommend.
+
+An hour now makes every note you send in 2027 more personal.
+
+Who is the first person you will call in January?
+
+#RealtorLife #RealEstateAgent #PastClients #AgentLife #RealtorTips
+
+## 2026-12-23 | signature-vr-2026-12-23.png | Free AI Visibility Report. It checks what Google's AI says about agents in your area: https://localliftsignature.com/?utm_source=facebook&utm_campaign=vr_profile
+The year is almost done, and somebody helped you close every deal in it.
+
+The lender who answered on a Sunday. The inspector who explained everything twice. The title rep who kept a closing on track. A short LinkedIn post that names what they did, and tags them, is one of the kindest things you can publish this week.
+
+Ask first if they are happy to be tagged, and keep client details out of it.
+
+It also shows people who find your profile something a bio cannot: the team you bring to every deal.
+
+Who is first on your thank you list?
+
+Curious what Google's AI says about agents in your area? Free AI Visibility Report in the first comment.
+
+#LinkedInTips #RealEstateAgent #Gratitude #RealtorTips #RealEstateMarketing
