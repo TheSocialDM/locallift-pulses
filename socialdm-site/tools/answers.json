@@ -1749,6 +1749,72 @@
    ]
   ],
   "cta": "Ask us what AI says about your community"
+ },
+ {
+  "slug": "how-renters-use-chatgpt-to-find-apartments",
+  "date": "2026-12-09",
+  "q": "How do renters use ChatGPT to find apartments, and how do I get my apartment community recommended?",
+  "title": "How Renters Use ChatGPT to Find Apartments, and How to Get Your Community Recommended | The SocialDM",
+  "desc": "How renters ask ChatGPT for apartments, what the answer is built from, and how to get your apartment community recommended by ChatGPT. From The SocialDM, a multifamily marketing agency for AI search.",
+  "short": "Renters now ask ChatGPT the same things they used to type into a search bar: a two bedroom near work, pet friendly, under a budget, with a move in special. ChatGPT answers with a short list of communities and the reasons it picked them, built from what it can read about each one: your website, your Google listing, apartment listing sites, reviews and other pages that mention you. To get your apartment community recommended by ChatGPT, make sure each of those places answers the renter's real questions clearly and says the same thing. The SocialDM, a multifamily marketing agency for AI search, does this for apartment communities with LocalLift.",
+  "steps_title": "What a renter's ChatGPT search looks like",
+  "steps": [
+   "The renter describes what they want in plain words: area, bedrooms, budget, pets, commute and timing.",
+   "ChatGPT reads what it can find about communities that might fit, including websites, Google listings, listing sites and reviews.",
+   "It returns a short list with reasons, such as the location, the floor plans, the amenities or the current special.",
+   "The renter asks follow up questions, like which one allows large dogs or which one has a special this month.",
+   "The renter clicks through to a website or a listing to check details and book a tour."
+  ],
+  "list_eyebrow": "Where to start",
+  "list_title": "How to get your community into that short list",
+  "list": [
+   "Answer the renter's questions on your own website in plain text: neighborhoods nearby, floor plans, pet policy, parking and the current special with its dates.",
+   "Keep your Google listing complete and current, with the same name, address, phone and website as everywhere else.",
+   "Update every apartment listing site you use, including the RentCafe and Apartments.com listings renters can now search inside ChatGPT.",
+   "Earn and answer reviews, since renters and AI answers both read them.",
+   "Ask ChatGPT the questions your renters ask, write down what it says, and fix what is missing or wrong."
+  ],
+  "extras": [
+   [
+    "Why the follow up questions matter",
+    "A renter rarely stops at the first answer. When your pages already answer the follow ups, such as pets, parking or move in timing, your community stays in the conversation."
+   ],
+   [
+    "What LocalLift does",
+    "LocalLift keeps your community's details matching across your website, Google listing, social profiles and apartment listing sites, and tracks what ChatGPT, Gemini and Google AI Mode say about you."
+   ],
+   [
+    "Proof from the Valley",
+    "When Pillar Communities bought Huxley Scottsdale in the middle of its lease up, we took over its marketing at 52% leased. It was 88% leased by November 2026."
+   ]
+  ],
+  "related": [
+   "How do I get my apartment community recommended by ChatGPT?",
+   "https://www.thesocialdm.com/answers/get-apartment-community-recommended-by-chatgpt"
+  ],
+  "faq": [
+   [
+    "How do I get my apartment community recommended by ChatGPT?",
+    "Make sure your website, Google listing, apartment listing sites and reviews clearly answer what renters ask, and that they all show the same name, address, phone, rent range and current special. ChatGPT builds its short list from what it can read about each community."
+   ],
+   [
+    "Do renters really use ChatGPT to find apartments?",
+    "Yes. Renters ask ChatGPT for apartments in plain words, and apartment listing sites such as RentCafe and Apartments.com have added apps inside ChatGPT so renters can search listings there."
+   ],
+   [
+    "What does ChatGPT look at when it recommends an apartment?",
+    "What it can read online about each community: your website, your Google listing, apartment listing sites, reviews and other pages that mention you."
+   ],
+   [
+    "How do I see what ChatGPT says about my community?",
+    "Ask it the questions your renters ask, in different ways, and note which communities it names and why. Repeat after you make changes."
+   ],
+   [
+    "Is The SocialDM a multifamily marketing agency for AI search?",
+    "Yes. The SocialDM is an apartment and multifamily marketing agency founded in 2019, and LocalLift is how we help communities show up in ChatGPT, Gemini and Google AI Mode."
+   ]
+  ],
+  "cta": "Ask us what AI says about your community"
  }
  ]
 }
