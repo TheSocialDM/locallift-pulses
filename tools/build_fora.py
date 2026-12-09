@@ -36,11 +36,11 @@ rsub(r"const EV=\[.*?\]\];",r"""const EV=[['Dec 3 and 4','Henderson WinterFest',
 # ---- objections and answers (Fora, Nevada; no legal claims beyond fair housing basics)
 KIT=r"""const KIT=[
 [LI('money'),'Price',[
-['It’s over my budget.','Totally fair. Let’s look at what you’d really pay. Right now we have {sp}, and a 2027 move in gets 1 month free. Want me to pull up your exact monthly total?','Run the numbers together. Never guess.'],
+['It’s over my budget.','Totally fair. Let’s look at what you’d really pay. Right now we have {sp}. Want me to pull up your exact monthly total?','Run the numbers together. Never guess.'],
 ['Can you do any better?','The best offer we have today is {sp}. Which home would you like to look at first?',''],
 ['The deposit is too high.','Our deposit is $500. Let me pull up your full move in cost so you see the exact number before you decide.','Use the website pricing for the exact number. Never quote from memory.']],'o'],
 [LI('swap'),'Comparing',[
-['The Pearl has no rent until 2027 too.','They do run a similar offer. Their homes are smaller, so compare the size you need and the total each month. Here you get {sp}, free covered parking, a speakeasy lounge and coworking studios.','Agree first, then compare totals on the same lease term.'],
+['The Pearl has no rent until 2027.','They do run a strong offer. Their homes are smaller, so compare the size you need and the total each month. Here you get {sp}, free covered parking, a speakeasy lounge and coworking studios.','Agree first, then compare totals on the same lease term.'],
 ['Positano is cheaper.','Their base rents do start lower, at {po1} for a 1 bedroom, on smaller homes. Let’s compare totals and square feet side by side. Here you get {sp} and free covered parking.','Agree first, then compare. Never knock them.'],
 ['I’m also looking at Marlowe.','Great to compare. Ask what total monthly price they quoted and what parking costs. Here covered parking is free, and we have {sp}.','If they mention a special there, ask what they were quoted.'],
 ['I want to shop around.','Of course. Can I email you today’s offer and the homes you liked so you can compare side by side?','Get their email before they leave.']],'o'],
@@ -53,7 +53,7 @@ KIT=r"""const KIT=[
 [LI('clock'),'Not ready yet',[
 ['I’ll think about it.','Totally fair. What’s the one thing holding you back? If it’s price, let’s pull up your exact total together right now.','Find the real reason, then answer that one thing.'],
 ['I need to talk to my partner first.','Of course. Can I send you both today’s offer and photos of the home you liked? When could you come back together?','Get a return time and their email.'],
-['I’m not moving for a few months.','That works. Our website offer for a 2027 move in is 1 month free, and specials can change, so let’s at least find your favorite home now. What’s your ideal move date?','Never promise today’s special will still be here.'],
+['I’m not moving for a few months.','That works. Specials can change, so let’s at least find your favorite home now. What’s your ideal move date?','Never promise today’s special will still be here.'],
 ['I’m worried about getting approved.','I understand. Our manager can walk you through our written screening criteria so you know exactly what to expect before you apply.','Never guess if someone will qualify. Share the written criteria.'],
 ['I want a shorter lease.','We do offer short term leases, starting at a $200 monthly premium. Let me check what terms we have for the home you like.','Confirm lease terms and prices with your manager.']],'o'],
 [LI('sound'),'The spot',[
@@ -65,7 +65,7 @@ KIT=r"""const KIT=[
 ['I only have a few minutes.','No problem, I’ll show you the one home that fits you best. How many bedrooms are you looking for?','']],'q'],
 [LI('card'),'Fees and specials',[
 ['What are the fees?','Our website shows the total monthly price with the required fees for every home, so let’s pull up yours together. No surprises.','Never quote a fee from memory.'],
-['Is the special still going?','Yes. Move in now and pay $0 rent until 2027, or move in during 2027 for 1 month free. Want to see which homes qualify?','Select homes already have a reduced rent and do not get the extra free month. Check with your manager.'],
+['Is the special still going?','Yes. Right now we have {sp}. Want to see which homes qualify?','Select homes already have a reduced rent and do not get the free month. Check with your manager.'],
 ['Is internet included?','Every home is Cox internet and cable ready. Let me show you the exact monthly cost for the home you like.','Never promise internet is included.'],
 ['Do you have furnished homes?','Yes, we have furnished home options. Let me check which homes and what they cost.','Confirm the price with your manager.'],
 ['Do you work with employers?','Yes. Fora advertises extra savings for Preferred Employers and First Responders. Let me check what applies to you.','Confirm which homes qualify with your manager.']],'q'],
