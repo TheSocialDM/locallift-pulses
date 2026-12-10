@@ -1,0 +1,61 @@
+name: App guard
+# Dec 10 2026: a reel upload wiped the site and every staff app went down.
+# 1) On every push: if the push deleted more than 3% of files, put them back.
+# 2) Every 10 minutes: if any FORE staff app is down, republish and fail (GitHub emails the owner).
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: app-guard
+  cancel-in-progress: false
+jobs:
+  wipe-guard:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          filter: blob:none
+          sparse-checkout: .github
+      - name: Count files before and after this push
+        run: |
+          NEW=$(git ls-tree -r --name-only HEAD | wc -l)
+          OLD=$(git ls-tree -r --name-only HEAD~1 | wc -l)
+          echo "before $OLD after $NEW"
+          MSG=$(git log -1 --format=%B HEAD)
+          if [ "$OLD" -gt 100 ] && [ $((NEW * 100)) -lt $((OLD * 97)) ] && ! echo "$MSG" | grep -q "\[allow-delete\]"; then
+            echo "WIPE DETECTED: restoring the previous files"
+            git config user.name "App guard"; git config user.email "info@thesocialdm.com"
+            C=$(git commit-tree "HEAD~1^{tree}" -p HEAD -m "App guard: auto restore, push $(git rev-parse --short HEAD) deleted $((OLD-NEW)) of $OLD files")
+            git push origin "$C:refs/heads/main"
+            curl -s -X POST -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" -H "Accept: application/vnd.github+json" \
+              "https://api.github.com/repos/${{ github.repository }}/pages/builds"
+            echo "::error::Wipe blocked and files restored. Check the push that caused it."
+            exit 1
+          fi
+  app-watch:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check every FORE staff app
+        run: |
+          DOWN=""
+          for a in montage-r8x2 stillwater-k4p7 coya-3zep lura-x5r9 fora-50r1; do
+            c=$(curl -s -o /dev/null -w "%{http_code}" "https://live.thesocialdm.com/$a/data.json?x=$(date +%s)")
+            echo "$a $c"
+            [ "$c" = "200" ] || DOWN="$DOWN $a"
+          done
+          if [ -n "$DOWN" ]; then
+            echo "Apps down:$DOWN, republishing"
+            curl -s -X POST -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" -H "Accept: application/vnd.github+json" \
+              "https://api.github.com/repos/${{ github.repository }}/pages/builds"
+            echo "::error::Staff apps down:$DOWN. Republish started."
+            exit 1
+          fi
