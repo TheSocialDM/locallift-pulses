@@ -1,0 +1,175 @@
+{
+ "rivals": {
+  "Portrait at Hance Park": {
+   "site": "https://www.portraitathancepark.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Up to 8 weeks free on select units! Plus, ask about our Look & Lease Special!",
+   "page_text": "Up to 8 weeks free on select units! Plus, ask about our Look and Lease Special! (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Arts District Apartments": {
+   "site": "https://artsdistrictliving.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Up to 10 weeks free on select homes!* Look and lease in 48 hours for a waived admin fee!* *Restrictions apply",
+   "page_text": "Up to 10 weeks free on select homes! Look and lease in 48 hours for a waived admin fee! Restrictions apply. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Lydian": {
+   "site": "https://www.liveatlydian.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Up to 10 weeks free on select units! Plus, ask about our Look & Lease Special!",
+   "page_text": "Up to 10 weeks free on select units! Plus, ask about our Look and Lease Special! (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Muse Apartments": {
+   "site": "https://www.museapts.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Discounts Available: Waived app and admin fees for veterans, first responders, teachers, and Creighton & ASU students, pending approval.",
+   "page_text": "Waived app and admin fees for veterans, first responders, teachers, and Creighton and ASU students, pending approval. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Broadstone Portland": {
+   "site": "https://www.broadstoneportland.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "GET UP TO 12 WEEKS FREE! *Restrictions apply. Contact leasing office for details. Expires on January 31, 2027",
+   "page_text": "Get up to 12 weeks free! Restrictions apply. Expires January 31, 2027. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "iLuminate": {
+   "site": "https://www.iluminate290.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Unwrap the Gift of a New Home! 8 weeks FREE, plus an additional 2 weeks free with a lease start date on or before December 23rd.",
+   "page_text": "8 weeks free, plus an additional 2 weeks free with a lease start date on or before December 23rd. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "295 East Roosevelt": {
+   "site": "https://www.linear295.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Unwrap the Gift of a New Home! 4 weeks FREE with a lease start date on or before December 23rd",
+   "page_text": "4 weeks free with a lease start date on or before December 23rd. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Union at Roosevelt I and II": {
+   "site": "https://www.unionatroosevelt.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Your New Home Just Got Even Better with Three Months Free! Phase 1: $500 Move in Credit on a Look and Lease Phase 2: 3 months free rent on all vacant PLUS $1,000 and 6 months free parking look and lease *Restrictions apply; call the leasing office for more details.",
+   "page_text": "Three months free! Phase 2: 3 months free rent on all vacant homes plus $1,000 and 6 months free parking on a look and lease. Phase 1: $500 move in credit on a look and lease. Restrictions apply. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Roosevelt Row": {
+   "site": "https://www.liveatroosevelt.com/",
+   "read": "2026-12-06",
+   "offer_on_site": false,
+   "offer": "None shown",
+   "page_text": "No offer shown on its website (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "The Stewart": {
+   "site": "https://www.liveatthestewart.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Limited Time Special! Up to 12 Weeks Free Base Rent on Select Apartments. Every Available Apartment Qualifies for a Minimum of 8 Weeks Free Base Rent.* *Other costs and fees excluded. Minimum lease term required.",
+   "page_text": "Limited time special! Up to 12 weeks free base rent on select apartments; every available apartment qualifies for at least 8 weeks free base rent. Minimum lease term required. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "The McKinley": {
+   "site": "https://www.themckinleyapartments.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Unwrap the Gift of a New Home! 4 weeks FREE, plus an additional 2 weeks free with a lease start date on or before December 23rd",
+   "page_text": "4 weeks free, plus an additional 2 weeks free with a lease start date on or before December 23rd. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Proxy 333": {
+   "site": "https://www.proxy333.com/",
+   "read": "2026-12-06",
+   "offer_on_site": false,
+   "offer": "None shown",
+   "page_text": "No offer shown on its website (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "The Met at 3rd and Fillmore": {
+   "site": "https://www.themetapartmenthomes.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "UNWRAP HOLIDAY SAVINGS! Look and lease to receive a waived app and admin fee & Move-in by December 31st to enjoy up to 4 WEEKS FREE base rent!* *12+ Mo. Minimum lease term applies. Other costs and fees excluded.",
+   "page_text": "Look and lease for a waived app and admin fee, and move in by December 31st for up to 4 weeks free base rent. 12+ month minimum lease term. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "The Rey Downtown": {
+   "site": "https://www.thereydowntown.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Cyber Monday Savings Extended at The Rey! Apply By 12/14 for Up To 2 Months FREE Rent + $250 Deposit!! Select Homes Receive Up To 2 Months FREE Rent! + $250 DEPOSIT (OAC) Limited Availability, APPLY BY 12/14!",
+   "page_text": "Apply by 12/14 for up to 2 months free rent on select homes, plus a $250 deposit (OAC). Limited availability. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Seven Oaks": {
+   "site": "https://www.livesevenoaks.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Move In for Just $99!* Up to one pet fee waived. Security deposit waived with approved credit.* Enjoy this special on top of our current leasing concessions on select one- and two-bedroom apartment homes! Pop up: 10 Weeks Off your New Home!",
+   "page_text": "Move In for Just $99! Up to one pet fee waived and security deposit waived with approved credit, on top of 10 weeks off your new home on select one and two bedroom homes. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "601 Pax": {
+   "site": "https://601pax.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "FALL IN LOVE WITH 601 PAX! FOR A LIMITED TIME receive up to 6 WEEKS FREE base rent on select units + Look and Lease to receive waived application and admin fees!* *12+ Mo. Min. lease term applies. Excludes other costs & fees.",
+   "page_text": "For a limited time, up to 6 weeks free base rent on select units, plus waived application and admin fees on a look and lease. 12+ month minimum lease term. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "AVE Phoenix Terra": {
+   "site": "https://www.aveliving.com/locations/phoenix-az/phoenix-terra",
+   "read": "2026-12-06",
+   "offer_on_site": false,
+   "offer": "None shown",
+   "page_text": "No offer shown on its website (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "The Thomas at Midtown": {
+   "site": "https://thomasmidtown.com/",
+   "read": "2026-12-06",
+   "offer_on_site": false,
+   "offer": "None shown",
+   "page_text": "No offer shown on its website (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Alloy Midtown": {
+   "site": "https://alloyphx.com/floorplans/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Exclusive Offer: Experience elevated living with 2 months FREE on 12+ month leases! *Restrictions May Apply. See Associate For Details. (Floor plans text also says: up to 8* weeks free on select residences with a 12 or 13 month lease.)",
+   "page_text": "2 months free on 12+ month leases! Restrictions may apply. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  }
+ }
+}

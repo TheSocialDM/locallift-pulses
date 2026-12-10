@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Client email: Soren Apartments, Week 25</title>
+<style>
+:root{--navy:#14284B;--gold:#C9A227;--ink:#1c2230;--sec:#5a6479;--line:#e6e9ef;--bg:#eef1f6;--green:#2E7D4F}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:18px 16px 60px}
+.strip{background:linear-gradient(135deg,var(--navy),#1d3563);color:#fff;border-radius:14px;padding:15px 18px;border-left:4px solid var(--gold)}
+.strip b{color:var(--gold)}
+.strip p{margin:6px 0 0;font-size:12.5px;line-height:1.5;color:#cdd6e6}
+.bar{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 6px}
+button{font-family:inherit;font-size:14px;font-weight:800;border:none;border-radius:11px;padding:13px 18px;cursor:pointer;flex:1;min-width:180px}
+#cE{background:var(--navy);color:#fff}
+#cS{background:#fff;color:var(--navy);border:1.5px solid var(--line)}
+button:active{transform:translateY(1px)}
+button.ok{background:var(--green)!important;color:#fff!important;border-color:var(--green)!important}
+.sub{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 15px;margin-top:12px}
+.sub .lab{font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--sec)}
+.sub .txt{font-size:14px;font-weight:700;color:var(--navy);margin-top:4px;line-height:1.4}
+.sheet{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin-top:12px;box-shadow:0 1px 3px rgba(20,40,75,.06),0 12px 34px rgba(20,40,75,.10)}
+.sheet p{font-size:14.5px;line-height:1.62;margin:0 0 14px}
+.sheet a{color:#14284B;font-weight:700}
+.note{font-size:11.5px;color:var(--sec);margin-top:14px;text-align:center;line-height:1.5}
+@media(max-width:520px){.wrap{padding:12px 11px 50px}.sheet{padding:17px 16px}button{min-width:0}}
+</style></head><body><div class="wrap">
+
+<div class="strip"><b>Soren Apartments, Week 25, September 28 2026</b>
+<p>Tap <b>Copy email</b>, open Mail, paste. Formatting and the live link come across intact. The subject line copies separately. Nothing in this grey strip or the subject box is included in the copied text.</p></div>
+
+<div class="bar"><button id="cE">Copy email</button><button id="cS">Copy subject line</button></div>
+
+<div class="sub"><div class="lab">Subject line</div><div class="txt" id="subj">Soren Comp Intelligence (Sep 28): priced above the set on every basis, and the first dated test is October 8</div></div>
+
+<div class="sheet" id="body">
+<p>Hi [first name],</p>
+<p>Soren's comp intelligence is refreshed for this week. The live link updates automatically:</p>
+<p><a href="https://thesocialdm.github.io/locallift-pulses/market-intel/soren/">Open your live comp intelligence report</a></p>
+<p><b>The price gap is now closed on every basis the report measures.</b> On the one bedroom line you net <b>$2,252 against a $2,111 comp average</b>, and per square foot <b>$3.37 against $3.33</b>, so you are above the set, where last week you were level. The five homes you have listed carry no concession at all against a market giving away 5.8%. Your asking rent median is up 7.1% against a market down 0.5%, and you are still 100% leased, the only property of the twenty one we track.</p>
+<p><b>The part to read carefully is leasing.</b> No lease was signed in this thirty day window, the first full window with none, and the last one on record is in the week ending August 23. We are not calling that a pricing verdict. Five homes out of 111 is a very small sample, Lillehammer also signed nothing at 98.9% leased with a month free advertised since April, and every home you have listed is a future move in, so the only lease available on them is a pre lease. Nothing you own is empty.</p>
+<p><b>What it does have is dates.</b> Unit 611 is available October 8 and unit 406 October 12, and neither has pre leased yet. If they have not by those dates, the asks on the board are the thing to look at, not an offer. Four of your five listed homes ask below their own modelled market rent, $836 a month across the four. The one above is unit 517, at $2,940 against a modelled $2,700, listed 24 days and available October 24. Its ask did not change; its modelled market fell $131 this week. If it is still standing on October 10, its ask is the first thing to review. These are modelled figures on a five home board, not guarantees.</p>
+<p><b>On the money side nothing needs a decision.</b> The standing book still gives away 9.1% because it reprices only as homes turn, and closing it to the market is worth about $39,700 a year across the 55 homes that turn. That is up from about $27,500 last week, not because your book moved but because the market's live give away eased from 7.2% to 6.4%. It unwinds on its own as the August leases roll.</p>
+<p><b>Around you, the deep end of the market came down a step.</b> Koi and The Wilcox both cut their headline from eight weeks free to six on September 23, and Ellinor Ballard, which withdrew its offer a fortnight before you did, rose from 95.2% to 96.2% leased. The application fee at $15 against a $44 average is still the cleanest ancillary line left.</p>
+<p>Happy to walk through it live if that is useful.</p>
+<p>Best regards,<br>Greyson</p>
+</div>
+
+<div class="note">The deployed report and this page were both fetched back and confirmed byte-for-byte against the build, serving Week 25 and the 8/26 to 9/25/2026 window.</div>
+
+</div>
+<script>
+function flash(b,t){var o=b.textContent;b.textContent=t;b.classList.add('ok');setTimeout(function(){b.textContent=o;b.classList.remove('ok');},1900);}
+function legacy(el){var r=document.createRange();r.selectNodeContents(el);var s=window.getSelection();s.removeAllRanges();s.addRange(r);var ok=false;try{ok=document.execCommand('copy');}catch(e){ok=false;}s.removeAllRanges();return ok;}
+document.getElementById('cE').addEventListener('click',function(){
+  var b=this,el=document.getElementById('body'),html=el.innerHTML,txt=el.innerText;
+  if(navigator.clipboard&&window.ClipboardItem){
+    navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([html],{type:'text/html'}),'text/plain':new Blob([txt],{type:'text/plain'})})])
+      .then(function(){flash(b,'Copied');})
+      .catch(function(){flash(b,legacy(el)?'Copied':'Select and copy');});
+  } else { flash(b,legacy(el)?'Copied':'Select and copy'); }
+});
+document.getElementById('cS').addEventListener('click',function(){
+  var b=this,t=document.getElementById('subj').textContent;
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(t).then(function(){flash(b,'Copied');}).catch(function(){flash(b,legacy(document.getElementById('subj'))?'Copied':'Select and copy');});
+  } else { flash(b,legacy(document.getElementById('subj'))?'Copied':'Select and copy'); }
+});
+</script></body></html>

@@ -1,0 +1,121 @@
+{
+ "rivals": {
+  "TraVigne On Eleventh Avenue": {
+   "site": "https://www.travigneapartments.com/",
+   "read": "2026-12-06",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "No offer shown on its website (website, 12/6)",
+   "unreachable": false,
+   "reason": "Site loaded; no offer text after waiting and scrolling"
+  },
+  "50th & Roosevelt": {
+   "site": "https://www.50throosevelt.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "STUDIO SPECIAL AS LOW AS $1,645 (488 Sq.Ft.) Market price studios starting from $1,775. ONE-BEDROOM SPECIAL AS LOW AS $2,045 (663 Sq. Ft.). TWO-BEDROOM SPECIAL AS LOW AS $2,845 (776-856 Sq.Ft.) Market price 2-bedroom starting from $2,945",
+   "page_text": "Studio special as low as $1,645 (488 sq ft), one bedroom special as low as $2,045 (663 sq ft), two bedroom special as low as $2,845 (776 to 856 sq ft) (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Prexy Apartments": {
+   "site": "https://prexyseattle.com",
+   "read": "2026-12-06",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "No offer shown on its website (website, 12/6)",
+   "unreachable": false,
+   "reason": "Site loaded; no offer text"
+  },
+  "Muriels Landing": {
+   "site": "https://murielslanding.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "**Start Your Next Chapter With Our New Resident Pricing** Please note that the rates listed on our website are promotional and apply exclusively to new move-ins.",
+   "page_text": "Start Your Next Chapter With Our New Resident Pricing. The rates on its website are promotional and apply only to new move ins. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Trinity 43rd Apartments": {
+   "site": "https://www.206pm.com/trinity-43rd-apartments",
+   "read": "2026-12-06",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "No offer shown on its website (website, 12/6)",
+   "unreachable": false,
+   "reason": "Site loaded; price list only, no offer text"
+  },
+  "Sundodger": {
+   "site": "https://www.sundodgerseattle.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Limited Time Special: Get up to 4 weeks free on select homes! *Terms and conditions apply*",
+   "page_text": "Limited Time Special: Get up to 4 weeks free on select homes! Terms and conditions apply. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Cosmopolitan": {
+   "site": "https://www.cosmopolitanapartments.net/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Holiday Special: Get 4 Weeks FREE! Make your move to Cosmopolitan this holiday season and take advantage of this limited-time offer. Offer valid on select apartment homes. Restrictions apply.",
+   "page_text": "Holiday Special: Get 4 Weeks FREE! Offer valid on select apartment homes. Restrictions apply. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Ivy Ridge Apartments": {
+   "site": "https://www.ivyridgeapts.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "WINTER LEASING DEALS ARE HERE! Cozy up and save! Move in to your new U-District home today — Immediate move-in specials are available on new leases at Ivy Ridge. Get in touch with the Ivy Ridge team for the latest rates, terms and details.",
+   "page_text": "Winter Leasing Deals Are Here! Immediate move in specials are available on new leases; contact the team for the latest rates and terms. No amount stated. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Augusta Apartments": {
+   "site": "https://www.bozzuto.com/apartments-for-rent/wa/seattle/augusta-apartments",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Holiday Special! Move-in by 12/31 and Receive Up to 2 Months Off Base Rent! *Restrictions May Apply",
+   "page_text": "Holiday Special! Move in by 12/31 and Receive Up to 2 Months Off Base Rent! Restrictions may apply. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "The Corydon": {
+   "site": "https://www.thecorydon.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Home for the Holidays! Up to 4 Weeks Free on Select Homes* *Limited-time offer valid for new residents on select apartment homes. Offer varies based on lease term selected.",
+   "page_text": "Home for the Holidays! Up to 4 Weeks Free on Select Homes. Limited time offer for new residents; the offer varies by lease term. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Square One": {
+   "site": "https://www.equityapartments.com/seattle/roosevelt/square-one-apartments",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Up to 1 month free on select homes! Offer is for new residents only - Transfers excluded. Offer expires on 12/31/2026",
+   "page_text": "Up to 1 month free on select homes! New residents only, transfers excluded. Offer expires 12/31/2026. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Kavela": {
+   "site": "https://www.kavelaapartments.com/",
+   "read": "2026-12-06",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "No offer shown on its website (website, 12/6)",
+   "unreachable": false,
+   "reason": "Site loaded; no offer text"
+  },
+  "Rooster Apartments": {
+   "site": "https://www.roosterapartments.com/",
+   "read": "2026-12-06",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "No offer shown on its website (website, 12/6)",
+   "unreachable": false,
+   "reason": "Site loaded; no offer text after waiting and scrolling"
+  }
+ }
+}

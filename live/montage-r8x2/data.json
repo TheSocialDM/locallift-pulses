@@ -1,0 +1,953 @@
+{
+ "property": "Montage",
+ "city": "Tigard, Oregon",
+ "updated": "2026-12-10T05:54:00-07:00",
+ "updatedLabel": "Dec 10, 5:54 am Phoenix time",
+ "feed": [
+  {
+   "src": "Rival watch · their own sites",
+   "tone": "info",
+   "title": "The Overland lowered its starting rents",
+   "body": "Read Dec 10: The Overland now lists studios from $1,493, 1 bedrooms from $1,534 and 2 bedrooms from $1,952 base rent, still up to 6 weeks free. The Steward and Mercato Grove are unchanged.",
+   "action": "Lead with our 2 bedroom offer: price drops plus 2 months free and $1,000 through Dec 31, plus a lower deposit and pet rent.",
+   "date": "Dec 10"
+  },
+  {
+   "src": "Montage website",
+   "date": "Dec 7",
+   "tone": "info",
+   "title": "2 bedrooms now start at $2,270",
+   "body": "montagetigard.com now lists the C1 2 bedroom (957 sq ft) at $2,270, 1 left (was $2,150 with 2 left). Next up: C6 $2,394 and C2 $2,410, each 1 left. 1 bedrooms still start at $1,990 (B4 Type A). Price drops plus 2 months free and a $1,000 Look and Lease bonus on select 2 bedrooms, offer ends Dec 31.",
+   "action": "Roommates on the C1 split $1,135 each. Confirm which homes get the special with your manager."
+  },
+  {
+   "src": "Rival watch · their own sites",
+   "date": "Dec 8",
+   "tone": "info",
+   "title": "Mercato Grove changed its special",
+   "body": "Read Dec 8: mercatogrove.com now shows up to 6 weeks free base rent plus 6 months free parking on select homes and lease terms (before, a choice of one welcome perk). Their lowest 1 bedroom is now $1,787 (was $1,800) and 2 bedroom $3,054 (was $3,093). The Overland and The Steward are unchanged.",
+   "action": "Our 2 bedrooms start at $2,270 with 2 months free and $1,000 on select homes through Dec 31."
+  },
+  {
+   "src": "MoveInLocal guide · last 7 days",
+   "date": "Dec 4 to Dec 10",
+   "tone": "info",
+   "title": "3 visits to your guide this week",
+   "body": "3 visits to your guide pages from Dec 4 to Dec 10. No Call, Tour or Apply taps.",
+   "action": "When a roommate pair asks, lead with the $2,270 C1 2 bedroom, $1,135 each."
+  },
+  {
+   "src": "Weekly Pulse · Google Maps",
+   "date": "Dec 4",
+   "tone": "good",
+   "title": "1st at your front door",
+   "body": "On \"apartments for rent tigard or\" you are 1st at your door and inside the top 20 at 24 of 49 map points, the same as Nov 27. The Steward now reads 34 reviews at 4.7, level with you, so one new review puts you ahead."
+  }
+ ],
+ "score": {
+  "index": 71,
+  "prev": 71,
+  "date": "Dec 4 Weekly Pulse",
+  "parts": [
+   [
+    "Reputation",
+    78
+   ],
+   [
+    "Search",
+    76
+   ],
+   [
+    "Map",
+    73
+   ],
+   [
+    "Website",
+    70
+   ],
+   [
+    "AI answers",
+    57
+   ]
+  ]
+ },
+ "tiles": [
+  [
+   "4.7",
+   "Google rating",
+   "34 reviews, newest Nov 12"
+  ],
+  [
+   "1st",
+   "At your front door",
+   "Google Maps, Dec 4"
+  ],
+  [
+   "31 of 96",
+   "AI answers name you",
+   "Panel of Dec 4"
+  ],
+  [
+   "24 of 49",
+   "Map points in top 20",
+   "Scan of Dec 4"
+  ]
+ ],
+ "rivals": {
+  "date": "Dec 4 map scan",
+  "rows": [
+   [
+    "Mercato Grove",
+    "4.4",
+    87,
+    0,
+    6
+   ],
+   [
+    "The Overland",
+    "4.0",
+    62,
+    19,
+    42
+   ],
+   [
+    "The Steward",
+    "4.7",
+    34,
+    1,
+    32
+   ],
+   [
+    "Montage (you)",
+    "4.7",
+    34,
+    1,
+    24
+   ],
+   [
+    "Willow Apartments",
+    "4.7",
+    20,
+    0,
+    0
+   ],
+   [
+    "Pacific Ridge",
+    "3.8",
+    11,
+    0,
+    5
+   ]
+  ],
+  "note": "Map ranks from the Dec 4 scan. Review counts as last read."
+ },
+ "ask": {
+  "title": "This week: ask for one review",
+  "moments": [
+   "At every move in",
+   "When a work order is closed"
+  ],
+  "points": [
+   "The Steward has 34 Google reviews to our 34, both rated 4.7. One new review puts us ahead.",
+   "Ask in person, then send the link the same day.",
+   "One a week is the target."
+  ]
+ },
+ "teamCodeHash": "a1ee53ceb13d31b4abbf2708d1e9deb2d62465cdfb47d5a62b3b0a1b18d90ad2",
+ "reviewLink": "https://search.google.com/local/writereview?placeid=ChIJBWKnXW4NlVQRR5JHlnXTbQ0",
+ "trackBase": "https://thesocialdm.github.io/locallift-pulses/live/r/montage/",
+ "asks": {
+  "sent": 0,
+  "opened": 0,
+  "through": "Dec 9"
+ },
+ "shortLink": "moveinlocal.com/review/montage",
+ "talk": {
+  "checked": "Dec 10",
+  "checkedIso": "2026-12-10",
+  "offer": "Select 2 bedrooms: price drops plus 2 months free and a $1,000 Look & Lease bonus, through Dec 31.",
+  "prices": [
+   [
+    "$1,135",
+    "each, roommates on a 2 bed"
+   ],
+   [
+    "$1,990",
+    "1 bedroom from"
+   ],
+   [
+    "4.7★",
+    "top rating in our comp set"
+   ]
+  ]
+ },
+ "followups": [],
+ "occupancy": null,
+ "snapIdeas": {
+  "month": "December",
+  "items": [
+   [
+    "Cozy in the Sky Lounge",
+    "Fireplace on, a mug and a blanket. Warm shots win on rainy days.",
+    "Amenity"
+   ],
+   [
+    "Rain on the big windows",
+    "Shoot a cozy home from inside while it rains. Oversized windows make it.",
+    "Amenity"
+   ],
+   [
+    "Coffee station moment",
+    "A latte at the rec room coffee bar, steam and all.",
+    "Amenity"
+   ],
+   [
+    "Matcha run to TANAKA",
+    "Japanese bakery and matcha on SW Bridgeport Rd.",
+    "Local spot"
+   ],
+   [
+    "Mochi donuts at Mikiko",
+    "New at Bridgeport Village. Grab a box shot.",
+    "Local spot"
+   ],
+   [
+    "Cooper Mountain Ale Works",
+    "Downtown Tigard pub. A cozy table shot works.",
+    "Local spot"
+   ],
+   [
+    "ZooLights at the zoo",
+    "Runs Nov 27 to Jan 3 at the Oregon Zoo, closed some nights. Lights at night, tickets required.",
+    "Event"
+   ]
+  ]
+ },
+ "compete": {
+  "checked": "Dec 10",
+  "checkedIso": "2026-12-10",
+  "items": [
+   {
+    "name": "The Overland",
+    "where": "Tigard Triangle",
+    "special": "Up to 6 weeks free on select homes and lease terms",
+    "from": [
+     [
+      "$1,493",
+      "studio"
+     ],
+     [
+      "$1,534",
+      "1 bed"
+     ],
+     [
+      "$1,952",
+      "2 bed"
+     ]
+    ],
+    "fees": "$50 application, $500 deposit, pets $300 deposit plus $50 a month, parking $150 to $175 a month, garage $165 a month, utilities and trash billed on top",
+    "tip": "Their 1 and 2 beds start lower on base rent. On select 2 bedrooms, our price drops plus 2 months free and $1,000 through Dec 31 is the bigger special, and our deposit and pet rent are lower.",
+    "vs": [
+     [
+      "2 bed special",
+      "Up to 6 weeks free",
+      "2 mo free + $1,000",
+      "us"
+     ],
+     [
+      "1 bed from",
+      "$1,534",
+      "$1,990",
+      "them"
+     ],
+     [
+      "2 bed from",
+      "$1,952",
+      "$2,270",
+      "them"
+     ],
+     [
+      "Deposit",
+      "$500",
+      "$400",
+      "us"
+     ],
+     [
+      "Pet rent",
+      "$50/mo",
+      "$35/mo",
+      "us"
+     ],
+     [
+      "Pet deposit",
+      "$300",
+      "$300",
+      "even"
+     ],
+     [
+      "Parking",
+      "$150 to $175/mo",
+      "Ask office",
+      "ask"
+     ]
+    ],
+    "basis": "Their prices: lowest base rent on their own site, each shown for a 12 month lease. Other fees apply on top.",
+    "url": "https://www.livetheoverland.com/floorplans",
+    "feesChecked": "Nov 30",
+    "checked": "Dec 10",
+    "checkedIso": "2026-12-10"
+   },
+   {
+    "name": "The Steward",
+    "where": "Tigard Triangle",
+    "special": "Free rent on qualifying new leases (amount not posted, ask the leasing team)",
+    "from": [
+     [
+      "None listed",
+      "1 bed"
+     ],
+     [
+      "$1,999",
+      "2 bed"
+     ]
+    ],
+    "fees": "$400 deposit, pet fees vary (call), utilities paid separately",
+    "tip": "Their homepage shows free rent on qualifying new leases, amount not posted. Their floor plans page lists no 1 bedrooms today, so ask what they were shown. Select 2 bedrooms here have 2 months free plus $1,000 through Dec 31; their 2 bedrooms start lower on base rent ($1,999 to our $2,270).",
+    "vs": [
+     [
+      "2 bed special",
+      "Free rent, qualifying leases",
+      "2 mo free + $1,000",
+      "ask"
+     ],
+     [
+      "1 bed from",
+      "None listed",
+      "$1,990",
+      "ask"
+     ],
+     [
+      "2 bed from",
+      "$1,999",
+      "$2,270",
+      "them"
+     ],
+     [
+      "Deposit",
+      "$400",
+      "$400",
+      "even"
+     ],
+     [
+      "Pet rent",
+      "Not posted",
+      "$35/mo",
+      "ask"
+     ],
+     [
+      "Pet deposit",
+      "Not posted",
+      "$300",
+      "ask"
+     ],
+     [
+      "Parking",
+      "Not posted",
+      "Ask office",
+      "ask"
+     ]
+    ],
+    "basis": "Their prices: lowest base rent listed. Lease term not shown.",
+    "url": "https://bethesteward.com/floorplans/",
+    "feesChecked": "Nov 16",
+    "checked": "Dec 10",
+    "checkedIso": "2026-12-10"
+   },
+   {
+    "name": "Mercato Grove",
+    "where": "Lake Oswego",
+    "special": "Up to 6 weeks free base rent plus 6 months free parking on select homes and lease terms",
+    "from": [
+     [
+      "$1,787",
+      "1 bed"
+     ],
+     [
+      "$3,054",
+      "2 bed"
+     ]
+    ],
+    "fees": "$50 application, $500 deposit, pets $300 deposit plus $55 a month, parking $185 to $235 a month",
+    "tip": "Their homepage now shows up to 6 weeks free plus 6 months free parking on select homes. Their 1 bedrooms start at $1,787 to our $1,990 (a 590 sq ft home on a 12 month lease), but our 2 bedrooms start at $2,270 to their $3,054, plus 2 months free and $1,000 on select 2 bedrooms through Dec 31. Our deposit and pet rent are lower too.",
+    "vs": [
+     [
+      "2 bed special",
+      "Up to 6 wks free + parking",
+      "2 mo free + $1,000",
+      "us"
+     ],
+     [
+      "1 bed from",
+      "$1,787",
+      "$1,990",
+      "them"
+     ],
+     [
+      "2 bed from",
+      "$3,054",
+      "$2,270",
+      "us"
+     ],
+     [
+      "Deposit",
+      "$500",
+      "$400",
+      "us"
+     ],
+     [
+      "Pet rent",
+      "$55/mo",
+      "$35/mo",
+      "us"
+     ],
+     [
+      "Pet deposit",
+      "$300",
+      "$300",
+      "even"
+     ],
+     [
+      "Parking",
+      "$185 to $235/mo",
+      "Ask office",
+      "ask"
+     ]
+    ],
+    "basis": "Their prices: lowest base rent listed on greystar.com Dec 8 (1 bed on a 12 month lease; ask the term on their 2 bedrooms). Their special: mercatogrove.com homepage.",
+    "url": "https://www.greystar.com/mercato-grove-apartments-lake-oswego-or/p_17860",
+    "feesChecked": "Nov 30",
+    "checked": "Dec 10",
+    "checkedIso": "2026-12-10"
+   }
+  ],
+  "us": {
+   "special": "Select 2 beds: price drops plus 2 months free and $1,000 Look & Lease, ends Dec 31",
+   "from": [
+    [
+     "$1,990",
+     "1 bed"
+    ],
+    [
+     "$2,270",
+     "2 bed"
+    ]
+   ],
+   "pets": "$35 a month pet rent, $300 deposit, no pet fee, up to 3 pets, no weight limits",
+   "showoff": [
+    "Pool and spa",
+    "Sky lounge",
+    "Golf simulator game room",
+    "Dog park and indoor pet spa",
+    "Guest suite for visiting family",
+    "Private garage with direct hallway access",
+    "EV charging"
+   ],
+   "specialShort": "2 months free plus a $1,000 Look & Lease bonus",
+   "ends": "Dec 31",
+   "basis": "Lease terms differ and Montage's term is not posted. Confirm the term with the office before quoting a difference."
+  },
+  "changes": [
+   {
+    "id": "2026-12-10-overland-1bed",
+    "rival": "The Overland",
+    "row": "1 bed from",
+    "from": "$1,583",
+    "to": "$1,534",
+    "fromLabel": "Lowest was",
+    "src": "livetheoverland.com",
+    "headline": "The Overland 1 bedrooms now start at $1,534",
+    "detail": "Their lowest 1 bedroom (683 sq ft) now lists $1,534 base rent, down from $1,583. Studios now from $1,493. Ours start at $1,990.",
+    "say": "Our deposit is $400 to their $500 and pet rent $35 to their $50. Ask what term and total they were quoted.",
+    "flip": true,
+    "verified": "Dec 10",
+    "verifiedIso": "2026-12-10"
+   },
+   {
+    "id": "2026-12-10-overland-2bed",
+    "rival": "The Overland",
+    "row": "2 bed from",
+    "from": "$2,019",
+    "to": "$1,952",
+    "fromLabel": "Lowest was",
+    "src": "livetheoverland.com",
+    "headline": "The Overland 2 bedrooms now start at $1,952",
+    "detail": "Their lowest 2 bedroom (933 sq ft) now lists $1,952 base rent, down from $2,019. Ours start at $2,270 (C1, 957 sq ft).",
+    "say": "On select 2 bedrooms we have price drops plus 2 months free and a $1,000 Look and Lease bonus through Dec 31. Ask what term and total they were quoted.",
+    "flip": true,
+    "verified": "Dec 10",
+    "verifiedIso": "2026-12-10"
+   },
+   {
+    "id": "2026-12-09-overland-1bed",
+    "rival": "The Overland",
+    "row": "1 bed from",
+    "from": "$1,563",
+    "to": "$1,583",
+    "fromLabel": "Lowest was",
+    "src": "livetheoverland.com",
+    "headline": "The Overland 1 bedrooms now list from $1,583",
+    "detail": "Their lowest 1 bedroom (One Bedroom B, 683 to 694 sq ft) now lists $1,583 base rent on a 12 month lease, up from $1,563. Ours start at $1,990 (B4 Type A, 873 sq ft).",
+    "say": "Ours is a bigger 1 bedroom at 873 sq ft. Ask what total and lease term they were quoted.",
+    "flip": true,
+    "verified": "Dec 9",
+    "verifiedIso": "2026-12-09"
+   },
+   {
+    "id": "2026-12-09-overland-2bed",
+    "rival": "The Overland",
+    "row": "2 bed from",
+    "from": "$2,087",
+    "to": "$2,019",
+    "fromLabel": "Lowest was",
+    "src": "livetheoverland.com",
+    "headline": "The Overland 2 bedrooms now list from $2,019",
+    "detail": "Their Two Bedroom A (933 to 1,021 sq ft) now lists from $2,019 base rent on a 12 month lease, down from $2,087, 3 available. Ours start at $2,270 (C1, 957 sq ft).",
+    "say": "Ours come with 2 months free and a $1,000 Look and Lease bonus on select 2 bedrooms through Dec 31. Ask what total and lease term they were quoted.",
+    "flip": true,
+    "verified": "Dec 9",
+    "verifiedIso": "2026-12-09"
+   },
+   {
+    "id": "2026-12-08-mercato-1bed",
+    "rival": "Mercato Grove",
+    "row": "1 bed from",
+    "from": "$1,800",
+    "to": "$1,787",
+    "fromLabel": "Lowest was",
+    "src": "greystar.com",
+    "headline": "Mercato Grove 1 bedrooms now start at $1,787",
+    "detail": "Their lowest 1 bedroom (B5, 590 sq ft, 12 month lease) now lists $1,787 base rent, down from $1,800. Ours start at $1,990 (B4 Type A, 873 sq ft).",
+    "say": "Ours is a bigger 1 bedroom at 873 sq ft. Ask what total and lease term they were quoted.",
+    "verified": "Dec 8",
+    "verifiedIso": "2026-12-08",
+    "flip": true
+   },
+   {
+    "id": "2026-12-08-mercato-special",
+    "rival": "Mercato Grove",
+    "row": "2 bed special",
+    "from": "Up to 6 wks free + perk",
+    "to": "Up to 6 wks free + parking",
+    "fromLabel": "Was",
+    "src": "mercatogrove.com",
+    "headline": "Mercato Grove changed its special",
+    "detail": "Their homepage now shows up to 6 weeks free base rent plus 6 months free parking on select homes and lease terms. Before, it offered a choice of one welcome perk.",
+    "say": "Our select 2 bedrooms get price drops plus 2 months free and a $1,000 Look and Lease bonus through Dec 31.",
+    "verified": "Dec 8",
+    "verifiedIso": "2026-12-08",
+    "flip": false
+   },
+   {
+    "id": "2026-12-08-mercato-2bed",
+    "rival": "Mercato Grove",
+    "row": "2 bed from",
+    "from": "$3,093",
+    "to": "$3,054",
+    "fromLabel": "Lowest was",
+    "src": "greystar.com",
+    "headline": "Mercato Grove 2 bedrooms now start at $3,054",
+    "detail": "Their lowest 2 bedroom now lists $3,054 base rent, down from $3,093 yesterday. Our 2 bedrooms start at $2,270 (C1, 957 sq ft).",
+    "say": "Our 2 bedrooms start at $2,270, plus 2 months free and a $1,000 Look and Lease bonus on select 2 bedrooms through Dec 31.",
+    "verified": "Dec 8",
+    "verifiedIso": "2026-12-08",
+    "flip": false
+   },
+   {
+    "id": "2026-12-05-steward-1bed",
+    "rival": "The Steward",
+    "row": "1 bed from",
+    "from": "$1,999",
+    "to": "None listed",
+    "fromLabel": "Lowest was",
+    "src": "bethesteward.com",
+    "headline": "The Steward lists no 1 bedrooms",
+    "detail": "On Dec 5 their floor plans page showed only two 2 bedroom plans ($1,999 and $2,299). On Dec 4 it listed 1 bedrooms from $1,999. Our 1 bedrooms start at $1,990.",
+    "say": "If they were quoted a 1 bedroom there, ask the price and term. Ours start at $1,990 with a $400 deposit.",
+    "verified": "Dec 5",
+    "verifiedIso": "2026-12-05",
+    "flip": false
+   }
+  ]
+ },
+ "uploadUrl": "https://www.dropbox.com/request/5jba6nzqcoah1k3zcdap",
+ "reminders": [
+  {
+   "where": "talk",
+   "emoji": "🎁",
+   "fx": "wig",
+   "title": "Year end savings run through Dec 31",
+   "body": "Select 2 bedrooms: price drops plus 2 months free and the $1,000 Look & Lease bonus. Mention it on every tour so nobody misses it.",
+   "iso": "2026-12-31",
+   "cta": "Open Tour mode ›",
+   "act": "tour"
+  },
+  {
+   "where": "events",
+   "emoji": "🦒",
+   "fx": "spark",
+   "title": "ZooLights is on through Jan 3",
+   "body": "The Oregon Zoo is lit up for the holidays through Jan 3. Tickets are required and some nights are closed, so send residents to the zoo's dates page. Mention it on tours, and snap a photo if your team goes.",
+   "iso": "2026-11-20",
+   "until": "2027-01-03",
+   "cta": "See dates and tickets ›",
+   "url": "https://oregonzoo.org/lights"
+  }
+ ],
+ "shots": [
+  {
+   "img": "local-mikiko",
+   "title": "Mochi donuts at Mikiko",
+   "tag": "Local spot",
+   "tip": "New at Bridgeport Village. Set the box on the counter, shoot straight down, then one close up. Ask the counter first, and keep other customers out of the frame.",
+   "wide": true
+  },
+  {
+   "img": "lounge",
+   "title": "Rainy day by the big windows",
+   "tag": "Cozy",
+   "tip": "On a rainy day, shoot from inside toward the glass. Overhead lights off so the windows glow."
+  },
+  {
+   "img": "lobby",
+   "title": "Cozy in the lounge",
+   "tag": "Cozy",
+   "tip": "Blanket, mug, soft light. Get low and shoot across the sofas."
+  },
+  {
+   "img": "game",
+   "title": "Game night",
+   "tag": "Amenity",
+   "tip": "Cue ball mid roll, window seat to the side. Hands only is perfect."
+  },
+  {
+   "img": "gym",
+   "title": "Morning workout",
+   "tag": "Amenity",
+   "tip": "Early light, rack in focus. A 5 second slow pan makes a great reel."
+  },
+  {
+   "img": "bar",
+   "title": "Clubroom coffee bar glow",
+   "tag": "Amenity",
+   "tip": "Shoot at dusk with the shelves lit. Add a latte on the counter."
+  },
+  {
+   "img": "living",
+   "title": "Model home, holiday ready",
+   "tag": "Home",
+   "tip": "Throw blanket, a flameless candle, a small tree. Stand in the doorway, phone at chest height."
+  },
+  {
+   "img": "kitchen",
+   "title": "Kitchen details",
+   "tag": "Home",
+   "tip": "Close ups sell: the pendant light, the counter, a bowl of fruit."
+  },
+  {
+   "img": "outside",
+   "title": "Montage at golden hour",
+   "tag": "Outside",
+   "tip": "Last hour before sunset. Stand across the street to fit the whole building."
+  }
+ ],
+ "market": {
+  "rvh": [
+   "Community",
+   "1 bed from",
+   "2 bed from"
+  ],
+  "rv": [
+   [
+    "Montage",
+    "$1,990",
+    "$2,270"
+   ],
+   [
+    "The Overland",
+    "$1,534",
+    "$1,952"
+   ],
+   [
+    "The Steward",
+    "None listed",
+    "$1,999"
+   ],
+   [
+    "Mercato Grove",
+    "$1,787",
+    "$3,054"
+   ]
+  ],
+  "srh": [
+   "Source",
+   "Visits",
+   "Leads"
+  ],
+  "sr": [
+   [
+    "Google search",
+    "725",
+    "24"
+   ],
+   [
+    "Direct (typed or saved)",
+    "381",
+    "13"
+   ],
+   [
+    "Google Ads",
+    "1,074",
+    "10"
+   ],
+   [
+    "Zillow",
+    "44",
+    "2"
+   ],
+   [
+    "ChatGPT",
+    "43",
+    "1"
+   ],
+   [
+    "Bing",
+    "46",
+    "0"
+   ],
+   [
+    "Facebook ads",
+    "280",
+    "0"
+   ]
+  ],
+  "pts": [
+   "Select 2 bedrooms get price drops plus 2 months free and a $1,000 Look and Lease bonus, now through Dec 31. Lead with it on 2 bed tours when a select unit fits.",
+   "The Overland lists lower starting rents on 1 and 2 bedrooms and adds up to 6 weeks free on select homes. The Steward lists lower on 2 bedrooms and no 1 bedrooms today. Mercato Grove ($1,787) and The Overland ($1,534) start lower on 1 bedrooms.",
+   "Montage deposit is $400 (The Steward is also $400) and pet rent is $35 a month, both lower than The Overland and Mercato Grove."
+  ],
+  "cards": [
+   {
+    "lab": "WHERE WE STAND OUT",
+    "p": [
+     "new",
+     "New"
+    ],
+    "h": "Use these on every tour",
+    "b": "Pool and spa, sky lounge, golf simulator game room, dog park and indoor pet spa, guest suite, private garages with direct hallway access, and EV charging. Deposit is $400 vs $500 at The Overland and Mercato Grove. Pet rent is $35 a month vs $50 at The Overland and $55 at Mercato Grove, with no pet fee and up to 3 pets.",
+    "src": "Montage and rival websites · checked 12/10",
+    "cmp": {
+     "cols": [
+      "Montage",
+      "Overland",
+      "Mercato"
+     ],
+     "rows": [
+      [
+       "Deposit",
+       "$400",
+       "$500",
+       "$500"
+      ],
+      [
+       "Pet rent",
+       "$35",
+       "$50",
+       "$55"
+      ]
+     ]
+    },
+    "chips": [
+     "Pool and spa",
+     "Sky lounge",
+     "Golf simulator",
+     "Dog park",
+     "Indoor pet spa",
+     "Guest suite",
+     "Private garages",
+     "EV charging"
+    ],
+    "note": "No pet fee and up to 3 pets. The Steward also asks a $400 deposit."
+   },
+   {
+    "lab": "SPECIALS WATCH",
+    "c": "warn",
+    "p": [
+     "m",
+     "Measured"
+    ],
+    "h": "Your 2 months free now runs through Dec 31",
+    "b": "Montage: select 2 bedrooms get price drops plus 2 months free and a $1,000 Look and Lease bonus. The Overland: up to 6 weeks free. The Steward: free rent on qualifying new leases, amount not posted. Mercato Grove: up to 6 weeks free plus 6 months free parking.",
+    "src": "Each community’s website · checked 12/10",
+    "list": [
+     [
+      "Montage",
+      "Price drops plus 2 months free and a $1,000 Look and Lease bonus on select 2 bedrooms, ends Dec 31",
+      "me"
+     ],
+     [
+      "The Overland",
+      "Up to 6 weeks free on select homes",
+      ""
+     ],
+     [
+      "The Steward",
+      "Free rent on qualifying new leases, amount not posted",
+      ""
+     ],
+     [
+      "Mercato Grove",
+      "Up to 6 weeks free plus 6 months free parking",
+      ""
+     ]
+    ]
+   },
+   {
+    "lab": "WHERE LEADS COME FROM",
+    "p": [
+     "new",
+     "New"
+    ],
+    "h": "Google search brought the most leads: 24 in 4 weeks",
+    "t": "src",
+    "src": "Website visits and completed forms · Oct 26 to Nov 22",
+    "more": "Leads here are completed website forms. Calls and walk ins are not counted."
+   },
+   {
+    "lab": "PRICE CHECK",
+    "c": "warn",
+    "p": [
+     "m",
+     "Measured"
+    ],
+    "h": "All 3 rivals list lower starting rents on 1 or 2 bedrooms",
+    "t": "rivals",
+    "src": "Each community’s website · checked 12/10"
+   },
+   {
+    "lab": "GOOGLE LISTING LEADS",
+    "p": [
+     "m",
+     "Measured"
+    ],
+    "h": "What your Google listing drove",
+    "b": "Renters saw your Google listing 4,239 times.",
+    "src": "Google listing · Oct 24 to Nov 20 (Google publishes about 5 days late)",
+    "stats": [
+     [
+      "552",
+      "Direction requests"
+     ],
+     [
+      "479",
+      "Website clicks"
+     ],
+     [
+      "59",
+      "Call taps"
+     ]
+    ],
+    "note": "Seen 4,239 times by renters."
+   },
+   {
+    "lab": "AI ANSWERS",
+    "p": [
+     "s",
+     "Signal"
+    ],
+    "h": "AI assistants name Montage",
+    "b": "ChatGPT sent 43 website visits and 1 lead in 4 weeks.",
+    "src": "AI answer panel 12/4 · website visits Oct 26 to Nov 22",
+    "stats": [
+     [
+      "31",
+      "of 96 AI answers name you"
+     ],
+     [
+      "43",
+      "Visits from ChatGPT"
+     ],
+     [
+      "1",
+      "Lead from ChatGPT"
+     ]
+    ]
+   }
+  ],
+  "ex": [
+   {
+    "k": "edge",
+    "q": "Where do we stand out against rivals?",
+    "a": "From the Montage website: pool and spa, sky lounge, golf simulator game room, dog park and indoor pet spa, guest suite, private garages with direct hallway access, and EV charging.<ul><li>Deposit: $400 vs $500 at The Overland and Mercato Grove (The Steward is also $400).</li><li>Pet rent: $35 a month vs $50 at The Overland and $55 at Mercato Grove, with no pet fee and up to 3 pets.</li><li>Google rating: 4.7, the highest of the 4.</li></ul>",
+    "s": "Montage and rival websites · checked 12/10, Google scan 12/4"
+   },
+   {
+    "k": "ops",
+    "q": "Who showed the tour? Pending service requests?",
+    "a": "Tour agents and service requests live in your property management system, which is not connected to this app. Tours you log in Tour mode are on your desk list.",
+    "s": "Preview"
+   },
+   {
+    "k": "why",
+    "q": "Why are tours not signing?",
+    "a": "We cannot see each person’s reason, but here is what they see when they compare you:<ul><li>The Overland lists 1 beds from $1,534 and Mercato Grove from $1,787. Montage 1 beds start at $1,990, and The Steward lists no 1 beds today.</li><li>The Overland adds up to 6 weeks free on select homes. Your 2 months free is on select 2 bedrooms only.</li><li>The Steward lists 2 beds from $1,999 and The Overland from $1,952, vs your $2,270.</li></ul>What wins them back: price drops plus 2 months free and $1,000 Look and Lease on select 2 beds (through Dec 31), the $400 deposit, $35 pet rent and the 4.7 rating.",
+    "s": "Each community’s website · checked 12/10"
+   },
+   {
+    "k": "specials",
+    "q": "What specials are rivals running?",
+    "a": "The Overland: up to 6 weeks free. The Steward: free rent on qualifying new leases, amount not posted. Mercato Grove: up to 6 weeks free plus 6 months free parking. Montage: select 2 bedrooms get price drops plus 2 months free and a $1,000 Look and Lease bonus, through Dec 31.",
+    "s": "Each community’s website · checked 12/10"
+   },
+   {
+    "k": "src",
+    "q": "Where do our leads come from?",
+    "a": "Completed website forms from these 7 sources in 4 weeks:<ul><li>Google search: 24 leads from 725 visits</li><li>Direct (typed or saved): 13 from 381</li><li>Google Ads: 10 from 1,074</li><li>Zillow: 2 from 44</li><li>ChatGPT: 1 from 43</li><li>Bing: 0 from 46</li><li>Facebook ads: 0 from 280</li></ul>Calls and walk ins are not counted here.",
+    "s": "Website visits and completed forms · Oct 26 to Nov 22"
+   },
+   {
+    "k": "rivals",
+    "q": "Who are we up against?",
+    "a": "The Overland (1 beds from $1,534, up to 6 weeks free), The Steward (2 beds from $1,999, no 1 beds listed today, free rent on qualifying new leases) and Mercato Grove (from $1,787, up to 6 weeks free plus 6 months free parking). Montage 1 beds start at $1,990.",
+    "s": "Each community’s website · checked 12/10"
+   },
+   {
+    "k": "price",
+    "q": "Are we priced right?",
+    "a": "1 bed from: Montage $1,990, The Overland $1,534, The Steward none listed, Mercato Grove $1,787.<br>2 bed from: Montage $2,270, The Overland $1,952, The Steward $1,999, Mercato Grove $3,054.<br>Your $400 deposit and $35 pet rent are both lower than The Overland and Mercato Grove. The Steward also asks a $400 deposit. Montage's lease term is not posted, so confirm the term with the office before quoting a difference.",
+    "s": "Each community’s website · checked 12/10"
+   },
+   {
+    "k": "gbp",
+    "q": "How is our Google listing doing?",
+    "a": "Renters saw the listing 4,239 times. It drove 552 direction requests, 479 website clicks and 59 call button taps.",
+    "s": "Google listing · Oct 24 to Nov 20"
+   },
+   {
+    "k": "reviews",
+    "q": "How are our reviews?",
+    "a": "4.7 stars from 34 Google reviews, level with The Steward 4.7 (34). Mercato Grove 4.4 (87), The Overland 4.0 (62). 1 new Montage review in the last 4 weeks, so every review request counts.",
+    "s": "Google listings · Weekly Pulse Dec 4"
+   },
+   {
+    "k": "ai",
+    "q": "Is AI sending renters our way?",
+    "a": "AI assistants named Montage in 31 of 96 answers to renter questions and picked it first in 13. ChatGPT sent 43 website visits and 1 lead in 4 weeks. Bing search sent 46 visits.",
+    "s": "AI answer panel 12/4 · website visits Oct 26 to Nov 22"
+   }
+  ],
+  "line": "Leads in 4 weeks: Google search 24, direct 13, Google Ads 10.",
+  "briefSrc": "Websites checked 12/10 · leads Oct 26 to Nov 22",
+  "checked": "Dec 10",
+  "checkedIso": "2026-12-10"
+ }
+}

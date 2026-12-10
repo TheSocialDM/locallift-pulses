@@ -1,0 +1,157 @@
+{
+ "rivals": {
+  "Vantage Park": {
+   "site": "https://www.vantageparkapartments.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Rest of 2026 is on Us! Limited-Time Leasing Special: The Rest of 2026 Is On Us. Move into Vantage Park and enjoy FREE BASE RENT through December 31, 2026.",
+   "page_text": "Limited Time Leasing Special: The Rest of 2026 Is On Us. Move into Vantage Park and enjoy FREE BASE RENT through December 31, 2026. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Metroline Flats": {
+   "site": "https://www.metrolineflats.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "HURRY HOME FOR THE HOLIDAYS AND YOU COULD SAVE UP TO $3346. Get 10 weeks free plus a regional Orca card on new leases of select homes.",
+   "page_text": "Get 10 weeks free plus a regional Orca card on new leases of select homes. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Barclay Broadway": {
+   "site": "https://www.barclaybroadway.com/",
+   "read": "2026-12-06",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "No offer shown on its website (website, 12/6)",
+   "unreachable": false,
+   "reason": "Site loaded; no offer text or banner after waiting and scrolling"
+  },
+  "Anthem On 12th": {
+   "site": "https://www.anthemon12.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "ACT FAST - 10 WEEKS FREE!* *Terms and conditions apply.",
+   "page_text": "ACT FAST: 10 WEEKS FREE! Terms and conditions apply. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Cypress": {
+   "site": "https://seattlecypress.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Up to 10 Weeks FREE Base Rent! PLUS, Get a $1,500 BONUS When You Tour & Apply within 48 Hours! Contact our team for full details on limited time specials",
+   "page_text": "Up to 10 Weeks FREE Base Rent! PLUS, Get a $1,500 BONUS When You Tour and Apply within 48 Hours! (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Zig": {
+   "site": "https://www.livezigseattle.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "HOLIDAY SPECIAL One Month Free Base Rent on Select Homes. Minimum Lease Terms Apply. Other Costs & Fees Excluded.",
+   "page_text": "HOLIDAY SPECIAL: One Month Free Base Rent on Select Homes. Minimum Lease Terms Apply. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Saxton": {
+   "site": "https://www.equityapartments.com/seattle/first-hill/saxton-apartments",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Special Offer: Up to one month free on select homes! Offer is for new residents only - Transfers excluded. Offer expires on 12/31/2026",
+   "page_text": "Special Offer: Up to one month free on select homes! Offer expires on 12/31/2026. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Pratt Park Apartments": {
+   "site": "https://prattparkseattle.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Up to 10-Weeks Free Base Rent on Select Homes!* *New residents only. Other costs & fees excluded. Minimum lease term required.",
+   "page_text": "Up to 10 Weeks Free Base Rent on Select Homes! New residents only. Minimum lease term required. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Origin 206": {
+   "site": "https://www.origin206.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Ask about Move-in Specials! (image banner on home page, no terms stated)",
+   "page_text": "Ask about Move in Specials! (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Landes": {
+   "site": "https://www.landesseattle.com/",
+   "read": "2026-12-06",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "No offer shown on its website (website, 12/6)",
+   "unreachable": false,
+   "reason": "Site loaded; no offer text or banner after waiting and scrolling"
+  },
+  "VIVA": {
+   "site": "https://www.vivacaphill.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Make your move to Viva and enjoy up to 8 weeks free on select homes. Contact our leasing team for availability and offer details.",
+   "page_text": "Make your move to Viva and enjoy up to 8 weeks free on select homes. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Jack Apartments": {
+   "site": "https://www.jackapts.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "LIMITED TIME OFFER Get 10 Weeks Free Rent On Select Homes! Terms & Restrictions Apply. Minimum lease term applies. Other costs and fees excluded.",
+   "page_text": "LIMITED TIME OFFER: Get 10 Weeks Free Rent On Select Homes! Minimum lease term applies. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Publix": {
+   "site": "https://publixseattle.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Now Offering 1 Month Free On All Available Units!! Restrictions apply, contact the leasing team for more details. (also: Get 4 weeks free on select units!)",
+   "page_text": "Now Offering 1 Month Free On All Available Units!! Restrictions apply. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Beryl Apartments": {
+   "site": "https://beryl.tarragon.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Limited Time Special Up to 4 Weeks Free. Get up to 4 weeks free on select homes, plus $1,000 off your move-in costs when you apply within 48 hours of your tour. Offer ends 12/31/26. Select homes only.",
+   "page_text": "Get up to 4 weeks free on select homes, plus $1,000 off your move in costs when you apply within 48 hours of your tour. Offer ends 12/31/26. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Broadcast Apartments": {
+   "site": "https://www.broadcastapartments.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "BOOK A TOUR TODAY! Up to 4 Weeks Free Rent on Select Homes!",
+   "page_text": "Up to 4 Weeks Free Rent on Select Homes! (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "REO Flats": {
+   "site": "https://www.reoflats.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Up to 6 weeks free!",
+   "page_text": "Up to 6 weeks free! (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "The Cue": {
+   "site": "https://www.cueapartments.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Up to 6 Weeks Free Base Rent on Select Homes!* *Minimum lease term applies. Other costs and fees excluded.",
+   "page_text": "Up to 6 Weeks Free Base Rent on Select Homes! Minimum lease term applies. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  }
+ }
+}

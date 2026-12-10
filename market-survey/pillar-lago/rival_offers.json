@@ -1,0 +1,175 @@
+{
+ "rivals": {
+  "Grandstone at Sunrise": {
+   "site": "https://grandstonesunrise.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Exclusive Offer: Up to 4 weeks free on select apartment homes!* Schedule your tour today! *Restrictions apply",
+   "page_text": "Up to 4 weeks free on select apartment homes! Restrictions apply (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Laguna at Arrowhead Ranch": {
+   "site": "https://www.lagunaapartmentsglendale.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Look & Lease for Up To 4 Weeks Free Base Rent!* Now featuring newly renovated homes with modern finishes & upgraded interiors. *Other costs & fees excluded. Minimum 12-month lease term required.",
+   "page_text": "Look and lease for up to 4 weeks free base rent; 12 month minimum lease (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Christopher Todd Communities On Happy Valley": {
+   "site": "https://www.christophertodd.com/community/christopher-todd-communities-on-happy-valley/",
+   "read": "2026-12-06",
+   "offer_on_site": false,
+   "offer": "",
+   "page_text": "Not yet checked (its website could not be read on 12/6)",
+   "unreachable": true,
+   "reason": "Community page returns 404 (page not found) on 12/6; the brand site's Arizona results list only McDowell, Paradisi and Cotton Lane, not Happy Valley"
+  },
+  "Haven Townhomes at P83": {
+   "site": "https://www.haventownhomesatp83.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "HALF OFF BASE RENT THROUGH APRIL 2027! Lease today and receive HALF OFF base rent through April 2027 on select homes! Minimum lease term applies. Other costs and fees excluded.",
+   "page_text": "Lease today and receive half off base rent through April 2027 on select homes! Minimum lease term applies (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Haven at Arrowhead": {
+   "site": "https://www.havenatarrowhead.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Half off base rent through February 2027! Move now & enjoy half off base rent through February 2027! Receive an additional $500 OFF when you move in by 11/25/2026! Plus, 3 months of complimentary garage parking! Minimum lease term applies. Other costs & fees excluded.",
+   "page_text": "Half off base rent through February 2027, plus 3 months of complimentary garage parking. Minimum lease term applies (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Villa Vita": {
+   "site": "https://www.mark-taylor.com/apartments/az/peoria/villa-vita/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Special Promotion: Up to 4 weeks free on select apartment homes!* *Restrictions apply",
+   "page_text": "Up to 4 weeks free on select apartment homes! Restrictions apply (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Youngtown Flats": {
+   "site": "https://www.youngtownflatsapts.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "LIMITED TIME ONLY! 1 Month FREE + waived app & admin fee when you look and lease! Casita style homes starting at $989 Call for details!",
+   "page_text": "Limited time only! 1 Month FREE plus waived app and admin fee when you look and lease! (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "The Barton": {
+   "site": "https://www.thebartonaz.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Limited-Time Offer: Up to 6 Weeks Free on Select Units! Conditions Apply.",
+   "page_text": "Limited Time Offer: Up to 6 Weeks Free on Select Units! Conditions Apply. (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "La Borgata": {
+   "site": "https://www.laborgataapartments.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "8 Weeks Free on Select Homes!",
+   "page_text": "8 Weeks Free on Select Homes! (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Town Surprise": {
+   "site": "https://www.townsurprise.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Up to 6 Weeks FREE! Tour today, walk-ins welcome. *Limited time only. Restrictions apply. Call for more details!",
+   "page_text": "Up to 6 Weeks FREE! Tour today, walk ins welcome. Limited time only, restrictions apply (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Vistoria On Greenway": {
+   "site": "https://www.vistoriaongreenway.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Tour it! Love it! Lease it! SAVE. Ask our leasing team how to get TWO MONTHS RENT FREE!! Ask us about our look and lease specials! *Terms and conditions apply. Select units, 12 month or longer terms. New move-ins only.",
+   "page_text": "Ask our leasing team how to get TWO MONTHS RENT FREE! Ask about look and lease specials (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Eagle Ridge Apartments": {
+   "site": "https://eagleridgeaz.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "DECEMBER SAVINGS SPECIAL SAVE UP TO $750 ON RENT! Get $250 off your monthly rent for up to three months when you make Eagle Ridge your new home (restrictions apply).",
+   "page_text": "December savings: $250 off monthly rent for up to three months, up to $750. Restrictions apply (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "The Montgomery at Rancho Mercado": {
+   "site": "https://www.mark-taylor.com/apartments/az/surprise/montgomery-at-rancho-mercado/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Special Promotion: Up to 12 weeks free on select floor plans!* Effective rent on one-bedrooms from $1,124 and two-bedrooms from $1,488!* *Restrictions apply",
+   "page_text": "Up to 12 weeks free on select floor plans! Restrictions apply (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Broadway North At Mason Ranch": {
+   "site": "https://livebh.com/apartments/broadway-north-at-mason-ranch/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Special Offer: Enjoy up to two months free on select units. Restrictions apply, see agent for details.",
+   "page_text": "Up to two months free on select units. Restrictions apply (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Vistoria At Marley Park": {
+   "site": "https://www.vistoriaatmarleypark.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Tour it! Love it! Lease it! SAVE TWO MONTHS FREE on select 2 bedroom homes and ONE MONTH FREE on select 1 bedroom homes! *Terms and conditions apply. Select units, 12 month or longer terms. New move-ins only.",
+   "page_text": "TWO MONTHS FREE on select 2 bedroom homes and ONE MONTH FREE on select 1 bedroom homes! (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Avilla Meadows": {
+   "site": "https://www.avillameadows.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Limited Time Only - Offering Up to 10 Weeks Free* Lease your luxury home today and receive up to 10 Weeks Free on select homes*! *Restrictions apply. Select homes only. Valid for a limited time.",
+   "page_text": "Limited Time Only: up to 10 Weeks Free on select homes. Restrictions apply (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Abode At Litchfield Park": {
+   "site": "https://www.abodeatlitchfieldpark.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Up to 6 Weeks Free Base Rent! Limited-Time Offer: Receive up to 6 WEEKS FREE base rent on select homes! *SOME RESTRICTIONS APPLY. CONTACT LEASING FOR DETAILS. Min lease term applies. Costs and fees excl.",
+   "page_text": "Up to 6 WEEKS FREE base rent on select homes! (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Villas Litchfield Park": {
+   "site": "https://villaslitchfieldparkliving.com/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Unwrap Holiday Savings at Villas Litchfield Park! Receive up to 2 weeks free base rent on select units + reduced rates for a limited time! *13+ Mo. Minimum lease term required. Excludes other costs & fees.",
+   "page_text": "Up to 2 weeks free base rent on select units plus reduced rates for a limited time; 13 month minimum lease (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  },
+  "Tavalo Cotton Lane": {
+   "site": "https://www.mark-taylor.com/apartments/az/glendale/tavalo-cotton-lane/",
+   "read": "2026-12-06",
+   "offer_on_site": true,
+   "offer": "Special Promotion: Up-to 10 weeks free on all floor plans, enjoy $650 move-in credit! Two-bedroom homes with an effective rent from $1,413! *Restrictions apply",
+   "page_text": "Up to 10 weeks free on all floor plans, enjoy $650 move in credit! Restrictions apply (website, 12/6)",
+   "unreachable": false,
+   "reason": ""
+  }
+ }
+}

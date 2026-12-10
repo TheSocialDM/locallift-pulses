@@ -1,0 +1,104 @@
+{
+ "date": "2026-12-07",
+ "data_note": "Market posts show their source and data date.",
+ "month_label": "December 2026",
+ "posts": [
+  {
+   "key": "market",
+   "day": "Monday",
+   "label": "Market Update",
+   "img": "2026-12-07_market.jpg",
+   "google_img": "2026-12-07_market_photo.jpg",
+   "alt": "Scottsdale market update post: houses up 5.9%, condos down 1%, over a desert valley with saguaros and homes",
+   "caption": "Two Scottsdale markets this year. From January through October, the single family median sale price rose 5.9% to $1,250,000, while the townhouse and condo median slipped 1.0% to $495,000. Source: Phoenix REALTORS, ARMLS data, January to October 2026 vs 2025. #ScottsdaleAZ #ScottsdaleRealEstate",
+   "google": "<b>Scottsdale homes, January to October 2026.</b> The single family median sale price rose 5.9% to $1,250,000, while the townhouse and condo median slipped 1.0% to $495,000. Thinking about buying or selling? Ask me what it means for you. Source: Phoenix REALTORS, ARMLS data."
+  },
+  {
+   "key": "corner",
+   "day": "Wednesday",
+   "label": "Community Spotlight",
+   "img": "2026-12-07_corner.jpg",
+   "google_img": "2026-12-07_corner_photo.jpg",
+   "alt": "Santa at the Old Town Scottsdale Farmers Market, Saturday Dec 12 post, border collie in a Santa hat",
+   "caption": "Santa is at the Old Town Scottsdale Farmers Market on Saturdays through Dec 19. Photos run 9 am to noon at 3939 N Drinkwater Blvd, and pets can join in too. The market is open 8 am to 1 pm. Bringing the dog? #ScottsdaleAZ #Scottsdazzle",
+   "google": "<b>Santa at the Old Town Scottsdale Farmers Market, Saturday Dec 12.</b> Photos with Santa 9 am to noon at 3939 N Drinkwater Blvd, pets welcome; the market runs 8 am to 1 pm. Thinking about a move? Ask me about homes in Scottsdale."
+  },
+  {
+   "key": "smart",
+   "day": "Friday",
+   "label": "Seller Tip",
+   "img": "2026-12-07_seller.jpg",
+   "google_img": "2026-12-07_seller_photo.jpg",
+   "alt": "Listing in January? Start the repairs now seller tip post, worker on a ladder in a bright room",
+   "caption": "Listing in January? Start the repairs now. Book the inspection first, then the painter and the handyman, so your home is ready for photos in January. #ScottsdaleAZ #HomeSellingTips",
+   "google": "<b>Selling in Scottsdale in January? Start the repairs now.</b> Book the inspection first, then the painter and the handyman, so your home is ready for photos in January."
+  }
+ ],
+ "tiles": [
+  {
+   "key": "questions",
+   "img": "2026-11-30_market.jpg",
+   "alt": "Scottsdale market update post: fewer new listings, sales still up this year"
+  },
+  {
+   "key": "lesson",
+   "img": "2026-11-30_buyer.jpg",
+   "alt": "Read the HOA papers before you fall in love buyer tip post"
+  }
+ ],
+ "brief": {
+  "headline": "Houses up 5.9%. Condos down 1%.",
+  "stats": [
+   [
+    "$1,250,000",
+    "Scottsdale single family median sale price, Jan to Oct 2026, up 5.9% from a year ago"
+   ],
+   [
+    "$495,000",
+    "Scottsdale townhouse and condo median sale price, Jan to Oct 2026, down 1.0% from a year ago"
+   ]
+  ],
+  "line": "Scottsdale single family prices are up 5.9% for the year through October, while the townhouse and condo median slipped 1.0%.",
+  "say": "\u201cFrom January through October, the Scottsdale single family median rose 5.9% to $1,250,000, while the condo median slipped 1.0% to $495,000.\u201d",
+  "src": "Market numbers from Phoenix REALTORS, ARMLS data through Oct 2026."
+ },
+ "float": "Scottsdale this year: the single family median sale price is up 5.9% to $1,250,000, while condos slipped 1.0%, January to October 2026.",
+ "feed": [
+  {
+   "img": "2026-12-07_seller.jpg",
+   "alt": "Listing in January? Start the repairs now seller tip post, worker on a ladder in a bright room"
+  },
+  {
+   "img": "2026-12-07_corner.jpg",
+   "alt": "Santa at the Old Town Scottsdale Farmers Market, Saturday Dec 12 post, border collie in a Santa hat"
+  },
+  {
+   "img": "2026-12-07_market.jpg",
+   "alt": "Scottsdale market update post: houses up 5.9%, condos down 1%, over a desert valley with saguaros and homes"
+  },
+  {
+   "img": "2026-11-30_buyer.jpg",
+   "alt": "Read the HOA papers before you fall in love buyer tip post"
+  },
+  {
+   "img": "2026-11-30_corner.jpg",
+   "alt": "Winter at the Waterfront in Old Town Scottsdale, Saturdays Dec 5 to 19 post"
+  },
+  {
+   "img": "2026-11-30_market.jpg",
+   "alt": "Scottsdale market update post: fewer new listings, sales still up this year"
+  },
+  {
+   "img": "2026-11-23_seller.jpg",
+   "alt": "Selling this season? Decorate light seller tip post"
+  },
+  {
+   "img": "2026-11-23_market.jpg",
+   "alt": "Scottsdale market update post: condo buyers have more choice"
+  },
+  {
+   "img": "2026-11-16_buyer.jpg",
+   "alt": "Pick three must haves buyer tip post"
+  }
+ ]
+}
