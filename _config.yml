@@ -3,17 +3,59 @@
 # Dec 10 2026 outage: social and media (about 1.2 GB) pushed the site past the
 # 1 GB Pages limit and deploys timed out, taking every staff app down.
 # They stay in the repo and still load from raw.githubusercontent.com.
-# Dec 11 2026: email images (Pulse and Market Survey GIFs, the email logo)
-# are linked from sent client emails at github.io, so those small folders
-# are published again. Every other media folder stays unpublished.
-include:
-  - "email"
-  - "pulse-email"
-  - "market-survey-email"
-  - "social-email"
+# Dec 11 2026: email images (media/email, pulse-email, market-survey-email,
+# social-email) are linked from sent client emails at github.io, so those
+# small folders publish again. Every other media folder below stays
+# unpublished. New big media belongs in its own repo, not here.
 exclude:
   - "social"
-  - "media/*"
+  - "media/2nd-and-john"
+  - "media/56-north"
+  - "media/_pushtest"
+  - "media/cascade"
+  - "media/circa"
+  - "media/coya"
+  - "media/cuvee"
+  - "media/decibel"
+  - "media/elevation-on-central"
+  - "media/elevation-santan"
+  - "media/fall-1021"
+  - "media/fora"
+  - "media/fore-dec"
+  - "media/fountain-hills"
+  - "media/haven"
+  - "media/holiday"
+  - "media/huxley"
+  - "media/ig-fix"
+  - "media/local-1025"
+  - "media/lura"
+  - "media/monday-edit"
+  - "media/montage"
+  - "media/pillar-1019"
+  - "media/pillar-communities"
+  - "media/pillar-corporate"
+  - "media/pillar-dec"
+  - "media/pillar-fountain-hills"
+  - "media/pillar-lago"
+  - "media/reel-sample-1112"
+  - "media/reverb"
+  - "media/roommate-2br"
+  - "media/signature-1118"
+  - "media/signature-1118b"
+  - "media/signature-1123"
+  - "media/signature-dec"
+  - "media/signature-sales-1201"
+  - "media/socialdm-dec"
+  - "media/socialdm-linkedin"
+  - "media/socialdm-stat"
+  - "media/soren"
+  - "media/stillwater"
+  - "media/stock-1021"
+  - "media/stock-seattle"
+  - "media/thanksgiving-1116"
+  - "media/village-of-chandler"
+  - "media/villas"
+  - "media/wk1214"
   - "*.py"
   - "scripts"
   - "README.md"
