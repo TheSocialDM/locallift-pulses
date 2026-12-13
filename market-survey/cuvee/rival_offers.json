@@ -21,11 +21,11 @@
   "Glen 91": {
    "site": "https://www.glen91.com/",
    "read": "2026-12-13",
-   "offer_on_site": false,
-   "offer": "",
-   "page_text": "No offer shown on its website (website, 12/13)",
+   "offer_on_site": true,
+   "offer": "Popup (LOOK & LEASE!): Get 12 weeks FREE on 1-Bedrooms or 10 weeks FREE on 2-Bedrooms for a limited time! Look & lease today and we will waive your App & Admin fees. Conditions apply, call for details. (banner image alt text: Get 8 weeks FREE on all floor plans for a limited time!)",
+   "page_text": "Look and lease: 12 weeks free on 1 bedrooms or 10 weeks free on 2 bedrooms for a limited time, with app and admin fees waived when you look and lease today; conditions apply (website, 12/13)",
    "unreachable": false,
-   "reason": ""
+   "reason": "Audit 12/13: home page and /floorplans both show the look and lease popup; builder had recorded no offer"
   },
   "Alexan Park West": {
    "site": "https://alexanparkwest.com/",

@@ -73,13 +73,14 @@
    "reason": ""
   },
   "GlenEagles": {
-   "site": "https://www.liveatgleneagles.com/floor-plans.aspx",
+   "site": "https://www.liveatgleneagles.com/",
    "read": "2026-12-13",
-   "offer_on_site": false,
-   "offer": "",
-   "page_text": "No offer shown on its website (website, 12/13)",
+   "offer_on_site": true,
+   "offer": "Limited Time Leasing Special: Up To 6 Weeks Free Base Rent On Select 1 & 3 Bedroom Homes!* *Other costs & fees excluded. Minimum lease term required. See Leasing Office for details.",
+   "page_text": "Limited Time Leasing Special: Up To 6 Weeks Free Base Rent On Select 1 and 3 Bedroom Homes! Other costs and fees excluded. Minimum lease term required. (website, 12/13)",
    "unreachable": false,
-   "reason": ""
+   "reason": "",
+   "audit_note": "Corrected by auditor 12/13: homepage read 12/13 shows this offer; builder had recorded no offer."
   },
   "Scottsdale Grand": {
    "site": "https://www.livescottsdalegrand.com/",
