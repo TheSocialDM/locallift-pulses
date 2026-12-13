@@ -1,8 +1,8 @@
 {
  "property": "Cuvee",
  "city": "Glendale, Arizona",
- "updated": "2026-12-11T05:52:00-07:00",
- "updatedLabel": "Dec 11, 5:52 am Phoenix time",
+ "updated": "2026-12-13T05:53:00-07:00",
+ "updatedLabel": "Dec 13, 5:53 am Phoenix time",
  "rv": {
   "rating": "3.4",
   "count": "106",
@@ -45,7 +45,7 @@
   [
    "3.4",
    "Google rating",
-   "106 reviews, read Dec 8"
+   "106 reviews, read Dec 13"
   ],
   [
    "90.6%",
@@ -117,11 +117,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 10"
+  "through": "Dec 12"
  },
  "talk": {
-  "checked": "Dec 11",
-  "checkedIso": "2026-12-11",
+  "checked": "Dec 13",
+  "checkedIso": "2026-12-13",
   "offer": "Up to 11 weeks free plus 6 months free parking, limited time. Ask your manager which homes and lease terms qualify.",
   "prices": [
    [
@@ -173,8 +173,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 11",
-  "checkedIso": "2026-12-11",
+  "checked": "Dec 13",
+  "checkedIso": "2026-12-13",
   "items": [
    {
     "name": "Broadstone Westgate",
@@ -224,11 +224,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Dec 11. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Dec 13. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 29.",
     "url": "https://www.broadstonewestgate.com/",
     "feesChecked": "Nov 21",
-    "checked": "Dec 11",
-    "checkedIso": "2026-12-11"
+    "checked": "Dec 13",
+    "checkedIso": "2026-12-13"
    },
    {
     "name": "Glen 91",
@@ -278,11 +278,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Dec 11. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Dec 13. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 29.",
     "url": "https://www.glen91.com/",
     "feesChecked": "Nov 21",
-    "checked": "Dec 11",
-    "checkedIso": "2026-12-11"
+    "checked": "Dec 13",
+    "checkedIso": "2026-12-13"
    },
    {
     "name": "Prose Desert River",
@@ -332,11 +332,11 @@
       "us"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Dec 11. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Dec 13. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 29.",
     "url": "https://www.prosedesertriver.com/",
     "feesChecked": "Nov 21",
-    "checked": "Dec 11",
-    "checkedIso": "2026-12-11"
+    "checked": "Dec 13",
+    "checkedIso": "2026-12-13"
    }
   ],
   "us": {
@@ -623,7 +623,7 @@
     "k": "reviews",
     "q": "How are our reviews?",
     "a": "3.4 stars from 106 Google reviews. The Nov 25 1 star review now has a reply, posted Dec 2.",
-    "s": "Google · read Dec 4"
+    "s": "Google · read Dec 13"
    },
    {
     "k": "ai",

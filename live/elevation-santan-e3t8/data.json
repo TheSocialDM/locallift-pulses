@@ -1,8 +1,8 @@
 {
  "property": "Elevation SanTan",
  "city": "Gilbert, Arizona",
- "updated": "2026-12-11T05:52:00-07:00",
- "updatedLabel": "Dec 11, 5:52 am Phoenix time",
+ "updated": "2026-12-13T05:53:00-07:00",
+ "updatedLabel": "Dec 13, 5:53 am Phoenix time",
  "rv": {
   "rating": "4.4",
   "count": "121",
@@ -48,7 +48,7 @@
   [
    "4.4",
    "Google rating",
-   "121 reviews, read Dec 11"
+   "121 reviews, read Dec 13"
   ],
   [
    "96.6%",
@@ -113,11 +113,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 10"
+  "through": "Dec 12"
  },
  "talk": {
-  "checked": "Dec 11",
-  "checkedIso": "2026-12-11",
+  "checked": "Dec 13",
+  "checkedIso": "2026-12-13",
   "offer": "Up to 10 weeks free on select homes and lease terms, while supplies last. Ask your manager which homes qualify.",
   "prices": [
    [
@@ -173,8 +173,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 11",
-  "checkedIso": "2026-12-11",
+  "checked": "Dec 13",
+  "checkedIso": "2026-12-13",
   "items": [
    {
     "name": "The Flats At SanTan",
@@ -224,11 +224,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 11. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 13. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
     "url": "https://www.flatsatsantan.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 11",
-    "checkedIso": "2026-12-11"
+    "checked": "Dec 13",
+    "checkedIso": "2026-12-13"
    },
    {
     "name": "SanTan by Baron",
@@ -278,11 +278,11 @@
       "ask"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 11. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 13. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
     "url": "https://www.santanbybaron.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 11",
-    "checkedIso": "2026-12-11"
+    "checked": "Dec 13",
+    "checkedIso": "2026-12-13"
    },
    {
     "name": "Redstone at SanTan Village",
@@ -332,11 +332,11 @@
       "us"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Specials and fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Their special from their own website Dec 11 (now listed on mark-taylor.com). Elevation SanTan offer and fees from its website Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Specials and fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Their special from their own website Dec 13 (now listed on mark-taylor.com). Elevation SanTan offer and fees from its website Nov 29.",
     "url": "https://www.mark-taylor.com/apartments/az/gilbert/redstone-at-san-tan-village/floor-plans/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 11",
-    "checkedIso": "2026-12-11"
+    "checked": "Dec 13",
+    "checkedIso": "2026-12-13"
    }
   ],
   "us": {
@@ -397,21 +397,6 @@
     "flip": false,
     "verified": "Dec 10",
     "verifiedIso": "2026-12-10"
-   },
-   {
-    "id": "2026-12-06-redstone-special",
-    "rival": "Redstone at SanTan Village",
-    "row": "Special",
-    "from": "Up to 6 weeks free, lease today",
-    "to": "Up to 8 weeks free, move in within 30 days",
-    "fromLabel": "Was",
-    "src": "mark-taylor.com",
-    "headline": "Redstone now posts up to 8 weeks free",
-    "detail": "Their site now shows up to 8 weeks free on move ins within 30 days and up to 6 weeks on later move ins, on 14 to 18 month leases. Ours is up to 10 weeks free on select homes and lease terms.",
-    "say": "Ours is up to 10 weeks free on select homes. Ask their move in date and term, then compare totals on the same term.",
-    "verified": "Dec 6",
-    "verifiedIso": "2026-12-06",
-    "flip": false
    }
   ]
  },
