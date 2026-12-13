@@ -124,5 +124,26 @@
   "headline": "Listing in January? Start the repairs now.",
   "family": "B",
   "pexels": 5767799
+ },
+ {
+  "week": "2026-12-14",
+  "key": "market",
+  "headline": "Pending sales down 54%.",
+  "family": "C",
+  "pexels": 13555934
+ },
+ {
+  "week": "2026-12-14",
+  "key": "corner",
+  "headline": "Holiday singalong. Saturday, Dec 19.",
+  "family": "A",
+  "pexels": 3369978
+ },
+ {
+  "week": "2026-12-14",
+  "key": "smart",
+  "headline": "Ask about seller credits in your offer.",
+  "family": "B",
+  "pexels": 7489119
  }
 ]

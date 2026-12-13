@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-14",
  "data_note": "Market posts show their source and data date.",
  "month_label": "December 2026",
  "posts": [
@@ -7,70 +7,78 @@
    "key": "market",
    "day": "Monday",
    "label": "Market Update",
-   "img": "2026-12-07_market.jpg",
-   "google_img": "2026-12-07_market_photo.jpg",
-   "alt": "Scottsdale market update post: houses up 5.9%, condos down 1%, over a desert valley with saguaros and homes",
-   "caption": "Two Scottsdale markets this year. From January through October, the single family median sale price rose 5.9% to $1,250,000, while the townhouse and condo median slipped 1.0% to $495,000. Source: Phoenix REALTORS, ARMLS data, January to October 2026 vs 2025. #ScottsdaleAZ #ScottsdaleRealEstate",
-   "google": "<b>Scottsdale homes, January to October 2026.</b> The single family median sale price rose 5.9% to $1,250,000, while the townhouse and condo median slipped 1.0% to $495,000. Thinking about buying or selling? Ask me what it means for you. Source: Phoenix REALTORS, ARMLS data."
+   "img": "2026-12-14_market.jpg",
+   "google_img": "2026-12-14_market_photo.jpg",
+   "alt": "Scottsdale market update post: pending sales down 54%, sellers got 96% of list, over a desert valley with city lights at dusk",
+   "caption": "Scottsdale buyers signed fewer contracts in November. Single family pending sales fell 54.4% to 165, down from 362 in November 2025. Sellers who closed still received 96.3% of list price, close to 96.7% a year ago. Source: Phoenix REALTORS, ARMLS data, November 2026 vs November 2025. #ScottsdaleAZ #ScottsdaleRealEstate",
+   "google": "<b>Scottsdale homes, November 2026.</b> Single family pending sales fell 54.4% to 165 from 362 a year ago, while sellers received 96.3% of list price on closed sales. Thinking about buying or selling? Ask me what it means for you. Source: Phoenix REALTORS, ARMLS data."
   },
   {
    "key": "corner",
    "day": "Wednesday",
    "label": "Community Spotlight",
-   "img": "2026-12-07_corner.jpg",
-   "google_img": "2026-12-07_corner_photo.jpg",
-   "alt": "Santa at the Old Town Scottsdale Farmers Market, Saturday Dec 12 post, border collie in a Santa hat",
-   "caption": "Santa is at the Old Town Scottsdale Farmers Market on Saturdays through Dec 19. Photos run 9 am to noon at 3939 N Drinkwater Blvd, and pets can join in too. The market is open 8 am to 1 pm. Bringing the dog? #ScottsdaleAZ #Scottsdazzle",
-   "google": "<b>Santa at the Old Town Scottsdale Farmers Market, Saturday Dec 12.</b> Photos with Santa 9 am to noon at 3939 N Drinkwater Blvd, pets welcome; the market runs 8 am to 1 pm. Thinking about a move? Ask me about homes in Scottsdale."
+   "img": "2026-12-14_corner.jpg",
+   "google_img": "2026-12-14_corner_photo.jpg",
+   "alt": "Holiday singalong with the Jingle Belles, Saturday Dec 19 post, microphone in front of holiday lights",
+   "caption": "Sing along with the Jingle Belles on Saturday, Dec 19, from 1 to 3 pm on the West Paseo at Scottsdale Civic Center. It is free and part of Scottsdazzle in Old Town. Who is coming to sing? #ScottsdaleAZ #Scottsdazzle",
+   "google": "<b>Holiday singalong with the Jingle Belles, Saturday Dec 19.</b> Free, 1 to 3 pm on the West Paseo at Scottsdale Civic Center, part of Scottsdazzle. Thinking about a move? Ask me about homes in Scottsdale."
   },
   {
    "key": "smart",
    "day": "Friday",
-   "label": "Seller Tip",
-   "img": "2026-12-07_seller.jpg",
-   "google_img": "2026-12-07_seller_photo.jpg",
-   "alt": "Listing in January? Start the repairs now seller tip post, worker on a ladder in a bright room",
-   "caption": "Listing in January? Start the repairs now. Book the inspection first, then the painter and the handyman, so your home is ready for photos in January. #ScottsdaleAZ #HomeSellingTips",
-   "google": "<b>Selling in Scottsdale in January? Start the repairs now.</b> Book the inspection first, then the painter and the handyman, so your home is ready for photos in January."
+   "label": "Buyer Tip",
+   "img": "2026-12-14_buyer.jpg",
+   "google_img": "2026-12-14_buyer_photo.jpg",
+   "alt": "Ask about seller credits in your offer buyer tip post, couple signing papers",
+   "caption": "Ask about seller credits in your offer. A seller can agree to cover part of your closing costs or a rate buydown, within your loan's limits. Ask early, in writing. #ScottsdaleAZ #HomeBuyingTips",
+   "google": "<b>Buying in Scottsdale? Ask about seller credits in your offer.</b> A seller can agree to cover part of your closing costs or a rate buydown, within your loan's limits. Ask early, in writing."
   }
  ],
  "tiles": [
   {
    "key": "questions",
-   "img": "2026-11-30_market.jpg",
-   "alt": "Scottsdale market update post: fewer new listings, sales still up this year"
+   "img": "2026-12-07_market.jpg",
+   "alt": "Scottsdale market update post: houses up 5.9%, condos down 1%"
   },
   {
    "key": "lesson",
-   "img": "2026-11-30_buyer.jpg",
-   "alt": "Read the HOA papers before you fall in love buyer tip post"
+   "img": "2026-12-07_seller.jpg",
+   "alt": "Listing in January? Start the repairs now seller tip post"
   }
  ],
  "brief": {
-  "headline": "Houses up 5.9%. Condos down 1%.",
+  "headline": "Pending sales down 54%. Sellers got 96% of list.",
   "stats": [
    [
-    "$1,250,000",
-    "Scottsdale single family median sale price, Jan to Oct 2026, up 5.9% from a year ago"
+    "165",
+    "Scottsdale single family pending sales, Nov 2026, down 54.4% from 362 a year ago"
    ],
    [
-    "$495,000",
-    "Scottsdale townhouse and condo median sale price, Jan to Oct 2026, down 1.0% from a year ago"
+    "96.3%",
+    "Of list price received on Scottsdale single family sales, Nov 2026, vs 96.7% a year ago"
    ]
   ],
-  "line": "Scottsdale single family prices are up 5.9% for the year through October, while the townhouse and condo median slipped 1.0%.",
-  "say": "\u201cFrom January through October, the Scottsdale single family median rose 5.9% to $1,250,000, while the condo median slipped 1.0% to $495,000.\u201d",
-  "src": "Market numbers from Phoenix REALTORS, ARMLS data through Oct 2026."
+  "line": "Scottsdale buyers signed fewer contracts in November, yet sellers who closed still received 96.3% of list price.",
+  "say": "\u201cIn November, Scottsdale single family pending sales fell 54.4% to 165, but sellers still received 96.3% of list price.\u201d",
+  "src": "Market numbers from Phoenix REALTORS, ARMLS data through Nov 2026."
  },
- "float": "Scottsdale this year: the single family median sale price is up 5.9% to $1,250,000, while condos slipped 1.0%, January to October 2026.",
+ "float": "Scottsdale in November 2026: single family pending sales fell 54.4% to 165, while sellers still received 96.3% of list price.",
  "feed": [
+  {
+   "img": "2026-12-14_buyer.jpg",
+   "alt": "Ask about seller credits in your offer buyer tip post, couple signing papers"
+  },
+  {
+   "img": "2026-12-14_corner.jpg",
+   "alt": "Holiday singalong with the Jingle Belles, Saturday Dec 19 post, microphone in front of holiday lights"
+  },
+  {
+   "img": "2026-12-14_market.jpg",
+   "alt": "Scottsdale market update post: pending sales down 54%, sellers got 96% of list, over a desert valley with city lights at dusk"
+  },
   {
    "img": "2026-12-07_seller.jpg",
    "alt": "Listing in January? Start the repairs now seller tip post, worker on a ladder in a bright room"
-  },
-  {
-   "img": "2026-12-07_corner.jpg",
-   "alt": "Santa at the Old Town Scottsdale Farmers Market, Saturday Dec 12 post, border collie in a Santa hat"
   },
   {
    "img": "2026-12-07_market.jpg",
@@ -91,14 +99,6 @@
   {
    "img": "2026-11-23_seller.jpg",
    "alt": "Selling this season? Decorate light seller tip post"
-  },
-  {
-   "img": "2026-11-23_market.jpg",
-   "alt": "Scottsdale market update post: condo buyers have more choice"
-  },
-  {
-   "img": "2026-11-16_buyer.jpg",
-   "alt": "Pick three must haves buyer tip post"
   }
  ]
 }
