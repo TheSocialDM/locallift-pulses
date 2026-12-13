@@ -94,7 +94,7 @@
   {
    "id": "MS-H01",
    "edition": "Held, not published",
-   "status": "Held: figures not verifiable at the source",
+   "status": "Released Dec 13, 2026: figures verified on NMHC's own page; used in Melanie and Pillar posts Dec 18 (No. 08 week)",
    "logged": "2026-10-25",
    "finding": "NMHC Quarterly Survey of Apartment Market Conditions, October 2026 (released Oct 22, 2026). Secondary coverage reports all four indexes below 50, with Debt Financing sharply lower.",
    "source": "NMHC (release date confirmed on NMHC's survey index page); figures only in secondary coverage",
@@ -107,9 +107,10 @@
      "date": "Before Edition 02",
      "date_status": "Internal deadline",
      "owner": "Q research desk",
-     "outcome": "Pending",
-     "last_checked": "2026-12-06",
-     "evidence": "Dec 6: nmhc.org search surfaced only the January 2026 (Jan 22) and July 2026 (Jul 23) survey releases; the October 2026 release page was not found on NMHC's site. Still held. NMHC's January 2027 survey (late January, estimated) will supersede it."
+     "outcome": "Confirmed",
+     "last_checked": "2026-12-13",
+     "evidence": "Read on NMHC's own page Dec 13: https://www.nmhc.org/research-insight/quarterly-survey/2026/nmhc-quarterly-survey-of-apartment-conditions-october-2026 . All four indexes below 50.",
+     "figure": "Market Tightness 47, Sales Volume 22, Equity Financing 17, Debt Financing 10 (October 2026, released Oct 22, 2026)"
     }
    ],
    "outcome": "Pending",
@@ -148,6 +149,11 @@
      "time": "2026-12-06T07:40:00-07:00",
      "who": "LocalLift research desk (Q, scheduled weekly build)",
      "why": "Weekly retry: October survey still not readable on NMHC's own page; still held."
+    },
+    {
+     "time": "2026-12-13T08:10:00-07:00",
+     "who": "LocalLift research desk (Q, scheduled weekly build)",
+     "why": "Weekly retry: October survey now read on NMHC's own page; all four index values verified; released from hold and used Dec 18."
     }
    ]
   },
@@ -255,8 +261,8 @@
      "date_status": "Estimated",
      "owner": "LocalLift research desk",
      "outcome": "Too early",
-     "last_checked": "2026-12-06",
-     "evidence": "Yardi Matrix, National Multifamily Market Report, October 2026 (Nov 26, 2026), read on Yardi's own page https://www.yardimatrix.com/blog/national-multifamily-market-report/ : national advertised rents rose $1 to $1,777, annual growth 1.4%, occupancy 94.3%. The public page gives no Phoenix renewal or Phoenix asking rent figure; the full report is gated. Dec 6: no newer public Yardi report with a Phoenix renewal figure (Yardi national page refused WebFetch). Outcome stays Too early."
+     "last_checked": "2026-12-13",
+     "evidence": "Yardi Matrix, National Multifamily Market Report, October 2026 (Nov 26, 2026), read on Yardi's own page https://www.yardimatrix.com/blog/national-multifamily-market-report/ : national advertised rents rose $1 to $1,777, annual growth 1.4%, occupancy 94.3%. The public page gives no Phoenix renewal or Phoenix asking rent figure; the full report is gated. Dec 6: no newer public Yardi report with a Phoenix renewal figure (Yardi national page refused WebFetch). Outcome stays Too early. Dec 13: Yardi pages refused WebFetch or served a stored 2023 copy; Yardi's Dec 9 November press release has no Phoenix figure. Secondary coverage (CRE Daily, Dec 8) reports Phoenix annual rent change at minus 0.1% in November; held as MS-H04."
     },
     {
      "indicator": "Yardi Matrix Phoenix report, next edition: asking rent change year over year (negative 2.1% in September)",
@@ -264,8 +270,8 @@
      "date_status": "Estimated",
      "owner": "LocalLift research desk",
      "outcome": "Too early",
-     "last_checked": "2026-12-06",
-     "evidence": "Yardi Phoenix blog page still shows the September 2026 report (Oct 5, 2026) on Dec 6: asking rent $1,529, down 2.1% year over year."
+     "last_checked": "2026-12-13",
+     "evidence": "Yardi Phoenix blog page still shows the September 2026 report (Oct 5, 2026) on Dec 6: asking rent $1,529, down 2.1% year over year. Dec 13: Yardi pages refused WebFetch or served a stored 2023 copy; Yardi's Dec 9 November press release has no Phoenix figure. Secondary coverage (CRE Daily, Dec 8) reports Phoenix annual rent change at minus 0.1% in November; held as MS-H04."
     },
     {
      "indicator": "RealPage Q4 2026 data update: Phoenix annual rent change and occupancy",
@@ -317,6 +323,16 @@
      "time": "2026-12-06T07:40:00-07:00",
      "who": "LocalLift research desk (Q, scheduled weekly build)",
      "why": "Checkpoint rechecked Dec 6; still Too early."
+    },
+    {
+     "time": "2026-12-13T08:10:00-07:00",
+     "who": "LocalLift research desk (Q, scheduled weekly build)",
+     "why": "Dec 13 recheck of checkpoint 1: still no Phoenix figure on a public Yardi page; Too early."
+    },
+    {
+     "time": "2026-12-13T08:10:00-07:00",
+     "who": "LocalLift research desk (Q, scheduled weekly build)",
+     "why": "Dec 13 recheck of checkpoint 2: still no Phoenix figure on a public Yardi page; Too early."
     }
    ]
   },
@@ -355,8 +371,8 @@
      "date_status": "Estimated",
      "owner": "LocalLift research desk",
      "outcome": "Too early",
-     "last_checked": "2026-12-06",
-     "evidence": "Yardi Matrix, National Multifamily Market Report, October 2026 (Nov 26, 2026), read on Yardi's own page https://www.yardimatrix.com/blog/national-multifamily-market-report/ : national advertised rents rose $1 to $1,777, annual growth 1.4%, occupancy 94.3%. The public page gives no Phoenix renewal or Phoenix asking rent figure; the full report is gated. Dec 6: no newer public Yardi report with a Phoenix renewal figure (Yardi national page refused WebFetch). Outcome stays Too early."
+     "last_checked": "2026-12-13",
+     "evidence": "Yardi Matrix, National Multifamily Market Report, October 2026 (Nov 26, 2026), read on Yardi's own page https://www.yardimatrix.com/blog/national-multifamily-market-report/ : national advertised rents rose $1 to $1,777, annual growth 1.4%, occupancy 94.3%. The public page gives no Phoenix renewal or Phoenix asking rent figure; the full report is gated. Dec 6: no newer public Yardi report with a Phoenix renewal figure (Yardi national page refused WebFetch). Outcome stays Too early. Dec 13: Yardi pages refused WebFetch or served a stored 2023 copy; Yardi's Dec 9 November press release has no Phoenix figure. Secondary coverage (CRE Daily, Dec 8) reports Phoenix annual rent change at minus 0.1% in November; held as MS-H04."
     }
    ],
    "outcome": "Pending",
@@ -395,6 +411,11 @@
      "time": "2026-12-06T07:40:00-07:00",
      "who": "LocalLift research desk (Q, scheduled weekly build)",
      "why": "Checkpoint rechecked Dec 6; still Too early."
+    },
+    {
+     "time": "2026-12-13T08:10:00-07:00",
+     "who": "LocalLift research desk (Q, scheduled weekly build)",
+     "why": "Dec 13 recheck of checkpoint 3: still no Phoenix figure on a public Yardi page; Too early."
     }
    ]
   },
@@ -467,8 +488,8 @@
      "date_status": "Estimated",
      "owner": "LocalLift research desk",
      "outcome": "Too early",
-     "last_checked": "2026-12-06",
-     "evidence": "Yardi Phoenix blog page still shows the September 2026 report (Oct 5, 2026): 24,400 units under construction. No newer Phoenix edition yet."
+     "last_checked": "2026-12-13",
+     "evidence": "Yardi Phoenix blog page still shows the September 2026 report (Oct 5, 2026): 24,400 units under construction. No newer Phoenix edition yet. Dec 13: Yardi pages refused WebFetch or served a stored 2023 copy; Yardi's Dec 9 November press release has no Phoenix figure. Secondary coverage (CRE Daily, Dec 8) reports Phoenix annual rent change at minus 0.1% in November; held as MS-H04."
     }
    ],
    "outcome": "Pending",
@@ -492,6 +513,11 @@
      "time": "2026-12-06T07:40:00-07:00",
      "who": "LocalLift research desk (Q, scheduled weekly build)",
      "why": "Checkpoint 3 graded Too early on Dec 6 (Yardi Phoenix page not updated since Oct 5)."
+    },
+    {
+     "time": "2026-12-13T08:10:00-07:00",
+     "who": "LocalLift research desk (Q, scheduled weekly build)",
+     "why": "Dec 13 recheck of checkpoint 3: still no Phoenix figure on a public Yardi page; Too early."
     }
    ]
   },
@@ -518,7 +544,10 @@
      "date": "Late December 2026",
      "date_status": "Estimated",
      "owner": "LocalLift research desk",
-     "outcome": "Pending"
+     "outcome": "Confirmed",
+     "last_checked": "2026-12-13",
+     "figure": "Annual advertised rent growth held at 1.4% in November; national average $1,776, down $3",
+     "evidence": "Yardi press release Dec 9, 2026, https://www.yardi.com/news/press-releases/yardi-matrix-multifamily-market-remains-undaunted-after-nov-rent-drop/ : 'annual growth held at 1.4%'."
     },
     {
      "indicator": "BLS Phoenix area CPI, rent of primary residence, two months ending December 2026",
@@ -538,6 +567,11 @@
      "time": "2026-12-02T14:30:00-07:00",
      "who": "LocalLift research desk (Q, scheduled recheck)",
      "why": "Checkpoint 1 graded Confirmed with Apartment List November data. Dec 3 and Dec 9 posts and the No. 06 graphic updated from October to November Apartment List figures (fact checker FIX 3, editor FIX 1, applied)."
+    },
+    {
+     "time": "2026-12-13T08:10:00-07:00",
+     "who": "LocalLift research desk (Q, scheduled weekly build)",
+     "why": "Checkpoint 2 graded Confirmed on Yardi's own release (Dec 9, 2026)."
     }
    ]
   },
@@ -555,8 +589,8 @@
      "date_status": "Internal deadline",
      "owner": "LocalLift research desk",
      "outcome": "Pending",
-     "last_checked": "2026-12-06",
-     "evidence": "WebFetch permission refused twice on Dec 6. Held."
+     "last_checked": "2026-12-13",
+     "evidence": "WebFetch permission refused twice on Dec 6. Held. Dec 13: search did not surface RealPage's November update page; not read; still held."
     }
    ],
    "revisions": [
@@ -564,6 +598,11 @@
      "time": "2026-12-06T07:40:00-07:00",
      "who": "LocalLift research desk (Q, scheduled weekly build)",
      "why": "Created as held: figure seen only in CRE Daily coverage."
+    },
+    {
+     "time": "2026-12-13T08:10:00-07:00",
+     "who": "LocalLift research desk (Q, scheduled weekly build)",
+     "why": "Dec 13 retry: RealPage November page not found or readable; still held."
     }
    ]
   },
@@ -592,7 +631,9 @@
      "date": "Before Edition 08",
      "date_status": "Internal deadline",
      "owner": "LocalLift research desk",
-     "outcome": "Pending"
+     "outcome": "Too early",
+     "last_checked": "2026-12-13",
+     "evidence": " Dec 13: search did not surface RealPage's November update page; not read; still held."
     },
     {
      "indicator": "Apartment List December data: city of Phoenix year over year (minus 2.1% in November)",
@@ -621,6 +662,91 @@
      "time": "2026-12-06T07:40:00-07:00",
      "who": "LocalLift research desk (Q, scheduled weekly build)",
      "why": "Created. Fact checker FIX 3 and editor FIX 15 (LocalLift post rewritten to a neighborhood search angle, Michael headline and checks reworded) applied. Monthly November PDF fact check and edit FIX 4 applied."
+    },
+    {
+     "time": "2026-12-13T08:10:00-07:00",
+     "who": "LocalLift research desk (Q, scheduled weekly build)",
+     "why": "Dec 13 retry: RealPage November page not found or readable; still held."
+    }
+   ]
+  },
+  {
+   "id": "MS-H04",
+   "status": "Held, not published",
+   "edition": "No. 08",
+   "finding": "Yardi Matrix November 2026 national report: per CRE Daily (Dec 8, 2026), Phoenix annual advertised rent change nearly flat at minus 0.1% after a minus 4.1% reading; Phoenix year end 2026 forecast minus 2.5%. Yardi's own press release (Dec 9) has no Phoenix figure; the dated report page refused WebFetch.",
+   "checkpoints": [
+    {
+     "indicator": "Read Phoenix figure on Yardi's own page (report or Phoenix market page)",
+     "date": "Before Edition 09",
+     "date_status": "Internal deadline",
+     "owner": "LocalLift research desk",
+     "outcome": "Pending",
+     "last_checked": "2026-12-13"
+    }
+   ],
+   "revisions": [
+    {
+     "time": "2026-12-13T08:10:00-07:00",
+     "who": "LocalLift research desk (Q, scheduled weekly build)",
+     "why": "Logged as held: secondary only."
+    }
+   ]
+  },
+  {
+   "id": "MS-008",
+   "status": "Built Dec 13, 2026; Melanie Market Signal post (image) in Metricool Thu Dec 17 8:11 AM (466271430) with daily posts through Dec 23; Pillar page Dec 17 to 23 auto publish; LocalLift page Wed Dec 23 12:41 PM (466272600); Michael's post for approval Mon Dec 21 7:41 AM (466272647)",
+   "edition": "No. 08",
+   "finding": "Yardi Matrix November 2026 national release (Dec 9, 2026): average advertised rent fell $3 to $1,776, the first monthly decrease since last winter; annual growth held at 1.4%; year to date 1.6%, strongest November year to date since 2022; Las Vegas, Houston and Austin the only metros dropping more than 1%. Apartments.com November 2026 Rent Report (Dec 1, 2026, CoStar data): city of Phoenix average rent $1,305, unchanged from October, minus 0.4% year over year; Arizona largest state decrease at minus 0.8%. Supporting: NMHC October 2026 survey (MTI 47, Sales 22, Equity 17, Debt 10); BLS CPI November 2026 (Dec 10): rent of primary residence plus 3.0% year over year, rent index plus 0.2% in the month.",
+   "interpretation": "A November dip after a year of gains is consistent with seasonal softening; the year over year comparison is the steadier read. City of Phoenix rents flat on the month and slightly below a year ago. The monthly minus 0.2% on the graphic is our arithmetic (3 / 1,779).",
+   "confidence": "Medium: national figures verified on Yardi's own release; Phoenix figure is one city row from one source with unit mix unstated; Yardi's Phoenix figure is held (MS-H04).",
+   "first_party": [
+    {
+     "source": "LocalLift portfolio",
+     "line": "Huxley Scottsdale 52% leased at takeover, 88% leased as of Nov 13 2026 (Proof bank, Dec 1 2026)",
+     "used_in": "Michael Dec 21, anonymized; live case study page could not be opened from the cloud"
+    },
+    {
+     "source": "LocalLift portfolio",
+     "line": "Montage: lease up The SocialDM ran from before the doors opened (Proof bank, Dec 1 2026)",
+     "used_in": "LocalLift company page Dec 23"
+    }
+   ],
+   "checkpoints": [
+    {
+     "indicator": "Yardi Matrix December 2026 national report: does annual growth stay at or above 1.4%, and does the monthly change turn positive?",
+     "date": "Mid January 2027",
+     "date_status": "Estimated",
+     "owner": "LocalLift research desk",
+     "outcome": "Pending"
+    },
+    {
+     "indicator": "Apartments.com December 2026 Rent Report: city of Phoenix year over year (minus 0.4% in November)",
+     "date": "Early January 2027",
+     "date_status": "Estimated",
+     "owner": "LocalLift research desk",
+     "outcome": "Pending"
+    },
+    {
+     "indicator": "Census New Residential Construction, November 2026",
+     "date": "2026-12-17",
+     "date_status": "Confirmed (Census schedule)",
+     "owner": "LocalLift research desk",
+     "outcome": "Pending"
+    },
+    {
+     "indicator": "BLS CPI December 2026 (national) and Phoenix area two months ending December",
+     "date": "2027-01-13",
+     "date_status": "Confirmed (BLS schedule)",
+     "owner": "LocalLift research desk",
+     "outcome": "Pending"
+    }
+   ],
+   "revisions": [
+    {
+     "time": "2026-12-13T08:10:00-07:00",
+     "who": "LocalLift research desk (Q, scheduled weekly build)",
+     "why": "Created. Fact checker FIX 4 (NMHC survey title, Montage proof wording, checkpoint line, tour time) and editor FIX 23 (repeat hooks, A or B questions, Arizona first, Michael checks), all applied before loading."
     }
    ]
   }
