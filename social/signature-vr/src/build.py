@@ -38,7 +38,7 @@ def A(d):  # photo top, paper bottom
 <div class=h style="font-size:{d.get('fs',112)}px;color:{INK};margin-top:28px">{d['h']}</div>
 <div class=p style="color:#2a2725;margin-top:30px;max-width:900px">{d.get('p','')}</div></div>
 <img class=logo src={LD} style="position:absolute;left:68px;bottom:48px">
-<div class=url style="position:absolute;right:72px;bottom:66px;color:{INK}">LOCALLIFTSIGNATURE.COM</div></div>"""
+{'' if d.get('nourl') else '<div class=url style="position:absolute;right:72px;bottom:66px;color:'+INK+'">LOCALLIFTSIGNATURE.COM</div>'}</div>"""
 
 def B(d):  # full bleed, dark gradient
     return f"""<div style="height:1350px;position:relative;background:url({ph(d['img'])}) {d.get('pos','center')}/cover">
@@ -59,7 +59,7 @@ def C(d):  # ink background, framed photo
 <div class=h style="font-size:{d.get('fs',118)}px;color:{PAPER}">{d['h']}</div>
 <div class=p style="color:#cfc8bc;margin-top:30px;max-width:880px">{d.get('p','')}</div></div>
 <img class=logo src={LL} style="position:absolute;left:68px;bottom:48px">
-<div class=url style="position:absolute;right:72px;bottom:66px;color:{PAPER}">LOCALLIFTSIGNATURE.COM</div></div>"""
+{'' if d.get('nourl') else '<div class=url style="position:absolute;right:72px;bottom:66px;color:'+PAPER+'">LOCALLIFTSIGNATURE.COM</div>'}</div>"""
 
 def D(d):  # paper, type led, photo strip bottom, optional card
     card = d.get('card', '')
@@ -140,6 +140,13 @@ POSTS = {
  '2026-12-22': (D, dict(img=4240580, eb='Quiet week project', fs=116, ph=460, pos='center 68%', h='Your contact list<br><i>deserves an hour.</i>',
      card=num_list([('01', 'Add every closing date'), ('02', 'Fix the numbers that changed'), ('03', 'Note one personal detail')]))),
  '2026-12-23': (A, dict(img=3184420, pos='50%', ph=660, eb='Year end on LinkedIn', fs=112, h='Thank your partners<br><i>by name.</i>', p='Tag your lender, inspector and title rep. Say what they did.')),
+ '2026-12-24': (D, dict(img=15757850, eb='Christmas Eve', fs=100, ph=670, pos='center 55%', h='The inbox can wait.<br><i>Tonight is for your people.</i>',
+     card="<div class=p style='color:#2a2725;margin-top:34px;max-width:880px'>Put the phone in a drawer and be where you are.</div>")),
+ '2026-12-25': (B, dict(img=34931080, pos='center 30%', nourl=1, eb='December 25', fs=150, h='Merry<br><i>Christmas.</i>', p='Wishing you a warm, unhurried day with the people you love.')),
+ '2026-12-26': (A, dict(img=6192014, pos='40%', ph=800, nourl=1, eb='Begins today', fs=150, h='Happy <i>Kwanzaa.</i>', p='Seven days of family, community and a full table.')),
+ '2026-12-27': (B, dict(img=5979439, pos='center 30%', eb='The week between', fs=118, h='Nobody knows<br><i>what day it is.</i>', p='One slow morning before the new year starts asking for things.')),
+ '2026-12-28': (D, dict(img=9159641, eb='Year end post idea', fs=120, ph=480, pos='center 40%', h='Your 2026<br><i>in three numbers.</i>',
+     card=num_list([('01', 'Homes you helped close'), ('02', 'Neighborhoods you worked'), ('03', 'First time buyers who got their keys')]))),
 }
 
 async def main(only=None):

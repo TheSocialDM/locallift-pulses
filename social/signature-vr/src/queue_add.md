@@ -449,3 +449,54 @@ Who is first on your thank you list?
 Curious what Google's AI says about agents in your area? Free AI Visibility Report in the first comment.
 
 #LinkedInTips #RealEstateAgent #Gratitude #RealtorTips #RealEstateMarketing
+
+## 2026-12-24 | signature-vr-2026-12-24.png | none
+Christmas Eve.
+
+The last showing is done and the cookies are almost out of the oven. The only deadline left is getting them to the table before somebody notices.
+
+To every agent, title rep, lender and inspector who carried a client across the finish line this year: you earned tonight. Put the phone in a drawer and be where you are.
+
+What is your Christmas Eve tradition?
+
+#ChristmasEve #RealtorLife #AgentLife #HolidaySeason #RealEstateAgent
+
+## 2026-12-25 | signature-vr-2026-12-25.png | none
+Merry Christmas.
+
+Thank you for reading, commenting and sharing this year. Wherever today finds you, we hope it is warm, unhurried and full of the people you love.
+
+#MerryChristmas #Christmas #HappyHolidays
+
+## 2026-12-26 | signature-vr-2026-12-26.png | none
+Happy Kwanzaa to everyone celebrating. It begins today.
+
+Wishing you seven days of family, community and good food around a full table.
+
+#HappyKwanzaa #Kwanzaa #Community
+
+## 2026-12-27 | signature-vr-2026-12-27.png | none
+The week between Christmas and New Year's has its own time zone.
+
+Nobody is quite sure what day it is. The leftovers are running low, the calendar is mostly blank, and the new year has not started asking for anything yet.
+
+We think that quiet is a gift too. Spend one morning on nothing at all: a second cup of coffee, the book you got this week, a long walk around the block.
+
+What is your favorite part of the week between?
+
+#TheWeekBetween #RealtorLife #SlowMorning #AgentLife #HolidayBreak
+
+## 2026-12-28 | signature-vr-2026-12-28.png | Curious what Google's AI says about agents in your area? Free AI Visibility Report: https://localliftsignature.com/?utm_source=facebook&utm_campaign=vr_profile
+One of the easiest posts you can write this week: your year in three numbers.
+
+How many homes you helped close. How many neighborhoods you worked in. How many first time buyers got their keys with you.
+
+Numbers like these show people what you actually did this year, and where. Add one sentence about the deal you are proudest of, without client names or private details.
+
+Before you post, double check every number and follow your brokerage's advertising rules.
+
+What would your three numbers be?
+
+Curious what Google's AI says about agents in your area? Free AI Visibility Report in the first comment.
+
+#YearInReview #RealEstateAgent #RealtorTips #RealEstateMarketing #LocalExpert
