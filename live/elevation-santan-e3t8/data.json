@@ -1,14 +1,22 @@
 {
  "property": "Elevation SanTan",
  "city": "Gilbert, Arizona",
- "updated": "2026-12-14T05:53:00-07:00",
- "updatedLabel": "Dec 14, 5:53 am Phoenix time",
+ "updated": "2026-12-15T06:01:00-07:00",
+ "updatedLabel": "Dec 15, 6:01 am Phoenix time",
  "rv": {
   "rating": "4.4",
   "count": "121",
   "vs": "Rival scores come from review sites, not Google. Every ask grows our Google count."
  },
  "feed": [
+  {
+   "src": "Elevation SanTan website",
+   "date": "Dec 15",
+   "tone": "info",
+   "title": "Our offer: up to 10 weeks free",
+   "body": "elevationsantan.com shows up to 10 weeks free on select homes. Studios from $1,465 (S1), 1 bedroom homes from $1,530 (A3) and 2 bedroom homes from $1,875 (B2).",
+   "action": "Ask the move in date and lease term first, then confirm which homes qualify with your manager."
+  },
   {
    "src": "Rival watch · their own sites",
    "tone": "info",
@@ -34,21 +42,13 @@
    "title": "Redstone now posts up to 8 weeks free",
    "body": "Read Dec 6: Redstone at SanTan Village now shows up to 8 weeks free on move ins within 30 days and up to 6 weeks on later move ins, on 14 to 18 month leases (was up to 6 weeks free when you lease today). The Flats At SanTan (up to 8 weeks free on select homes, fees waived on a same day lease) and SanTan by Baron (up to 8 weeks free) are unchanged.",
    "action": "Ours is up to 10 weeks free on select homes. Compare totals on the same term."
-  },
-  {
-   "src": "Elevation SanTan website",
-   "date": "Dec 2",
-   "tone": "info",
-   "title": "Our offer: up to 10 weeks free",
-   "body": "elevationsantan.com shows up to 10 weeks free on select homes. Studios from $1,465 (S1), 1 bedroom homes from $1,530 (A3) and 2 bedroom homes from $1,875 (B2).",
-   "action": "Ask the move in date and lease term first, then confirm which homes qualify with your manager."
   }
  ],
  "tiles": [
   [
    "4.4",
    "Google rating",
-   "121 reviews, read Dec 13"
+   "121 reviews, read Dec 15"
   ],
   [
    "96.6%",
@@ -91,7 +91,7 @@
     0
    ]
   ],
-  "note": "All ratings here are review site averages from the Nov 20 market data, not Google. Our Google rating is 4.4 (120)."
+  "note": "All ratings here are review site averages from the Nov 20 market data, not Google. Our Google rating is 4.4 (121)."
  },
  "ask": {
   "title": "This week: ask for one review",
@@ -113,11 +113,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 13"
+  "through": "Dec 14"
  },
  "talk": {
-  "checked": "Dec 14",
-  "checkedIso": "2026-12-14",
+  "checked": "Dec 15",
+  "checkedIso": "2026-12-15",
   "offer": "Up to 10 weeks free on select homes and lease terms, while supplies last. Ask your manager which homes qualify.",
   "prices": [
    [
@@ -173,8 +173,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 14",
-  "checkedIso": "2026-12-14",
+  "checked": "Dec 15",
+  "checkedIso": "2026-12-15",
   "items": [
    {
     "name": "The Flats At SanTan",
@@ -224,11 +224,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 14. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 15. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer from its website Dec 15, fees Nov 29.",
     "url": "https://www.flatsatsantan.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 14",
-    "checkedIso": "2026-12-14"
+    "checked": "Dec 15",
+    "checkedIso": "2026-12-15"
    },
    {
     "name": "SanTan by Baron",
@@ -278,11 +278,11 @@
       "ask"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 14. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer and fees from its website Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 15. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer from its website Dec 15, fees Nov 29.",
     "url": "https://www.santanbybaron.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 14",
-    "checkedIso": "2026-12-14"
+    "checked": "Dec 15",
+    "checkedIso": "2026-12-15"
    },
    {
     "name": "Redstone at SanTan Village",
@@ -332,11 +332,11 @@
       "us"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Specials and fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Their special from their own website Dec 14 (now listed on mark-taylor.com). Elevation SanTan offer and fees from its website Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Their special from their own website Dec 15 (now listed on mark-taylor.com). Elevation SanTan offer from its website Dec 15, fees Nov 29.",
     "url": "https://www.mark-taylor.com/apartments/az/gilbert/redstone-at-san-tan-village/floor-plans/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 14",
-    "checkedIso": "2026-12-14"
+    "checked": "Dec 15",
+    "checkedIso": "2026-12-15"
    }
   ],
   "us": {
@@ -496,7 +496,7 @@
     ],
     "h": "Our 10 weeks free leads most rivals nearby",
     "b": "Most nearby rivals advertise up to 8 weeks free. Town Commons and Luma Rise match 10 weeks.",
-    "src": "Rival websites 11/29 (Redstone 12/10) · market data 11/20 · Elevation SanTan website 11/29",
+    "src": "The Flats, Baron, Redstone and Elevation SanTan websites 12/15 · Town Commons and Luma Rise market data 11/20",
     "list": [
      [
       "Elevation SanTan",
@@ -549,7 +549,7 @@
     ],
     "h": "4.4 stars on 121 reviews",
     "b": "The seven newest reviews all have replies. Recent 5 star reviews name Kristina and Chris.",
-    "src": "Google today",
+    "src": "Google Dec 15",
     "stats": [
      [
       "4.4",
@@ -614,7 +614,7 @@
     "k": "specials",
     "q": "What specials are rivals running?",
     "a": "The Flats At SanTan: up to 8 weeks free, fees waived on a same day lease. SanTan by Baron: up to 8 weeks free. Redstone: up to 8 weeks free on move ins within 21 days. Town Commons: up to 10 weeks free. Luma Rise: up to 10 weeks free plus a $1,000 gift card. Ours: up to 10 weeks free on select homes.",
-    "s": "Rival websites 11/29 (Redstone 12/10) · market data 11/20 · Elevation SanTan website 11/29"
+    "s": "The Flats, Baron, Redstone and Elevation SanTan websites 12/15 · Town Commons and Luma Rise market data 11/20"
    },
    {
     "k": "rivals",
@@ -632,7 +632,7 @@
     "k": "reviews",
     "q": "How are our reviews?",
     "a": "4.4 stars from 121 Google reviews. The seven newest all have replies.",
-    "s": "Google · read Nov 29"
+    "s": "Google · read Dec 15"
    },
    {
     "k": "ai",
@@ -641,8 +641,8 @@
     "s": "LocalLift Live"
    }
   ],
-  "line": "Specials (their own sites Nov 29): The Flats up to 8 weeks free plus fees waived on a same day lease, SanTan by Baron up to 8 weeks free.",
-  "briefSrc": "Rival websites 12/4 (Redstone 12/10) · market data 11/20 · Elevation SanTan website 12/4 · Google Dec 4",
+  "line": "Specials (their own sites Dec 15): The Flats up to 8 weeks free plus fees waived on a same day lease, SanTan by Baron up to 8 weeks free, Redstone up to 8 weeks free on move ins within 21 days.",
+  "briefSrc": "Rival websites 12/15 · market data 11/20 · Elevation SanTan website 12/15 · Google Dec 15",
   "checked": "Dec 4",
   "checkedIso": "2026-12-04"
  },

@@ -1,8 +1,8 @@
 {
  "property": "Cuvee",
  "city": "Glendale, Arizona",
- "updated": "2026-12-14T05:53:00-07:00",
- "updatedLabel": "Dec 14, 5:53 am Phoenix time",
+ "updated": "2026-12-15T06:01:00-07:00",
+ "updatedLabel": "Dec 15, 6:01 am Phoenix time",
  "rv": {
   "rating": "3.4",
   "count": "106",
@@ -10,42 +10,35 @@
  },
  "feed": [
   {
+   "src": "Google reviews",
+   "date": "Dec 15",
+   "tone": "info",
+   "title": "No new reviews, 3.4 stars on 106",
+   "body": "Read Dec 15: no new reviews since Nov 25. That review about access codes and keys, the hot tub and the coffee station has a reply, posted Dec 2. You are at 3.4 stars on 106 reviews.",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJWW93lKNBK4cRWrru46ZzwgU"
+  },
+  {
+   "src": "Cuvee website",
+   "date": "Dec 15",
+   "tone": "info",
+   "title": "Our offer: up to 11 weeks free plus 6 months free parking",
+   "body": "livecuvee.com shows up to 11 weeks free plus 6 months free parking, limited time. 1 bedroom homes from $1,294 (Petit Verdot A6) and 2 bedroom homes from $1,650 (Malbec B2).",
+   "action": "Ask the move in date and lease term first, then confirm which homes qualify with your manager."
+  },
+  {
    "src": "Rival watch · their own sites",
    "date": "Dec 11",
    "tone": "info",
    "title": "Prose Desert River added a $250 gift card",
    "body": "Read Dec 11: Prose Desert River now shows up to 12 weeks free base rent plus a $250 gift card with move in by Jan 15, 2027. Broadstone Westgate (up to 12 weeks free plus up to $1,500 off move in on 2 bedrooms) and Glen 91 (12 weeks free on 1 bedrooms, 10 on 2 bedrooms) are unchanged.",
    "action": "Ours is up to 11 weeks free plus 6 months free parking. Ask which homes and lease terms their offer covers."
-  },
-  {
-   "src": "Rival watch · their own sites",
-   "date": "Dec 4",
-   "tone": "warn",
-   "title": "Broadstone Westgate now offers up to $1,500 off on 2 bedrooms",
-   "body": "Read Dec 4: Broadstone Westgate shows up to 12 weeks free base rent plus up to $1,500 off move in costs for 2 bedroom homes, move in by Dec 31 (was up to $1,000 off). Glen 91: 12 weeks free on 1 bedrooms or 10 weeks on 2 bedrooms. Prose Desert River: up to 12 weeks free base rent."
-  },
-  {
-   "src": "Google reviews · read Dec 4",
-   "date": "Dec 4",
-   "tone": "info",
-   "title": "No new reviews, 3.4 stars on 106",
-   "body": "No new reviews since Dec 3. The Nov 25 review about access codes and keys, the hot tub and the coffee station has a reply, posted Dec 2. You are at 3.4 stars on 106 reviews.",
-   "link": "https://www.google.com/maps/place/?q=place_id:ChIJWW93lKNBK4cRWrru46ZzwgU"
-  },
-  {
-   "src": "Cuvee website",
-   "date": "Dec 2",
-   "tone": "info",
-   "title": "Our offer: up to 11 weeks free plus 6 months free parking",
-   "body": "livecuvee.com shows up to 11 weeks free plus 6 months free parking, limited time. 1 bedroom homes from $1,294 (Petit Verdot A6) and 2 bedroom homes from $1,650 (Malbec B2).",
-   "action": "Ask the move in date and lease term first, then confirm which homes qualify with your manager."
   }
  ],
  "tiles": [
   [
    "3.4",
    "Google rating",
-   "106 reviews, read Dec 13"
+   "106 reviews, read Dec 15"
   ],
   [
    "90.6%",
@@ -117,11 +110,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 13"
+  "through": "Dec 14"
  },
  "talk": {
-  "checked": "Dec 14",
-  "checkedIso": "2026-12-14",
+  "checked": "Dec 15",
+  "checkedIso": "2026-12-15",
   "offer": "Up to 11 weeks free plus 6 months free parking, limited time. Ask your manager which homes and lease terms qualify.",
   "prices": [
    [
@@ -173,8 +166,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 14",
-  "checkedIso": "2026-12-14",
+  "checked": "Dec 15",
+  "checkedIso": "2026-12-15",
   "items": [
    {
     "name": "Broadstone Westgate",
@@ -224,11 +217,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Dec 14. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Dec 15. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer from its website Dec 15, fees Nov 29.",
     "url": "https://www.broadstonewestgate.com/",
     "feesChecked": "Nov 21",
-    "checked": "Dec 14",
-    "checkedIso": "2026-12-14"
+    "checked": "Dec 15",
+    "checkedIso": "2026-12-15"
    },
    {
     "name": "Glen 91",
@@ -278,11 +271,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Dec 14. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Dec 15. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer from its website Dec 15, fees Nov 29.",
     "url": "https://www.glen91.com/",
     "feesChecked": "Nov 21",
-    "checked": "Dec 14",
-    "checkedIso": "2026-12-14"
+    "checked": "Dec 15",
+    "checkedIso": "2026-12-15"
    },
    {
     "name": "Prose Desert River",
@@ -332,11 +325,11 @@
       "us"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Dec 14. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer and fees from its website Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 23 to Nov 21. Special read on their own site Dec 15. Fees: market data Nov 21. Ratings for all communities: review site averages in the market data Nov 21. Cuvee offer from its website Dec 15, fees Nov 29.",
     "url": "https://www.prosedesertriver.com/",
     "feesChecked": "Nov 21",
-    "checked": "Dec 14",
-    "checkedIso": "2026-12-14"
+    "checked": "Dec 15",
+    "checkedIso": "2026-12-15"
    }
   ],
   "us": {
@@ -492,7 +485,7 @@
     ],
     "h": "Our 11 weeks free is up against 12 weeks nearby",
     "b": "Broadstone Westgate, Glen 91 and Prose Desert River all advertise up to 12 weeks free.",
-    "src": "Rival websites 12/4 · market data 11/21 · Cuvee website 12/4",
+    "src": "Broadstone, Glen 91, Prose and Cuvee websites 12/15 · Copper Falls market data 11/21",
     "list": [
      [
       "Cuvee",
@@ -511,7 +504,7 @@
      ],
      [
       "Prose Desert River",
-      "Up to 12 weeks free base rent",
+      "Up to 12 weeks free base rent plus a $250 gift card, move in by Jan 15",
       ""
      ],
      [
@@ -540,7 +533,7 @@
     ],
     "h": "3.4 stars on 106 reviews",
     "b": "The Nov 25 1 star review now has a reply, posted Dec 2. Recent 5 star reviews praise the front desk and maintenance.",
-    "src": "Google today",
+    "src": "Google Dec 15",
     "stats": [
      [
       "3.4",
@@ -605,7 +598,7 @@
     "k": "specials",
     "q": "What specials are rivals running?",
     "a": "Broadstone Westgate: up to 12 weeks free base rent plus up to $1,500 off move in on 2 bedrooms, move in by Dec 31. Glen 91: 12 weeks free on 1 bedrooms, 10 on 2 bedrooms, fees waived on look and lease. Prose Desert River: up to 12 weeks free base rent plus a $250 gift card with move in by Jan 15. Ours: up to 11 weeks free plus 6 months free parking.",
-    "s": "Rival websites 12/4 · market data 11/21 · Cuvee website 12/4"
+    "s": "Rival websites 12/15 · Cuvee website 12/15"
    },
    {
     "k": "rivals",
@@ -623,7 +616,7 @@
     "k": "reviews",
     "q": "How are our reviews?",
     "a": "3.4 stars from 106 Google reviews. The Nov 25 1 star review now has a reply, posted Dec 2.",
-    "s": "Google · read Dec 13"
+    "s": "Google · read Dec 15"
    },
    {
     "k": "ai",
@@ -632,8 +625,8 @@
     "s": "LocalLift Live"
    }
   ],
-  "line": "Specials (market data Nov 21): Broadstone Westgate, Glen 91 and Prose Desert River up to 12 weeks free.",
-  "briefSrc": "Rival websites 12/4 · market data 11/21 · Cuvee website 12/4 · Google Dec 4",
+  "line": "Specials (their own sites Dec 15): Broadstone Westgate and Prose Desert River up to 12 weeks free, Glen 91 12 weeks free on 1 bedrooms.",
+  "briefSrc": "Rival websites 12/15 · market data 11/21 · Cuvee website 12/15 · Google Dec 15",
   "checked": "Dec 4",
   "checkedIso": "2026-12-04"
  },

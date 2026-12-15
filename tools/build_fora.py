@@ -32,7 +32,7 @@ sub('.mclcl{position:absolute;left:10px;top:8px;height:30px;width:auto}','.mclcl
 sub('#gate img{width:112px;','#gate img{width:150px;',1)
 sub('.mcl{height:40px;width:auto;margin-bottom:6px;flex-shrink:0}','.mcl{height:15px;width:auto;margin-bottom:12px;flex-shrink:0}',1)
 # ---- events (official pages)
-rsub(r"const EV=\[.*?\]\];",r"""const EV=[['Dec 3 and 4','Henderson WinterFest','City of Henderson, details on the city page',0,484,'https://www.cityofhenderson.com/residents/special-interest/winterfest/'],['Dec 3 to 12','National Finals Rodeo','Thomas and Mack Center',0,492,'https://travelnevada.com/events/32227/national-finals-rodeo-las-vegas'],['Dec 4','City holiday tree lighting','Las Vegas Civic Center, 525 S. Main St., from 5 pm, tree lit at 6:10 pm',0,484,'https://content.govdelivery.com/accounts/NVLASVEGAS/bulletins/4307e89']];""")
+rsub(r"const EV=\[.*?\]\];",r"""const EV=[['Through Jan 3','Ethel M holiday cactus garden','2 Cactus Garden Dr, Henderson, nightly, closed Dec 25',0,523,'https://www.ethelm.com/cactusgardenholidaylights.html'],['Through Jan 2','Bellagio holiday conservatory','Postcards From Christmas at the Bellagio Conservatory',0,522,'https://bellagio.mgmresorts.com/en/entertainment/conservatory-botanical-garden.html']];""")
 # ---- objections and answers (Fora, Nevada; no legal claims beyond fair housing basics)
 KIT=r"""const KIT=[
 [LI('money'),'Price',[
