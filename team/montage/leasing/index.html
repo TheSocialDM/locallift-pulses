@@ -154,7 +154,7 @@ var url=location.href.split('#')[0];
 var v='BEGIN:VCARD\r\nVERSION:3.0\r\nFN:'+(window.llBy?window.llBy+', Montage Leasing (Tigard)':'Montage Leasing Team (Tigard)')+'\r\nORG:Montage\r\nTITLE:Leasing\r\nTEL;TYPE=WORK:+19713993242\r\nADR;TYPE=WORK:;;13155 SW 68th Parkway;Tigard;OR;97223;USA\r\nURL:'+url+'\r\nEND:VCARD\r\n';
 var o=$('#offer'),end=new Date(o.dataset.end+'T23:59:59-08:00');if(Date.now()>end){o.querySelector('h2').textContent='Ask about this month\'s specials';o.querySelector('p').textContent='Specials change often. The leasing team will share what is available today.'}
 $('#vcf').href='data:text/vcard;charset=utf-8,'+encodeURIComponent(v);
-$('#share').addEventListener('click',function(){var d={title:'Montage in Tigard',text:'Take a look at Montage with me.',url:url};if(navigator.share){navigator.share(d).catch(function(){})}else{navigator.clipboard.writeText(url).then(function(){toast('Link copied. Paste it in a text.')},function(){toast(url)})}});
+$('#share').addEventListener('click',function(){var d={title:'Montage in Tigard',text:'Take a look at Montage with me.',url:url};var cp=function(){var w;try{w=(navigator.clipboard&&window.isSecureContext)?navigator.clipboard.writeText(url):Promise.reject()}catch(x){w=Promise.reject()}w.then(function(){toast('Link copied. Paste it in a text.')},function(){window.prompt('Copy this link',url)})};var mob=!!(window.matchMedia&&matchMedia('(pointer:coarse)').matches);if(navigator.share&&mob){navigator.share(d).catch(function(e){if(!e||e.name!=='AbortError')cp()})}else{cp()}});
 })();
 
 (function(){
