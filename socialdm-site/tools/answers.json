@@ -1123,11 +1123,11 @@
   },
   {
    "slug": "get-apartment-community-recommended-by-chatgpt",
-   "date": "2026-11-25",
+   "date": "2026-12-16",
    "q": "How do I get my apartment community recommended by ChatGPT?",
    "title": "How Do I Get My Apartment Community Recommended by ChatGPT? A 6 Step Guide | The SocialDM",
-   "desc": "How do I get my apartment community recommended by ChatGPT? Six steps any property team can start this week, a quick check to see where you stand, and how The SocialDM measures the change.",
-   "short": "To get your apartment community recommended by ChatGPT, make it the easiest property for AI to describe with confidence. ChatGPT and other AI tools lean on clear, consistent, current facts from your website, Google Business Profile, listing sites and reviews, and they tend to skip properties whose information is thin or contradictory. Start by asking ChatGPT the questions your renters ask, then fix what it gets wrong or leaves out, keep your facts the same everywhere, and keep reviews and photos fresh. The SocialDM does this for apartment communities through its LocalLift program, and at Huxley Scottsdale we took over marketing at 52% leased and it was 88% leased by November 2026.",
+   "desc": "How do I get my apartment community recommended by ChatGPT? Six steps any property team can start this week, how to tell if it is working, and measured proof: Montage in Tigard was named in 34 of 96 AI answers to renter questions.",
+   "short": "To get your apartment community recommended by ChatGPT, make it the easiest property for AI to describe with confidence. ChatGPT and other AI tools lean on clear, consistent, current facts from your website, Google Business Profile, listing sites and reviews, and they tend to skip properties whose information is thin or contradictory. Start by asking ChatGPT the questions your renters ask, then fix what it gets wrong or leaves out, keep your facts the same everywhere, and keep reviews and photos fresh. The SocialDM does this for apartment communities through its LocalLift program. When we checked 96 AI answers to renter questions on November 6, 2026, Montage, a new 183 home community we market in Tigard, Oregon, was named in 34 of them.",
    "list_title": "6 steps to get your apartment community recommended by ChatGPT",
    "list": [
     "Ask ChatGPT what your renters ask. Try questions like \"pet friendly apartments near downtown Phoenix\" or \"apartments with a pool in Scottsdale\" and note whether your community comes up, and whether what it says is right.",
@@ -1136,6 +1136,14 @@
     "Complete and refresh your Google Business Profile. Use the right categories, list your amenities, add recent photos and post regularly.",
     "Keep reviews coming and answer them. Recent reviews with thoughtful replies give AI more current, trustworthy things to say about your community.",
     "Make sure ChatGPT can read your website. OpenAI says sites that opt out of its OAI-SearchBot crawler will not be shown in ChatGPT search answers, so check that your robots.txt file and any firewall or bot protection let it in."
+   ],
+   "steps_title": "How to tell if ChatGPT is recommending your community",
+   "steps": [
+    "Write down ten questions your renters ask, with the area, budget, pets and must haves they mention. Use the same ten every month.",
+    "Ask each one in a new chat and count how many answers name your community. A count tells you more than one lucky screenshot.",
+    "Note which communities are named instead of yours, and the reason ChatGPT gives for each. That reason is your to do list.",
+    "Check your website analytics for visits tagged utm_source=chatgpt.com. OpenAI says ChatGPT adds that tag to the links it sends.",
+    "Put the count next to calls, direction requests and tours, so you can see if being named is turning into leasing."
    ],
    "cost": "renters who ask ChatGPT for an apartment get a short list. If your community is not on it, you never get the tour.",
    "extras": [
@@ -1149,7 +1157,11 @@
     ],
     [
      "Claim your community in ChatGPT",
-     "In November 2026 OpenAI opened a free beta called Businesses in ChatGPT, where a business can claim its profile at chatgpt.com/business-hub, verify ownership and correct its website, description and category. OpenAI says claiming does not guarantee higher placement, but it lets you fix what ChatGPT shows about your community, so claim it and make the details match your website."
+     "In November 2026 OpenAI opened a free beta called Businesses in ChatGPT, where a business can claim its profile at chatgpt.com/business-hub, verify ownership and correct its website, description and category. OpenAI says claiming does not guarantee higher placement, but it lets you fix what ChatGPT shows about your community, so claim it and make the details match your website. OpenAI also says Business Hub shows insights such as aggregated mentions and website clicks once there is enough activity, which is another way to see if the work is paying off."
+    ],
+    [
+     "AI answer proof: Montage, Tigard, Oregon",
+     "A new 183 home community that opened in March 2026. Named in 34 of 96 AI answers to renter questions across ChatGPT, Gemini and Perplexity on November 6, 2026, the most of any LocalLift community we measured."
     ],
     [
      "Apartment proof",
@@ -1176,6 +1188,10 @@
      "Yes, if your community is listed. Businesses in ChatGPT is free and lets you correct your website, description and category. OpenAI says claiming does not guarantee higher placement, so it works best alongside clear facts on your website, listings and Google Business Profile."
     ],
     [
+     "How do I know if ChatGPT is recommending my apartment community?",
+     "Ask it the same set of renter questions every month and count how many answers name you. Then check your website analytics for visits tagged utm_source=chatgpt.com, which OpenAI says ChatGPT adds to the links it sends. As an example of a count, Montage in Tigard, Oregon was named in 34 of 96 AI answers to renter questions across ChatGPT, Gemini and Perplexity on November 6, 2026."
+    ],
+    [
      "Can I pay ChatGPT to recommend my apartments?",
      "No. ChatGPT recommendations are not something a property can buy. What you can do is make the facts AI reads about your community clear, consistent and current."
     ],
@@ -1191,6 +1207,10 @@
      "Does this help with Gemini and Google's AI answers too?",
      "Yes. Gemini and Google's AI answers draw on many of the same sources, such as your Google Business Profile, reviews, website and listings, though each tool can answer the same question differently."
     ]
+   ],
+   "related": [
+    "Montage case study: found before the doors opened",
+    "https://www.thesocialdm.com/montage-case-study"
    ],
    "cta": "Talk to The SocialDM about getting recommended by ChatGPT"
   },
