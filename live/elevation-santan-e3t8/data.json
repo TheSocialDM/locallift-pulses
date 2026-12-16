@@ -1,21 +1,31 @@
 {
  "property": "Elevation SanTan",
  "city": "Gilbert, Arizona",
- "updated": "2026-12-15T06:01:00-07:00",
- "updatedLabel": "Dec 15, 6:01 am Phoenix time",
+ "updated": "2026-12-16T06:07:00-07:00",
+ "updatedLabel": "Dec 16, 6:07 am Phoenix time",
  "rv": {
   "rating": "4.4",
-  "count": "121",
+  "count": "122",
   "vs": "Rival scores come from review sites, not Google. Every ask grows our Google count."
  },
  "feed": [
   {
    "src": "Elevation SanTan website",
-   "date": "Dec 15",
+   "date": "Dec 16",
    "tone": "info",
    "title": "Our offer: up to 10 weeks free",
    "body": "elevationsantan.com shows up to 10 weeks free on select homes. Studios from $1,465 (S1), 1 bedroom homes from $1,530 (A3) and 2 bedroom homes from $1,875 (B2).",
    "action": "Ask the move in date and lease term first, then confirm which homes qualify with your manager."
+  },
+  {
+   "src": "Google reviews",
+   "date": "Dec 15",
+   "tone": "good",
+   "title": "New 5 star review, 4.4 stars on 122",
+   "who": "Wanda G.",
+   "body": "A new five star review on Dec 15 thanks Michelle and Chris and says they are quick to fix a problem and friendly while they do it. Answered the same day.",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJy6RcQwerK4cREMsjY-w7B3c",
+   "linkLabel": "Open Elevation SanTan reviews on Google"
   },
   {
    "src": "Rival watch · their own sites",
@@ -29,8 +39,8 @@
    "src": "Google reviews",
    "date": "Dec 9",
    "tone": "good",
-   "title": "4.4 stars on 121 reviews",
-   "who": "christian d.",
+   "title": "A new 5 star rating",
+   "who": "Christian D.",
    "body": "A new five star rating on Dec 9 with no written comment. Answered the same evening.",
    "link": "https://www.google.com/maps/place/?q=place_id:ChIJy6RcQwerK4cREMsjY-w7B3c",
    "linkLabel": "Open Elevation SanTan reviews on Google"
@@ -48,7 +58,7 @@
   [
    "4.4",
    "Google rating",
-   "121 reviews, read Dec 15"
+   "122 reviews, read Dec 16"
   ],
   [
    "96.6%",
@@ -91,7 +101,7 @@
     0
    ]
   ],
-  "note": "All ratings here are review site averages from the Nov 20 market data, not Google. Our Google rating is 4.4 (121)."
+  "note": "All ratings here are review site averages from the Nov 20 market data, not Google. Our Google rating is 4.4 (122)."
  },
  "ask": {
   "title": "This week: ask for one review",
@@ -101,7 +111,7 @@
    "When a work order is closed"
   ],
   "points": [
-   "Our 4.4 Google rating is strong. Recent 5 star reviews name Kristina and Chris.",
+   "Our 4.4 Google rating is strong. Recent 5 star reviews name Michelle, Chris and Kristina.",
    "Ask in person, then send the link the same day.",
    "One a week is the target."
   ]
@@ -113,11 +123,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 14"
+  "through": "Dec 15"
  },
  "talk": {
-  "checked": "Dec 15",
-  "checkedIso": "2026-12-15",
+  "checked": "Dec 16",
+  "checkedIso": "2026-12-16",
   "offer": "Up to 10 weeks free on select homes and lease terms, while supplies last. Ask your manager which homes qualify.",
   "prices": [
    [
@@ -173,8 +183,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 15",
-  "checkedIso": "2026-12-15",
+  "checked": "Dec 16",
+  "checkedIso": "2026-12-16",
   "items": [
    {
     "name": "The Flats At SanTan",
@@ -191,7 +201,7 @@
      ]
     ],
     "fees": "Move in cost $75 (application, admin waived) in market data.",
-    "tip": "Right next door, 3.6 leases a week. Their 1 and 2 bedroom averages ask less, and their average homes are larger. Compare totals on the same term, then lead with our 10 weeks free, the fourth floor sky lounge and the two level fitness center.",
+    "tip": "Right next door, 3.6 leases a week. Their 1 and 2 bedroom averages ask less, and their average homes are larger. Compare totals on the same term, then lead with our up to 10 weeks free on select homes, the fourth floor sky lounge and the two level fitness center.",
     "vs": [
      [
       "Special",
@@ -224,11 +234,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 15. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer from its website Dec 15, fees Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 16. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer from its website Dec 16, fees Nov 29.",
     "url": "https://www.flatsatsantan.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 15",
-    "checkedIso": "2026-12-15"
+    "checked": "Dec 16",
+    "checkedIso": "2026-12-16"
    },
    {
     "name": "SanTan by Baron",
@@ -278,11 +288,11 @@
       "ask"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 15. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer from its website Dec 15, fees Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 16. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Elevation SanTan offer from its website Dec 16, fees Nov 29.",
     "url": "https://www.santanbybaron.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 15",
-    "checkedIso": "2026-12-15"
+    "checked": "Dec 16",
+    "checkedIso": "2026-12-16"
    },
    {
     "name": "Redstone at SanTan Village",
@@ -332,11 +342,11 @@
       "us"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Their special from their own website Dec 15 (now listed on mark-taylor.com). Elevation SanTan offer from its website Dec 15, fees Nov 29.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Fees: market data Nov 20. Ratings for all communities: review site averages in the market data Nov 20. Their special from their own website Dec 16 (now listed on mark-taylor.com). Elevation SanTan offer from its website Dec 16, fees Nov 29.",
     "url": "https://www.mark-taylor.com/apartments/az/gilbert/redstone-at-san-tan-village/floor-plans/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 15",
-    "checkedIso": "2026-12-15"
+    "checked": "Dec 16",
+    "checkedIso": "2026-12-16"
    }
   ],
   "us": {
@@ -494,9 +504,9 @@
      "m",
      "Measured"
     ],
-    "h": "Our 10 weeks free leads most rivals nearby",
+    "h": "Our up to 10 weeks free leads most rivals nearby",
     "b": "Most nearby rivals advertise up to 8 weeks free. Town Commons and Luma Rise match 10 weeks.",
-    "src": "The Flats, Baron, Redstone and Elevation SanTan websites 12/15 · Town Commons and Luma Rise market data 11/20",
+    "src": "The Flats, Baron, Redstone and Elevation SanTan websites 12/16 · Town Commons and Luma Rise market data 11/20",
     "list": [
      [
       "Elevation SanTan",
@@ -547,16 +557,16 @@
      "m",
      "Measured"
     ],
-    "h": "4.4 stars on 121 reviews",
-    "b": "The seven newest reviews all have replies. Recent 5 star reviews name Kristina and Chris.",
-    "src": "Google Dec 15",
+    "h": "4.4 stars on 122 reviews",
+    "b": "The seven newest reviews all have replies. Recent 5 star reviews name Michelle, Chris and Kristina.",
+    "src": "Google Dec 16",
     "stats": [
      [
       "4.4",
       "Our Google rating"
      ],
      [
-      "121",
+      "122",
       "Our Google reviews"
      ],
      [
@@ -614,7 +624,7 @@
     "k": "specials",
     "q": "What specials are rivals running?",
     "a": "The Flats At SanTan: up to 8 weeks free, fees waived on a same day lease. SanTan by Baron: up to 8 weeks free. Redstone: up to 8 weeks free on move ins within 21 days. Town Commons: up to 10 weeks free. Luma Rise: up to 10 weeks free plus a $1,000 gift card. Ours: up to 10 weeks free on select homes.",
-    "s": "The Flats, Baron, Redstone and Elevation SanTan websites 12/15 · Town Commons and Luma Rise market data 11/20"
+    "s": "The Flats, Baron, Redstone and Elevation SanTan websites 12/16 · Town Commons and Luma Rise market data 11/20"
    },
    {
     "k": "rivals",
@@ -631,8 +641,8 @@
    {
     "k": "reviews",
     "q": "How are our reviews?",
-    "a": "4.4 stars from 121 Google reviews. The seven newest all have replies.",
-    "s": "Google · read Dec 15"
+    "a": "4.4 stars from 122 Google reviews. The seven newest all have replies.",
+    "s": "Google · read Dec 16"
    },
    {
     "k": "ai",
@@ -641,10 +651,10 @@
     "s": "LocalLift Live"
    }
   ],
-  "line": "Specials (their own sites Dec 15): The Flats up to 8 weeks free plus fees waived on a same day lease, SanTan by Baron up to 8 weeks free, Redstone up to 8 weeks free on move ins within 21 days.",
-  "briefSrc": "Rival websites 12/15 · market data 11/20 · Elevation SanTan website 12/15 · Google Dec 15",
-  "checked": "Dec 4",
-  "checkedIso": "2026-12-04"
+  "line": "Specials (their own sites Dec 16): The Flats up to 8 weeks free plus fees waived on a same day lease, SanTan by Baron up to 8 weeks free, Redstone up to 8 weeks free on move ins within 21 days.",
+  "briefSrc": "Rival websites 12/16 · market data 11/20 · Elevation SanTan website 12/16 · Google Dec 16",
+  "checked": "Dec 16",
+  "checkedIso": "2026-12-16"
  },
  "uploadUrl": "https://www.dropbox.com/request/tarrxzwgs7sfi06vmdc0",
  "dbxFolder": "Elevation SanTan",
@@ -707,25 +717,33 @@
   }
  ],
  "team": {
-  "month": "November",
-  "updated": "Nov 25",
+  "month": "December",
+  "updated": "Dec 16",
   "rows": [],
   "total": 0,
   "shoutouts": [
+   {
+    "name": "Michelle",
+    "who": "Wanda G.",
+    "stars": 5,
+    "date": "Dec 15",
+    "quote": "They are always so nice and helpful!",
+    "link": "https://www.google.com/maps/place/?q=place_id:ChIJy6RcQwerK4cREMsjY-w7B3c"
+   },
+   {
+    "name": "Chris",
+    "who": "Wanda G.",
+    "stars": 5,
+    "date": "Dec 15",
+    "quote": "They are always so nice and helpful!",
+    "link": "https://www.google.com/maps/place/?q=place_id:ChIJy6RcQwerK4cREMsjY-w7B3c"
+   },
    {
     "name": "Kristina",
     "who": "Nick G.",
     "stars": 5,
     "date": "Oct 6",
     "quote": "Thank you to Kristina and the front office staff",
-    "link": "https://www.google.com/maps/place/?q=place_id:ChIJy6RcQwerK4cREMsjY-w7B3c"
-   },
-   {
-    "name": "Chris",
-    "who": "Rayna J.",
-    "stars": 5,
-    "date": "Oct 4",
-    "quote": "Chris was super helpful and quick",
     "link": "https://www.google.com/maps/place/?q=place_id:ChIJy6RcQwerK4cREMsjY-w7B3c"
    }
   ]
