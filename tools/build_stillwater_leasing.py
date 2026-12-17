@@ -36,7 +36,7 @@ css=recolor(css)
 css+="h1,h2,h3{font-family:Belgrano,Georgia,serif;font-weight:400;letter-spacing:0}.plan b,.plan .pr,.offer small{font-family:Montserrat,Inter,system-ui,sans-serif}\n"
 sp=U.get('specialShort') or T['offer']
 offer_p='Plus $1,200 off move in in Buildings 1 and 2. The leasing team confirms which homes qualify and the lease term.' if 'Buildings 1 and 2' in T['offer'] else 'The leasing team confirms which homes qualify.'
-plans=[('Studio',pr.get('studio from')),('1 bedroom',pr.get('1 bedroom from')),('2 bedroom',pr.get('2 bedroom from'))]
+plans=[('Studio',pr.get('studio from')),('1 bedroom',pr.get('1 bedroom from')),('2 bedroom',pr.get('2 bedroom from')),('3 bedroom',pr.get('3 bedroom from'))]
 plan_html=''.join(f'<div class="plan"><b>{n}</b><div class="pr">{v}<i>starting at</i></div><span>Base rent</span></div>' for n,v in plans if v)
 show=U['showoff']
 page=f'''<!DOCTYPE html>
@@ -130,7 +130,7 @@ $('#share').addEventListener('click',function(){{var d={{title:'Stillwater Lakes
 // live prices and special from the morning refresh
 fetch('../../../live/stillwater-k4p7/data.json',{{cache:'no-store'}}).then(function(r){{return r.json()}}).then(function(d){{var t=d&&d.talk,u=d&&d.compete&&d.compete.us;if(!t)return;
  var s=u&&u.specialShort||'';if(s&&!/no special/i.test(s)){{$('#offH').textContent=s;$('#offP').textContent=/Buildings 1 and 2/.test(t.offer||'')?'Plus $1,200 off move in in Buildings 1 and 2. The leasing team confirms which homes qualify and the lease term.':'The leasing team confirms which homes qualify.'}}else if(/no special/i.test(t.offer||'')){{$('#offH').textContent='Ask about this month\\'s specials';$('#offP').textContent='Specials change often. The leasing team will share what is available today.'}}
- var m={{'studio from':'Studio','1 bedroom from':'1 bedroom','2 bedroom from':'2 bedroom'}},h='';(t.prices||[]).forEach(function(p){{if(m[p[1]])h+='<div class="plan"><b>'+m[p[1]]+'</b><div class="pr">'+p[0]+'<i>starting at</i></div><span>Base rent</span></div>'}});if(h)$('#plans').innerHTML=h;
+ var m={{'studio from':'Studio','1 bedroom from':'1 bedroom','2 bedroom from':'2 bedroom','3 bedroom from':'3 bedroom'}},h='';(t.prices||[]).forEach(function(p){{if(m[p[1]])h+='<div class="plan"><b>'+m[p[1]]+'</b><div class="pr">'+p[0]+'<i>starting at</i></div><span>Base rent</span></div>'}});if(h)$('#plans').innerHTML=h;
  if(t.checked)$('#asof').firstChild.textContent='Starting base rents from livestillwaterlakes.com on '+t.checked+', 2026, and they change often. '}}).catch(function(){{}});
 }})();
 </script>
