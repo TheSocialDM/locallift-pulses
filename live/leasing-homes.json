@@ -35,12 +35,17 @@
     ],
     [
      "1 bedroom",
-     "$1,552",
+     "$1,424",
      "Base rent"
     ],
     [
      "2 bedroom",
      "$1,902",
+     "Base rent"
+    ],
+    [
+     "3 bedroom",
+     "$2,354",
      "Base rent"
     ]
    ],

@@ -1,14 +1,22 @@
 {
  "property": "Cuvee",
  "city": "Glendale, Arizona",
- "updated": "2026-12-16T06:07:00-07:00",
- "updatedLabel": "Dec 16, 6:07 am Phoenix time",
+ "updated": "2026-12-17T07:30:00-07:00",
+ "updatedLabel": "Dec 17, 7:30 am Phoenix time",
  "rv": {
   "rating": "3.4",
   "count": "106",
   "vs": "Rival scores come from review sites, not Google. Every ask grows our Google count."
  },
  "feed": [
+  {
+   "src": "Cuvee website",
+   "date": "Dec 16",
+   "tone": "info",
+   "title": "Our special is now up to 12 weeks free",
+   "body": "livecuvee.com now shows up to 12 weeks free (was up to 11) plus 6 months free parking, limited time. That matches the up to 12 weeks at Broadstone Westgate, Glen 91 and Prose Desert River.",
+   "action": "Lead with up to 12 weeks free plus 6 months free parking, then compare totals on the same term."
+  },
   {
    "src": "Google reviews",
    "date": "Dec 16",
@@ -21,8 +29,8 @@
    "src": "Cuvee website",
    "date": "Dec 16",
    "tone": "info",
-   "title": "Our offer: up to 11 weeks free plus 6 months free parking",
-   "body": "livecuvee.com shows up to 11 weeks free plus 6 months free parking, limited time. 1 bedroom homes from $1,294 (Petit Verdot A6) and 2 bedroom homes from $1,650 (Malbec B2).",
+   "title": "Our offer: up to 12 weeks free plus 6 months free parking",
+   "body": "livecuvee.com shows up to 12 weeks free plus 6 months free parking, limited time. 1 bedroom homes from $1,294 (Petit Verdot A6) and 2 bedroom homes from $1,650 (Malbec B2).",
    "action": "Ask the move in date and lease term first, then confirm which homes qualify with your manager."
   },
   {
@@ -31,7 +39,7 @@
    "tone": "info",
    "title": "Prose Desert River added a $250 gift card",
    "body": "Read Dec 11: Prose Desert River now shows up to 12 weeks free base rent plus a $250 gift card with move in by Jan 15, 2027. Broadstone Westgate (up to 12 weeks free plus up to $1,500 off move in on 2 bedrooms) and Glen 91 (12 weeks free on 1 bedrooms, 10 on 2 bedrooms) are unchanged.",
-   "action": "Ours is up to 11 weeks free plus 6 months free parking. Ask which homes and lease terms their offer covers."
+   "action": "Ours is up to 12 weeks free plus 6 months free parking. Ask which homes and lease terms their offer covers."
   }
  ],
  "tiles": [
@@ -115,7 +123,7 @@
  "talk": {
   "checked": "Dec 16",
   "checkedIso": "2026-12-16",
-  "offer": "Up to 11 weeks free plus 6 months free parking, limited time. Ask your manager which homes and lease terms qualify.",
+  "offer": "Up to 12 weeks free plus 6 months free parking, limited time. Ask your manager which homes and lease terms qualify.",
   "prices": [
    [
     "$1,294",
@@ -189,7 +197,7 @@
      [
       "Special",
       "Up to 12 weeks free plus up to $1,500 off on 2 bedrooms, move in by Dec 31",
-      "Up to 11 weeks free plus 6 months free parking",
+      "Up to 12 weeks free plus 6 months free parking",
       "ask"
      ],
      [
@@ -243,7 +251,7 @@
      [
       "Special",
       "12 weeks free on 1 bedrooms, fees waived on look and lease",
-      "Up to 11 weeks free plus 6 months free parking",
+      "Up to 12 weeks free plus 6 months free parking",
       "ask"
      ],
      [
@@ -297,7 +305,7 @@
      [
       "Special",
       "Up to 12 weeks free + $250 gift card, move in by Jan 15",
-      "Up to 11 weeks free plus 6 months free parking",
+      "Up to 12 weeks free plus 6 months free parking",
       "ask"
      ],
      [
@@ -333,7 +341,7 @@
    }
   ],
   "us": {
-   "special": "Up to 11 weeks free plus 6 months free parking, limited time. Ask your manager which homes and lease terms qualify.",
+   "special": "Up to 12 weeks free plus 6 months free parking, limited time. Ask your manager which homes and lease terms qualify.",
    "from": [
     [
      "$1,294",
@@ -357,7 +365,7 @@
     "Covered and garage parking",
     "Quartz kitchens with stainless appliances"
    ],
-   "specialShort": "up to 11 weeks free plus 6 months free parking",
+   "specialShort": "up to 12 weeks free plus 6 months free parking",
    "ends": "limited time",
    "basis": "Rival rents are averages in the market data (Oct 23 to Nov 21), compared with Cuvee's average. Lease terms differ by community, so confirm the term before quoting a difference.",
    "avg": [
@@ -385,7 +393,7 @@
     "src": "prosedesertriver.com",
     "headline": "Prose Desert River added a $250 gift card",
     "detail": "Their homepage now shows up to 12 weeks free base rent plus a $250 gift card with move in by Jan 15, 2027.",
-    "say": "Ours is up to 11 weeks free plus 6 months free parking. Ask which homes and lease terms their offer covers."
+    "say": "Ours is up to 12 weeks free plus 6 months free parking. Ask which homes and lease terms their offer covers."
    }
   ]
  },
@@ -424,7 +432,7 @@
   ],
   "sr": [],
   "pts": [
-   "Our offer: up to 11 weeks free plus 6 months free parking. Confirm which homes qualify with your manager.",
+   "Our offer: up to 12 weeks free plus 6 months free parking. Confirm which homes qualify with your manager.",
    "Move in cost is $325 ($75 application plus $250 admin), the highest of 11 communities. Glen 91 and Alexan Park West waive fees on a look and lease.",
    "Lead with the rooftop terrace over Westgate, two pools with firepits, the game room and the pet spa."
   ],
@@ -478,18 +486,17 @@
    },
    {
     "lab": "SPECIALS WATCH",
-    "c": "warn",
     "p": [
      "m",
      "Measured"
     ],
-    "h": "Our up to 11 weeks free is up against up to 12 nearby",
-    "b": "Broadstone Westgate, Glen 91 and Prose Desert River all advertise up to 12 weeks free.",
+    "h": "Our up to 12 weeks free now matches the best nearby",
+    "b": "Broadstone Westgate, Glen 91 and Prose Desert River also advertise up to 12 weeks free. Ours adds 6 months free parking.",
     "src": "Broadstone, Glen 91, Prose and Cuvee websites 12/16 · Copper Falls market data 11/21",
     "list": [
      [
       "Cuvee",
-      "Up to 11 weeks free plus 6 months free parking",
+      "Up to 12 weeks free plus 6 months free parking",
       "me"
      ],
      [
@@ -597,7 +604,7 @@
    {
     "k": "specials",
     "q": "What specials are rivals running?",
-    "a": "Broadstone Westgate: up to 12 weeks free base rent plus up to $1,500 off move in on 2 bedrooms, move in by Dec 31. Glen 91: 12 weeks free on 1 bedrooms, 10 on 2 bedrooms, fees waived on look and lease. Prose Desert River: up to 12 weeks free base rent plus a $250 gift card with move in by Jan 15. Ours: up to 11 weeks free plus 6 months free parking.",
+    "a": "Broadstone Westgate: up to 12 weeks free base rent plus up to $1,500 off move in on 2 bedrooms, move in by Dec 31. Glen 91: 12 weeks free on 1 bedrooms, 10 on 2 bedrooms, fees waived on look and lease. Prose Desert River: up to 12 weeks free base rent plus a $250 gift card with move in by Jan 15. Ours: up to 12 weeks free plus 6 months free parking.",
     "s": "Rival websites 12/16 · Cuvee website 12/16"
    },
    {
