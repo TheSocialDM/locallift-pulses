@@ -79,7 +79,7 @@ h1,h2,h3{font-family:Belgrano,Georgia,serif;font-weight:400;letter-spacing:0}.pl
   <section class="offer" id="offer">
     <small>Current specials</small>
     <h2 id="offH">2 months free (50% off 4 months on a 15 month lease)</h2>
-    <p id="offP">Plus $1,200 off move in in Buildings 1 and 2. The leasing team confirms which homes qualify and the lease term.</p>
+    <p id="offP">Plus $1,200 off in Buildings 1 and 2 with move in by Jan 4. The leasing team confirms which homes qualify and the lease term.</p>
     <a class="btn" href="https://www.livestillwaterlakes.com/floorplans" target="_blank" rel="noopener">See available homes</a>
   </section>
 
@@ -133,7 +133,7 @@ $('#vcf').href='data:text/vcard;charset=utf-8,'+encodeURIComponent(v);
 $('#share').addEventListener('click',function(){var d={title:'Stillwater Lakes in Kissimmee',text:'Take a look at Stillwater Lakes with me.',url:url};var cp=function(){var w;try{w=(navigator.clipboard&&window.isSecureContext)?navigator.clipboard.writeText(url):Promise.reject()}catch(x){w=Promise.reject()}w.then(function(){toast('Link copied. Paste it in a text.')},function(){window.prompt('Copy this link',url)})};var mob=!!(window.matchMedia&&matchMedia('(pointer:coarse)').matches);if(navigator.share&&mob){navigator.share(d).catch(function(e){if(!e||e.name!=='AbortError')cp()})}else{cp()}});
 // live prices and special from the morning refresh
 fetch('../../../live/stillwater-k4p7/data.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){var t=d&&d.talk,u=d&&d.compete&&d.compete.us;if(!t)return;
- var s=u&&u.specialShort||'';if(s&&!/no special/i.test(s)){$('#offH').textContent=s;$('#offP').textContent=/Buildings 1 and 2/.test(t.offer||'')?'Plus $1,200 off move in in Buildings 1 and 2. The leasing team confirms which homes qualify and the lease term.':'The leasing team confirms which homes qualify.'}else if(/no special/i.test(t.offer||'')){$('#offH').textContent='Ask about this month\'s specials';$('#offP').textContent='Specials change often. The leasing team will share what is available today.'}
+ var s=u&&u.specialShort||'';if(s&&!/no special/i.test(s)){$('#offH').textContent=s;$('#offP').textContent=/Buildings 1 and 2/.test(t.offer||'')?'Plus $1,200 off in Buildings 1 and 2 with move in by Jan 4. The leasing team confirms which homes qualify and the lease term.':'The leasing team confirms which homes qualify.'}else if(/no special/i.test(t.offer||'')){$('#offH').textContent='Ask about this month\'s specials';$('#offP').textContent='Specials change often. The leasing team will share what is available today.'}
  var m={'studio from':'Studio','1 bedroom from':'1 bedroom','2 bedroom from':'2 bedroom','3 bedroom from':'3 bedroom'},h='';(t.prices||[]).forEach(function(p){if(m[p[1]])h+='<div class="plan"><b>'+m[p[1]]+'</b><div class="pr">'+p[0]+'<i>starting at</i></div><span>Base rent</span></div>'});if(h)$('#plans').innerHTML=h;
  if(t.checked)$('#asof').firstChild.textContent='Starting base rents from livestillwaterlakes.com on '+t.checked+', 2026, and they change often. '}).catch(function(){});
 })();
