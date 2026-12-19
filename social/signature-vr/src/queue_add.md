@@ -500,3 +500,64 @@ What would your three numbers be?
 Curious what Google's AI says about agents in your area? Free AI Visibility Report in the first comment.
 
 #YearInReview #RealEstateAgent #RealtorTips #RealEstateMarketing #LocalExpert
+
+## 2026-12-29 | signature-vr-2026-12-29.png | Curious what Google's AI says about agents in your area? Free AI Visibility Report: https://localliftsignature.com/
+Does your website say where you actually work?
+
+Many agent websites talk about service, experience and results, then never name a single neighborhood. A visitor has to guess. So can search tools trying to understand where you work.
+
+Try this on your about page: name the neighborhoods you actually sell in, in plain words, and add one sentence about what you know there that a stranger would not. The park everyone walks to on Saturday mornings, the street with the best old trees, the coffee shop that is always full.
+
+Which neighborhood would you name first?
+
+Curious what Google's AI says about agents in your area? Free AI Visibility Report in the first comment.
+
+#RealEstateAgent #AISearch #RealtorTips #LocalExpert #RealEstateMarketing
+
+## 2026-12-30 | signature-vr-2026-12-30.png | none
+One last errand for 2026: a slow walk through the neighborhood you know best.
+
+Not to knock on doors. Just to notice. The bakery that opened in the spring. The corner that has been under construction since summer. The street where three porches have fresh paint.
+
+Write it all down. Every one of those details is a January post, a better answer to a buyer's question, or a reason to text a past client who lives two blocks away.
+
+What changed most in your area this year?
+
+#NeighborhoodLove #RealtorLife #LocalExpert #AgentLife #RealEstateAgent
+
+## 2026-12-31 | signature-vr-2026-12-31.png | none
+Happy New Year's Eve.
+
+Thank you for the questions you asked this year. So many of our posts started with one of them, and every one made the next post better.
+
+However you spend tonight, at a party, on the couch, or asleep well before midnight, we hope 2027 is good to you.
+
+#NewYearsEve #HappyNewYear #Grateful
+
+## 2027-01-01 | signature-vr-2027-01-01.png | none
+Happy New Year.
+
+A new calendar, and the same gratitude for the people who make this work good: the clients who trust you, the partners who pick up the phone, and everyone cheering from the sidelines.
+
+We hope 2027 brings you good health, good days and a few happy surprises.
+
+What are you most looking forward to this year?
+
+#HappyNewYear #NewYearsDay #NewYear2027
+
+## 2027-01-02 | signature-vr-2027-01-02.png | See what Google's AI says about agents in your area with a free AI Visibility Report: https://localliftsignature.com/
+January plans are easy to make in December. Posting every week is harder by the third week of January.
+
+That is usually when the showings stack up, the phone gets busy, and the content calendar quietly slips.
+
+LocalLift Signature does the posting work for you:
+12 original, locally researched topics a month
+Adapted for Instagram, Facebook, LinkedIn and Google Business Profile
+Your branding and brokerage details on every post
+Fully managed, for $199 a month
+
+You take the calls and run the deals. We keep the posts going out.
+
+The free AI Visibility Report shows what Google's AI says about agents in your area. Link in the first comment.
+
+#RealEstateMarketing #RealtorMarketing #LocalLiftSignature #RealEstateAgent #NewYear

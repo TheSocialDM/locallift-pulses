@@ -32,7 +32,7 @@ INK='#121110'; PAPER='#F4EFE6'; GOLD='#B39257'; RED='#B23A2E'
 
 def A(d):  # photo top, paper bottom
     return f"""<div style="height:1350px;background:{PAPER};position:relative">
-<div style="height:{d.get('ph',700)}px;background:url({ph(d['img'])}) center {d.get('pos','50%')}/cover"></div>
+<div style="height:{d.get('ph',700)}px;background:url({ph(d['img'])}) {d.get('bgpos','center '+d.get('pos','50%'))}/cover"></div>
 <div style="padding:62px 72px 0">
 <div class=eb style="color:{RED}">{d['eb']}</div>
 <div class=h style="font-size:{d.get('fs',112)}px;color:{INK};margin-top:28px">{d['h']}</div>
@@ -147,6 +147,12 @@ POSTS = {
  '2026-12-27': (B, dict(img=5979439, pos='center 30%', eb='The week between', fs=118, h='Nobody knows<br><i>what day it is.</i>', p='One slow morning before the new year starts asking for things.')),
  '2026-12-28': (D, dict(img=9159641, eb='Year end post idea', fs=120, ph=480, pos='center 40%', h='Your 2026<br><i>in three numbers.</i>',
      card=num_list([('01', 'Homes you helped close'), ('02', 'Neighborhoods you worked'), ('03', 'First time buyers who got their keys')]))),
+ '2026-12-29': (C, dict(img=7663519, pos='30% center', eb='Your website', fs=100, top=790, h='Name the neighborhoods<br><i>you actually sell in.</i>', p='If your site never says where you work, people and search tools are left to guess.')),
+ '2026-12-30': (A, dict(img=35635284, pos='40%', ph=700, eb='One last walk of 2026', fs=108, h='Notice what changed<br><i>this year.</i>', p='New shops, fresh paint, new construction. Write it down for January.')),
+ '2026-12-31': (B, dict(img=3171762, pos='center 40%', nourl=1, eb='December 31', fs=140, h='Thank you<br><i>for 2026.</i>', p='See you in the new year.')),
+ '2027-01-01': (A, dict(img=14710853, pos='35%', ph=760, nourl=1, eb='January 1, 2027', fs=140, h='Happy <i>New Year.</i>', p='Thank you for being here. Wishing you a good year ahead.')),
+ '2027-01-02': (D, dict(img=7734597, eb='LocalLift Signature, $199 a month', fs=104, ph=640, pos='center 20%', h='You run the deals.<br><i>We keep the posts going.</i>',
+     card="<div class=p style='color:#2a2725;margin-top:34px;max-width:900px'>12 original, locally researched topics a month for Instagram, Facebook, LinkedIn and Google Business Profile. Fully managed.</div>")),
 }
 
 async def main(only=None):
