@@ -21,12 +21,12 @@ T['w1-hours'] = S(f'''
 
 # Dec 21  listing photos  (photo top, paper panel)
 T['w2-photos'] = S(f'''
-<div class="photo" style="left:0;top:0;width:1080px;height:620px;{ph('sofa','center 55%')}"></div>
+<div class="photo" style="left:0;top:0;width:1080px;height:620px;{ph('balconies','center 40%')}"></div>
 <div class="mono" style="position:absolute;left:80px;top:80px;font-size:24px;color:#FAFAF8;background:rgba(14,14,14,.55);padding:10px 14px">Listing photos</div>
 <div class="bod" style="position:absolute;left:76px;top:675px;width:930px;font-size:70px;line-height:1.06;color:#0E0E0E">Your next listing photo needs <span class="it red">daylight,</span> not a shoot.</div>
 <div style="position:absolute;left:80px;right:80px;top:950px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px">
  <div style="border-top:3px solid #0E0E0E;padding-top:16px"><div class="mono" style="font-size:24px;color:#D2321E">01</div><div style="margin-top:8px;font-size:30px;line-height:1.25;color:#0E0E0E">Open the curtains</div></div>
- <div style="border-top:3px solid #0E0E0E;padding-top:16px"><div class="mono" style="font-size:24px;color:#D2321E">02</div><div style="margin-top:8px;font-size:30px;line-height:1.25;color:#0E0E0E">Shoot from the doorway</div></div>
+ <div style="border-top:3px solid #0E0E0E;padding-top:16px"><div class="mono" style="font-size:24px;color:#D2321E">02</div><div style="margin-top:8px;font-size:30px;line-height:1.25;color:#0E0E0E">Shoot from the doorway at chest height</div></div>
  <div style="border-top:3px solid #0E0E0E;padding-top:16px"><div class="mono" style="font-size:24px;color:#D2321E">03</div><div style="margin-top:8px;font-size:30px;line-height:1.25;color:#0E0E0E">Label models as models</div></div>
 </div>
 {foot('sdm', False)}
@@ -36,12 +36,12 @@ T['w2-photos'] = S(f'''
 T['w3-moments'] = S(f'''
 <div style="position:absolute;left:0;top:0;width:1080px;height:800px;background:#D2321E"></div>
 <div class="mono" style="position:absolute;left:80px;top:80px;font-size:24px;color:#FAFAF8">Content ideas</div>
-<div class="anton" style="position:absolute;left:76px;top:140px;font-size:150px;line-height:.94;color:#FAFAF8">Small<br>moments.<br><span style="color:#0E0E0E">Real posts.</span></div>
+<div class="bod" style="position:absolute;left:76px;top:150px;width:940px;font-size:120px;line-height:1.02;color:#FAFAF8">Small moments.<br><span class="it" style="color:#0E0E0E">Real posts.</span></div>
 <div class="news" style="position:absolute;left:80px;top:640px;width:900px;font-size:36px;line-height:1.25;color:#FAFAF8">Real moments often feel more trustworthy than a polished promo.</div>
 <div class="news it" style="position:absolute;left:80px;top:850px;font-size:50px;line-height:1.1;color:#FAFAF8">Worth a post this week:</div>
 <div style="position:absolute;left:80px;top:940px;display:flex;flex-wrap:wrap;gap:14px;width:920px">
  <span style="border:2px solid rgba(250,250,248,.45);color:#FAFAF8;font-size:28px;padding:10px 18px">Lobby lights going up</span>
- <span style="border:2px solid rgba(250,250,248,.45);color:#FAFAF8;font-size:28px;padding:10px 18px">First coffee before open</span>
+ <span style="border:2px solid rgba(250,250,248,.45);color:#FAFAF8;font-size:28px;padding:10px 18px">First coffee before opening</span>
  <span style="border:2px solid rgba(250,250,248,.45);color:#FAFAF8;font-size:28px;padding:10px 18px">Package room after the rush</span>
 </div>
 {foot('sdm', True)}
@@ -50,7 +50,7 @@ T['w3-moments'] = S(f'''
 # Dec 25  Christmas  (photo top, black panel)
 T['w4-christmas'] = S(f'''
 <div class="photo" style="left:0;top:0;width:1080px;height:820px;{ph('table','center 45%')}"></div>
-<div style="position:absolute;left:0;top:620px;width:1080px;height:200px;background:linear-gradient(180deg,rgba(14,14,14,0),#0E0E0E)"></div>
+<div style="position:absolute;left:0;top:520px;width:1080px;height:300px;background:linear-gradient(180deg,rgba(14,14,14,0),#0E0E0E)"></div>
 <div style="position:absolute;left:0;top:820px;width:1080px;height:530px;background:#0E0E0E"></div>
 <div class="mono" style="position:absolute;left:80px;top:80px;font-size:24px;color:#FAFAF8;background:rgba(14,14,14,.55);padding:10px 14px">December 25</div>
 <div class="bod it" style="position:absolute;left:74px;top:690px;font-size:118px;line-height:1;color:#FAFAF8">Merry <span class="red">Christmas</span></div>
