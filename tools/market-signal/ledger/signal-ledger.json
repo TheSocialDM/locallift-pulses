@@ -270,8 +270,8 @@
      "date_status": "Estimated",
      "owner": "LocalLift research desk",
      "outcome": "Too early",
-     "last_checked": "2026-12-13",
-     "evidence": "Yardi Phoenix blog page still shows the September 2026 report (Oct 5, 2026) on Dec 6: asking rent $1,529, down 2.1% year over year. Dec 13: Yardi pages refused WebFetch or served a stored 2023 copy; Yardi's Dec 9 November press release has no Phoenix figure. Secondary coverage (CRE Daily, Dec 8) reports Phoenix annual rent change at minus 0.1% in November; held as MS-H04."
+     "last_checked": "2026-12-20",
+     "evidence": "Dec 20: Yardi Phoenix page still shows the September 2026 report (Oct 5, 2026). Too early."
     },
     {
      "indicator": "RealPage Q4 2026 data update: Phoenix annual rent change and occupancy",
@@ -473,14 +473,20 @@
      "date": "2026-12-17",
      "date_status": "Confirmed (stated in the October release)",
      "owner": "LocalLift research desk",
-     "outcome": "Pending"
+     "outcome": "Not confirmed",
+     "last_checked": "2026-12-20",
+     "figure": "5+ starts 389,000 (revised October 427,000; down 8.9% plus or minus 31.7% month over month; up 3.7% plus or minus 31.4% year over year). 5+ permits 396,000 (down 15.9% from October 471,000; down 11.6% from November 2025 448,000).",
+     "evidence": "Census Bureau and HUD, New Residential Construction, November 2026 (CB26-201, Dec 17, 2026), read on census.gov Dec 20: https://www.census.gov/construction/nrc/pdf/newresconst_202611.pdf . Starts fell below 400,000 and permits did not recover above 500,000."
     },
     {
      "indicator": "Census West region total starts, November 2026: still below the year earlier level while single family rises?",
      "date": "2026-12-17",
      "date_status": "Confirmed",
      "owner": "LocalLift research desk",
-     "outcome": "Pending"
+     "outcome": "Not confirmed",
+     "last_checked": "2026-12-20",
+     "figure": "West total starts 278,000, up 24.7% (plus or minus 21.7%) from October and up 10.3% (plus or minus 33.9%) from November 2025; West permits 249,000, down 25.9% year over year.",
+     "evidence": "Census Bureau and HUD, New Residential Construction, November 2026 (CB26-201, Dec 17, 2026), read on census.gov Dec 20: https://www.census.gov/construction/nrc/pdf/newresconst_202611.pdf . West starts were above the year earlier level (change inside the margin of error)."
     },
     {
      "indicator": "Yardi Matrix Phoenix report, next edition: units under construction (24,400 in September report)",
@@ -488,8 +494,8 @@
      "date_status": "Estimated",
      "owner": "LocalLift research desk",
      "outcome": "Too early",
-     "last_checked": "2026-12-13",
-     "evidence": "Yardi Phoenix blog page still shows the September 2026 report (Oct 5, 2026): 24,400 units under construction. No newer Phoenix edition yet. Dec 13: Yardi pages refused WebFetch or served a stored 2023 copy; Yardi's Dec 9 November press release has no Phoenix figure. Secondary coverage (CRE Daily, Dec 8) reports Phoenix annual rent change at minus 0.1% in November; held as MS-H04."
+     "last_checked": "2026-12-20",
+     "evidence": "Dec 20: Yardi Phoenix page still shows the September 2026 report (Oct 5, 2026). Too early."
     }
    ],
    "outcome": "Pending",
@@ -518,6 +524,11 @@
      "time": "2026-12-13T08:10:00-07:00",
      "who": "LocalLift research desk (Q, scheduled weekly build)",
      "why": "Dec 13 recheck of checkpoint 3: still no Phoenix figure on a public Yardi page; Too early."
+    },
+    {
+     "time": "2026-12-20T07:30:00-07:00",
+     "who": "LocalLift research desk (Q, scheduled weekly build)",
+     "why": "Graded the two Dec 17 Census checkpoints: both Not confirmed, figures recorded."
     }
    ]
   },
@@ -589,8 +600,8 @@
      "date_status": "Internal deadline",
      "owner": "LocalLift research desk",
      "outcome": "Pending",
-     "last_checked": "2026-12-13",
-     "evidence": "WebFetch permission refused twice on Dec 6. Held. Dec 13: search did not surface RealPage's November update page; not read; still held."
+     "last_checked": "2026-12-20",
+     "evidence": "WebFetch permission refused twice on Dec 6. Held. Dec 13: search did not surface RealPage's November update page; not read; still held. Dec 20: RealPage November data update page (https://www.realpage.com/analytics/november-2026-us-data-update/, dated Dec 4) is listed on realpage.com/analytics but WebFetch permission timed out twice; still held."
     }
    ],
    "revisions": [
@@ -603,6 +614,11 @@
      "time": "2026-12-13T08:10:00-07:00",
      "who": "LocalLift research desk (Q, scheduled weekly build)",
      "why": "Dec 13 retry: RealPage November page not found or readable; still held."
+    },
+    {
+     "time": "2026-12-20T07:30:00-07:00",
+     "who": "LocalLift research desk (Q, scheduled weekly build)",
+     "why": "Dec 20: RealPage November data update page (https://www.realpage.com/analytics/november-2026-us-data-update/, dated Dec 4) is listed on realpage.com/analytics but WebFetch permission timed out twice; still held."
     }
    ]
   },
@@ -632,8 +648,8 @@
      "date_status": "Internal deadline",
      "owner": "LocalLift research desk",
      "outcome": "Too early",
-     "last_checked": "2026-12-13",
-     "evidence": " Dec 13: search did not surface RealPage's November update page; not read; still held."
+     "last_checked": "2026-12-20",
+     "evidence": " Dec 13: search did not surface RealPage's November update page; not read; still held. Dec 20: same as MS-H03, page not readable unattended; still held."
     },
     {
      "indicator": "Apartment List December data: city of Phoenix year over year (minus 2.1% in November)",
@@ -667,6 +683,11 @@
      "time": "2026-12-13T08:10:00-07:00",
      "who": "LocalLift research desk (Q, scheduled weekly build)",
      "why": "Dec 13 retry: RealPage November page not found or readable; still held."
+    },
+    {
+     "time": "2026-12-20T07:30:00-07:00",
+     "who": "LocalLift research desk (Q, scheduled weekly build)",
+     "why": "Dec 20: same as MS-H03, page not readable unattended; still held."
     }
    ]
   },
@@ -682,7 +703,8 @@
      "date_status": "Internal deadline",
      "owner": "LocalLift research desk",
      "outcome": "Pending",
-     "last_checked": "2026-12-13"
+     "last_checked": "2026-12-20",
+     "evidence": "Dec 20: Yardi Phoenix page still shows the September 2026 report (Oct 5, 2026); no newer Phoenix figure on Yardi's own page. Still held."
     }
    ],
    "revisions": [
@@ -690,6 +712,11 @@
      "time": "2026-12-13T08:10:00-07:00",
      "who": "LocalLift research desk (Q, scheduled weekly build)",
      "why": "Logged as held: secondary only."
+    },
+    {
+     "time": "2026-12-20T07:30:00-07:00",
+     "who": "LocalLift research desk (Q, scheduled weekly build)",
+     "why": "Dec 20: Yardi Phoenix page still shows the September 2026 report (Oct 5, 2026); no newer Phoenix figure on Yardi's own page. Still held."
     }
    ]
   },
@@ -732,7 +759,10 @@
      "date": "2026-12-17",
      "date_status": "Confirmed (Census schedule)",
      "owner": "LocalLift research desk",
-     "outcome": "Pending"
+     "outcome": "Confirmed",
+     "last_checked": "2026-12-20",
+     "figure": "Released on schedule Dec 17: 5+ starts 389,000; 5+ permits 396,000; 5+ completions 361,000 (down 14.3% plus or minus 22.6% year over year).",
+     "evidence": "Census Bureau and HUD, New Residential Construction, November 2026 (CB26-201, Dec 17, 2026), read on census.gov Dec 20: https://www.census.gov/construction/nrc/pdf/newresconst_202611.pdf"
     },
     {
      "indicator": "BLS CPI December 2026 (national) and Phoenix area two months ending December",
@@ -747,6 +777,68 @@
      "time": "2026-12-13T08:10:00-07:00",
      "who": "LocalLift research desk (Q, scheduled weekly build)",
      "why": "Created. Fact checker FIX 4 (NMHC survey title, Montage proof wording, checkpoint line, tour time) and editor FIX 23 (repeat hooks, A or B questions, Arizona first, Michael checks), all applied before loading."
+    },
+    {
+     "time": "2026-12-20T07:30:00-07:00",
+     "who": "LocalLift research desk (Q, scheduled weekly build)",
+     "why": "Recorded the Census November release checkpoint (released on schedule; figures logged). Used in No. 09 week posts Dec 26."
+    }
+   ]
+  },
+  {
+   "id": "MS-009",
+   "status": "Built Dec 20, 2026; Melanie Market Signal post (image) in Metricool Thu Dec 24 8:11 AM (477029722) with daily posts through Dec 30; Pillar page Dec 24 to 30 auto publish; LocalLift page Wed Dec 30 12:41 PM (477032844); Michael's post for approval Mon Dec 28 7:41 AM (477033009)",
+   "edition": "No. 09",
+   "finding": "RealPage Analytics, Concession use rises in every U.S. region, led by the Northeast (Meggan Taylor, Dec 16, 2026): concessions offered on 15.3% of stabilized units in November, up 2.2 points from October; Northeast 12.5% (+2.7), South 19.6% (+2.6), Midwest 9.6% (+1.8), West 13.4% (+1.4); West average discount 11.8% (+0.4); Denver deepest average discount among the 50 largest markets at 15.6%, followed by Austin and Phoenix; South and West still below July and August readings. Supporting: Census NRC November 2026 (Dec 17): 5+ permits 396,000 (down 11.6% yoy), 5+ starts 389,000 (up 3.7% yoy, inside margin), 5+ completions 361,000 (down 14.3% yoy, inside margin); Apartment List year in review (Dec 15): vacancy 7.3% Feb to 6.9% Nov, yoy rent +0.5% Nov, forecast 2027 growth like 2017 to 2019 (about 2.5% a year).",
+   "interpretation": "Concession use broadened in November, consistent with seasonal softening; Phoenix's deep average discount may reflect a subset of communities leaning on specials rather than the whole market. October shares on the graphic are our arithmetic (November minus stated change).",
+   "confidence": "Medium: national and regional figures read on RealPage's own page; Phoenix evidence is a ranking only (no Phoenix share or discount value published); one month of data.",
+   "first_party": [
+    {
+     "source": "LocalLift portfolio",
+     "line": "Huxley Scottsdale 52% leased at takeover, 88% leased as of Nov 13 2026 (Proof bank, Dec 1 2026)",
+     "used_in": "LocalLift company page Dec 30, named; live page not opened from the cloud"
+    },
+    {
+     "source": "LocalLift portfolio",
+     "line": "Social video: reels brought in 2 leases in the first 60 days at communities we market (Proof bank, Dec 1 2026)",
+     "used_in": "Michael Dec 28, anonymized, no tool named"
+    }
+   ],
+   "checkpoints": [
+    {
+     "indicator": "RealPage December 2026 concession figures: does national concession use stay at or above 15.3%, and is Phoenix still among the deepest discounts?",
+     "date": "Mid January 2027",
+     "date_status": "Estimated",
+     "owner": "LocalLift research desk",
+     "outcome": "Pending"
+    },
+    {
+     "indicator": "Census New Residential Construction, December 2026: 5+ permits back above 400,000?",
+     "date": "2027-01-20",
+     "date_status": "Confirmed (stated in the November release)",
+     "owner": "LocalLift research desk",
+     "outcome": "Pending"
+    },
+    {
+     "indicator": "Apartment List December data: national vacancy rate at or below 6.9%; national yoy rent growth stays positive",
+     "date": "Late December 2026 to early January 2027",
+     "date_status": "Estimated",
+     "owner": "LocalLift research desk",
+     "outcome": "Pending"
+    },
+    {
+     "indicator": "BLS Phoenix area CPI, rent of primary residence, two months ending December 2026",
+     "date": "2027-01-13",
+     "date_status": "Confirmed (BLS schedule)",
+     "owner": "LocalLift research desk",
+     "outcome": "Pending"
+    }
+   ],
+   "revisions": [
+    {
+     "time": "2026-12-20T07:30:00-07:00",
+     "who": "LocalLift research desk (Q, scheduled weekly build)",
+     "why": "Created. Fact checker PASS (2 optional wording changes applied); editor FIX 17 (repeat shapes, Arizona first leads, Pillar duplicating Melanie and Michael, LocalLift angle overlap, Fair Housing word), all applied before loading."
     }
    ]
   }
