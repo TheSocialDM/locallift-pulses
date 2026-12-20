@@ -1,8 +1,8 @@
 {
  "property": "Huxley Scottsdale",
  "city": "Scottsdale, Arizona",
- "updated": "2026-12-19T05:56:00-07:00",
- "updatedLabel": "Dec 19, 5:56 am Phoenix time",
+ "updated": "2026-12-20T05:55:00-07:00",
+ "updatedLabel": "Dec 20, 5:55 am Phoenix time",
  "rv": {
   "rating": "4.5",
   "count": "29",
@@ -119,11 +119,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 18"
+  "through": "Dec 19"
  },
  "talk": {
-  "checked": "Dec 19",
-  "checkedIso": "2026-12-19",
+  "checked": "Dec 20",
+  "checkedIso": "2026-12-20",
   "offer": "Up to 11 weeks free, limited time, on select lease terms. Ask your manager which homes qualify.",
   "prices": [
    [
@@ -184,8 +184,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 19",
-  "checkedIso": "2026-12-19",
+  "checked": "Dec 20",
+  "checkedIso": "2026-12-20",
   "items": [
    {
     "name": "Broadstone Scottsdale Quarter",
@@ -241,11 +241,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 19. Fees: market data Nov 20. Huxley offer from its website Dec 19. Ratings: market data Nov 20, Huxley read on Google Dec 19.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 20. Fees: market data Nov 20. Huxley offer from its website Dec 20. Ratings: market data Nov 20, Huxley read on Google Dec 19.",
     "url": "https://www.broadstonescottsdalequarter.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 19",
-    "checkedIso": "2026-12-19"
+    "checked": "Dec 20",
+    "checkedIso": "2026-12-20"
    },
    {
     "name": "The Core Scottsdale",
@@ -301,11 +301,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 19. Fees: market data Nov 20. Huxley offer from its website Dec 19. Ratings: market data Nov 20, Huxley read on Google Dec 19.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 20. Fees: market data Nov 20. Huxley offer from its website Dec 20. Ratings: market data Nov 20, Huxley read on Google Dec 19.",
     "url": "https://www.corescottsdaleapartments.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 19",
-    "checkedIso": "2026-12-19"
+    "checked": "Dec 20",
+    "checkedIso": "2026-12-20"
    },
    {
     "name": "Residences Kierland",
@@ -361,11 +361,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 19. Fees: market data Nov 20. Huxley offer from its website Dec 19. Ratings: market data Nov 20, Huxley read on Google Dec 19.",
+    "basis": "Rents: average asking rent in the market data, Oct 22 to Nov 20. Special read on their own site Dec 20. Fees: market data Nov 20. Huxley offer from its website Dec 20. Ratings: market data Nov 20, Huxley read on Google Dec 19.",
     "url": "https://www.residenceskierland.com/",
     "feesChecked": "Nov 20",
-    "checked": "Dec 19",
-    "checkedIso": "2026-12-19"
+    "checked": "Dec 20",
+    "checkedIso": "2026-12-20"
    }
   ],
   "us": {
@@ -537,7 +537,7 @@
     ],
     "h": "Our up to 11 weeks free is the longest of these 4",
     "b": "Broadstone Scottsdale Quarter now posts up to 4 weeks free on select apartments, apply within 48 hours, and Residences Kierland up to 8 weeks plus a chance to win a $1,000 flight credit. The Core Scottsdale now posts 1 month free on a look and lease.",
-    "src": "Rival websites 12/19 · Huxley website 12/19",
+    "src": "Rival websites 12/20 · Huxley website 12/20",
     "list": [
      [
       "Huxley Scottsdale",
@@ -645,7 +645,7 @@
     "k": "specials",
     "q": "What specials are rivals running?",
     "a": "Broadstone Scottsdale Quarter: up to 4 weeks free on select apartments, apply within 48 hours. The Core Scottsdale: 1 month free on a look and lease. Residences Kierland: up to 8 weeks free plus a chance to win a $1,000 flight credit. Ours: up to 11 weeks free on select lease terms.",
-    "s": "Rival websites 12/19 · Huxley website 12/19"
+    "s": "Rival websites 12/20 · Huxley website 12/20"
    },
    {
     "k": "rivals",
@@ -672,10 +672,10 @@
     "s": "LocalLift Live"
    }
   ],
-  "line": "Specials (their own sites Dec 19): Broadstone up to 4 weeks free on select apartments, Residences Kierland up to 8 weeks free plus a $1,000 flight credit giveaway, The Core 1 month free on a look and lease.",
-  "briefSrc": "Market data 11/20 · Huxley website 12/19 · Google Dec 19",
-  "checked": "Dec 19",
-  "checkedIso": "2026-12-19"
+  "line": "Specials (their own sites Dec 20): Broadstone up to 4 weeks free on select apartments, Residences Kierland up to 8 weeks free plus a $1,000 flight credit giveaway, The Core 1 month free on a look and lease.",
+  "briefSrc": "Market data 11/20 · Huxley website 12/20 · Google Dec 19",
+  "checked": "Dec 20",
+  "checkedIso": "2026-12-20"
  },
  "uploadUrl": "https://www.dropbox.com/request/ckdrfcixo8nz461rql5h",
  "dbxFolder": "Huxley Scottsdale",
