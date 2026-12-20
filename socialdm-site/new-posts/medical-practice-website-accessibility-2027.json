@@ -1,0 +1,96 @@
+{
+ "slug": "medical-practice-website-accessibility-2027",
+ "title": "Website Accessibility for Medical Practices in 2027: What HHS's Section 504 Rule Says Now",
+ "seoTitle": "Medical Practice Website Accessibility: HHS 2027 Dates",
+ "seoDescription": "HHS moved its Section 504 web accessibility dates to May 2027 and May 2028. Who it covers, what counts, and the basics for patient pages and booking.",
+ "excerpt": "HHS extended its Section 504 web and app accessibility dates by a year. Here is what HHS says now, who it may cover, and the basics to fix on patient pages and booking before May 2027.",
+ "date": "2026-12-30",
+ "vertical": "medical",
+ "imageAlt": "A clinician in scrubs shows a tablet to a smiling patient in a bright, modern clinic waiting area",
+ "imageIdea": "Bright modern clinic waiting area with a clinician and patient looking at a tablet, no legible screens or brands.",
+ "image": "images/new/medical-practice-website-accessibility-2027.jpg",
+ "imageCredit": "Pexels photo 4266935",
+ "author": "The SocialDM Insights Team",
+ "bodyHtml": "<p>A patient who uses a screen reader lands on your website to book a first visit. The booking button is an image with no text, the intake form has fields with no labels, and the new patient packet is a scanned PDF. For many practices this is also a federal compliance question: HHS has set May 11, 2027 as the date larger recipients of its funding must have accessible websites and apps. This guide covers what HHS has actually published as of December 2026, who it applies to, and the practical basics for patient facing pages and booking. It is general information, not legal advice, so confirm how it applies to your practice with your counsel or compliance team.</p>\n<h2>What HHS requires, and what changed in 2026</h2>\n<p>On May 9, 2024, HHS published a <a href=\"https://www.federalregister.gov/documents/2024/05/09/2024-09237/nondiscrimination-on-the-basis-of-disability-in-programs-or-activities-receiving-federal-financial\">final rule under Section 504 of the Rehabilitation Act</a>, which prohibits disability discrimination in programs and activities that receive federal financial assistance. Among other things, it adopted a technical standard for web content and mobile apps. HHS's own <a href=\"https://www.hhs.gov/sites/default/files/new-requirements-accessibility-web-content-mobile-apps-kiosks.pdf\">fact sheet on the web, app and kiosk requirements</a> says: \"That standard is WCAG 2.1 Level AA.\"</p>\n<p>The rule originally gave recipients with 15 or more employees until May 11, 2026, and smaller recipients until May 10, 2027. Those dates no longer apply. On May 7, 2026, the HHS Office for Civil Rights <a href=\"https://www.hhs.gov/press-room/hhs-extends-mobile-and-web-accessibility-deadline.html\">announced an interim final rule</a> extending both dates by one year, and the rule was <a href=\"https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web\">published in the Federal Register on May 11, 2026</a>, effective May 7, 2026. As of our post date, the dates are:</p>\n<ul>\n<li><strong>Recipients with 15 or more employees:</strong> May 11, 2027.</li>\n<li><strong>Recipients with fewer than 15 employees:</strong> May 10, 2028.</li>\n</ul>\n<p>Three details from HHS's own pages matter for planning:</p>\n<ul>\n<li><strong>The duty did not pause.</strong> The interim final rule says the delay of the compliance dates \"does not relieve recipients of their other obligations under Section 504.\" The HHS announcement says the extension does not impose new obligations.</li>\n<li><strong>More rulemaking may come.</strong> The interim final rule says HHS \"plans to engage in future rulemaking related to the substantive requirements,\" and the HHS <a href=\"https://www.federalregister.gov/documents/2026/08/14/2026-16597/regulatory-agenda\">regulatory agenda published August 14, 2026</a> describes a planned proposed rule to reconsider whether some 2024 requirements could be made less burdensome. It gives no date for that proposal.</li>\n<li><strong>Nothing has been rescinded, but the extension is in court.</strong> We found no HHS notice withdrawing the web requirements. On May 21, 2026, the National Federation of the Blind <a href=\"https://nfb.org/node/16539\">filed a lawsuit</a> asking a federal court in Maryland to set aside the HHS and Justice Department extensions, arguing they were issued without the required notice and comment. As of our post date, the <a href=\"https://clearinghouse.net/case/48281/\">case record</a> shows no ruling. If a court sets the extension aside, the original dates could return, so ask your counsel how to plan for that.</li>\n</ul>\n<h2>Does this apply to your practice?</h2>\n<p>The rule applies to recipients of federal financial assistance from HHS. HHS's fact sheet lists doctors, dentists, hospitals, clinics, emergency rooms and other health care providers among the recipients it covers. Whether your own practice is a recipient depends on how it is funded, for example whether it takes Medicaid or holds HHS grants. That is a legal question; confirm it with your counsel, along with how your practice counts toward the 15 employee line.</p>\n<h2>What counts: your site, your app and the tools you send patients to</h2>\n<p>HHS's fact sheet says that, subject to certain exceptions, web content and mobile apps that recipients make available must be accessible. It lists five exceptions, including archived content, some older documents, preexisting social media posts, and third party content where the public posts it, such as comments. HHS adds that the third party exception does not apply to content posted because of contractual, licensing or other arrangements, and gives a payment processing site as an example.</p>\n<p>In our view, that line is the easiest one to miss. Your online booking page, intake form, bill pay page and patient portal login are often run by a vendor. If you send patients there to get care, treat that page as part of your website. We covered the booking path itself in <a href=\"https://www.thesocialdm.com/blog/medical-practice-online-booking-google\">our guide to appointment links and online booking</a>; accessibility is the other half of that test.</p>\n<h2>Practical basics for patient facing pages</h2>\n<p>A full WCAG 2.1 audit is work for a qualified reviewer. In our view, these five basics are the place to start, each linked to the W3C's explanation.</p>\n<ul>\n<li><strong>Alt text for images.</strong> The W3C's <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html\">non text content criterion</a> (Level A) says all non text content presented to the user has a text alternative that serves the equivalent purpose, with listed exceptions. A provider photo, a map image or a button made of an image all need words that do the same job.</li>\n<li><strong>Captions on video.</strong> The <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/captions-prerecorded.html\">prerecorded captions criterion</a> (Level A) says captions are provided for all prerecorded audio content in synchronized media.</li>\n<li><strong>Contrast you can read.</strong> The <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html\">contrast minimum criterion</a> (Level AA) sets a ratio of at least 4.5:1 for normal text and 3:1 for large text. Light gray text on white often falls short.</li>\n<li><strong>Forms with labels.</strong> The <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/labels-or-instructions.html\">labels or instructions criterion</a> (Level A) says labels or instructions are provided when content requires user input. Placeholder text that disappears when a patient starts typing is a common gap on intake and contact forms.</li>\n<li><strong>Everything works by keyboard.</strong> The <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html\">keyboard criterion</a> (Level A) says all functionality of the content is operable through a keyboard interface. Try booking an appointment on your own site without a mouse. In our view, date pickers and popups are the first places to test.</li>\n</ul>\n<p><strong>PDFs deserve their own line.</strong> HHS's exception for older documents does not cover documents currently used to take part in a program. In our view, a new patient packet or financial policy that patients must read or fill out should be offered as an accessible web page or an accessible PDF, not a scanned image of paper.</p>\n<h2>How accessibility connects to being found</h2>\n<p>This is where compliance and marketing point the same way. Google's <a href=\"https://developers.google.com/search/docs/appearance/google-images\">image guidance for Search</a> says alt text improves accessibility for people who use screen readers, and that Google uses alt text along with computer vision and the contents of the page to understand an image. Google also warns against stuffing alt text with keywords.</p>\n<p>In our view, the same logic carries to AI assistants. Real text instead of text baked into images, clear headings, labeled forms and captioned video give any tool that reads the page more to work with. We wrote about how those answers form in <a href=\"https://www.thesocialdm.com/blog/aeo-for-physicians-chatgpt\">our guide to AEO for physicians</a>. No platform has said accessibility work lifts rankings or AI mentions. Our view is simply that a page a screen reader can follow is usually a page a machine can follow too.</p>\n<h2>A plan for 2027</h2>\n<p>Our advice, whether or not counsel confirms you are covered:</p>\n<ul>\n<li><strong>January:</strong> list every page and tool a patient uses to find you, book, fill out forms and pay, including vendor pages.</li>\n<li><strong>February and March:</strong> have a qualified reviewer test those paths against WCAG 2.1 Level AA, and ask each vendor in writing how its patient facing pages conform.</li>\n<li><strong>April:</strong> fix the booking and intake path first, then images, video and PDFs, and recheck after every site change.</li>\n<li><strong>Ongoing:</strong> watch HHS for the planned rulemaking, since the substantive requirements may change.</li>\n</ul>\n<p>Our <a href=\"https://www.thesocialdm.com/medical\">medical practice marketing team</a> can review the patient path from search result to booked visit, including the basics above. Legal conclusions belong with your counsel.</p>\n<p><em>Revisit in 2027: check HHS's Section 504 page and the Federal Register before May 11, 2027 for any further change to the dates or the standard, and recheck your booking path after every vendor update.</em></p>\n<h2>Questions we hear</h2><h3>When do medical practices have to meet the HHS web accessibility standard?</h3><p>Under the interim final rule HHS published on May 11, 2026, recipients of HHS federal financial assistance with 15 or more employees have until May 11, 2027, and recipients with fewer than 15 employees have until May 10, 2028. Those dates replaced the original May 11, 2026 and May 10, 2027 dates. A lawsuit filed May 21, 2026 asks a federal court to set the extension aside, and as of our post date there is no ruling. Confirm how this applies to your practice with your counsel.</p><h3>Does the Section 504 web rule apply to every medical practice?</h3><p>No. It applies to recipients of federal financial assistance from HHS. HHS lists doctors, dentists, hospitals, clinics and other health care providers among the recipients it covers, but whether your own practice is a recipient depends on its funding, such as Medicaid or grants. That is a legal question to confirm with your counsel.</p><h3>Does the rule cover our online booking tool if a vendor runs it?</h3><p>HHS says its exception for third party content covers things like public comments, and does not apply to content posted because of contractual, licensing or other arrangements. In our view, a practice should treat a booking or payment page it sends patients to as part of its own site and ask the vendor how that page meets WCAG 2.1 Level AA.</p><h3>Did the extension change what practices have to do?</h3><p>HHS says the extension does not impose new obligations, and the interim final rule says the delay does not relieve recipients of their other obligations under Section 504. The standard named in the 2024 rule is still WCAG 2.1 Level AA. HHS has also said it plans future rulemaking on the substantive requirements, so check for updates.</p>",
+ "takeaways": [
+  "HHS's interim final rule, published May 11, 2026, moved the Section 504 web and app dates to May 11, 2027 for recipients with 15 or more employees and May 10, 2028 for smaller recipients.",
+  "The standard is still WCAG 2.1 Level AA, and HHS says the delay does not relieve recipients of their other Section 504 obligations.",
+  "The rule applies to recipients of HHS federal financial assistance; whether your practice is one is a question for your counsel.",
+  "HHS says content posted through contracts or licensing is not exempt, so in our view vendor booking, intake and payment pages belong in your review.",
+  "In our view, alt text, captions, contrast, labeled forms and keyboard access are the basics to check first, and Google says it uses alt text to understand images.",
+  "HHS plans further rulemaking on the substantive requirements, so recheck before May 11, 2027."
+ ],
+ "faq": [
+  {
+   "q": "When do medical practices have to meet the HHS web accessibility standard?",
+   "a": "Under the interim final rule HHS published on May 11, 2026, recipients of HHS federal financial assistance with 15 or more employees have until May 11, 2027, and recipients with fewer than 15 employees have until May 10, 2028. Those dates replaced the original May 11, 2026 and May 10, 2027 dates. A lawsuit filed May 21, 2026 asks a federal court to set the extension aside, and as of our post date there is no ruling. Confirm how this applies to your practice with your counsel."
+  },
+  {
+   "q": "Does the Section 504 web rule apply to every medical practice?",
+   "a": "No. It applies to recipients of federal financial assistance from HHS. HHS lists doctors, dentists, hospitals, clinics and other health care providers among the recipients it covers, but whether your own practice is a recipient depends on its funding, such as Medicaid or grants. That is a legal question to confirm with your counsel."
+  },
+  {
+   "q": "Does the rule cover our online booking tool if a vendor runs it?",
+   "a": "HHS says its exception for third party content covers things like public comments, and does not apply to content posted because of contractual, licensing or other arrangements. In our view, a practice should treat a booking or payment page it sends patients to as part of its own site and ask the vendor how that page meets WCAG 2.1 Level AA."
+  },
+  {
+   "q": "Did the extension change what practices have to do?",
+   "a": "HHS says the extension does not impose new obligations, and the interim final rule says the delay does not relieve recipients of their other obligations under Section 504. The standard named in the 2024 rule is still WCAG 2.1 Level AA. HHS has also said it plans future rulemaking on the substantive requirements, so check for updates."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "HHS final rule under Section 504 published May 9, 2024, adopting web content and mobile app accessibility requirements",
+   "url": "https://www.federalregister.gov/documents/2024/05/09/2024-09237/nondiscrimination-on-the-basis-of-disability-in-programs-or-activities-receiving-federal-financial"
+  },
+  {
+   "claim": "Standard is WCAG 2.1 Level AA; recipients include doctors, dentists, hospitals, clinics, emergency rooms and other health care providers; five exceptions; third party exception does not apply to content posted due to contractual, licensing or other arrangements (payment processing example); kiosks; original dates May 11, 2026 and May 10, 2027",
+   "url": "https://www.hhs.gov/sites/default/files/new-requirements-accessibility-web-content-mobile-apps-kiosks.pdf"
+  },
+  {
+   "claim": "Interim final rule published May 11, 2026, effective May 7, 2026: compliance dates extended to May 11, 2027 (15 or more employees) and May 10, 2028 (fewer than 15); delay does not relieve recipients of other Section 504 obligations; HHS plans future rulemaking on the substantive requirements",
+   "url": "https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web"
+  },
+  {
+   "claim": "HHS OCR announced the one year extension on May 7, 2026; extension does not impose new obligations",
+   "url": "https://www.hhs.gov/press-room/hhs-extends-mobile-and-web-accessibility-deadline.html"
+  },
+  {
+   "claim": "HHS regulatory agenda (published in the Federal Register August 14, 2026) lists a contemplated proposed rule to reconsider whether some 2024 requirements could be made less burdensome, no date given",
+   "url": "https://www.federalregister.gov/documents/2026/08/14/2026-16597/regulatory-agenda"
+  },
+  {
+   "claim": "WCAG 2.1 SC 1.1.1 Non text Content (Level A)",
+   "url": "https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html"
+  },
+  {
+   "claim": "WCAG 2.1 SC 1.2.2 Captions (Prerecorded) (Level A)",
+   "url": "https://www.w3.org/WAI/WCAG21/Understanding/captions-prerecorded.html"
+  },
+  {
+   "claim": "WCAG 2.1 SC 1.4.3 Contrast (Minimum) (Level AA): 4.5:1 normal text, 3:1 large text",
+   "url": "https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html"
+  },
+  {
+   "claim": "WCAG 2.1 SC 3.3.2 Labels or Instructions (Level A)",
+   "url": "https://www.w3.org/WAI/WCAG21/Understanding/labels-or-instructions.html"
+  },
+  {
+   "claim": "WCAG 2.1 SC 2.1.1 Keyboard (Level A)",
+   "url": "https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html"
+  },
+  {
+   "claim": "Google: alt text improves accessibility for screen reader users; Google uses alt text with computer vision and page contents to understand images; avoid keyword stuffing",
+   "url": "https://developers.google.com/search/docs/appearance/google-images"
+  },
+  {
+   "claim": "National Federation of the Blind filed suit May 21, 2026 asking a federal court in Maryland to set aside the HHS and DOJ web accessibility compliance date extensions for lack of notice and comment",
+   "url": "https://nfb.org/node/16539"
+  },
+  {
+   "claim": "Case record for the NFB lawsuit (D. Md.), no ruling shown as of Dec 2026",
+   "url": "https://clearinghouse.net/case/48281/"
+  }
+ ],
+ "approved": true
+}
