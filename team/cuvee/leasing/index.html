@@ -79,7 +79,7 @@ body{font-family:Inter,system-ui,sans-serif}h1,h2,h3{font-family:Montserrat,syst
   <section class="offer" id="offer">
     <small>Current specials</small>
     <h2 id="offH">Up to 12 weeks free plus 6 months free parking</h2>
-    <p id="offP">Limited time. The leasing team confirms which homes and lease terms qualify.</p>
+    <p id="offP">Limited time, plus a $99 admin fee and waived application fees on select terms. The leasing team confirms which homes and lease terms qualify.</p>
     <a class="btn" href="https://www.livecuvee.com/floorplans" target="_blank" rel="noopener">See available homes</a>
   </section>
 
@@ -87,7 +87,7 @@ body{font-family:Inter,system-ui,sans-serif}h1,h2,h3{font-family:Montserrat,syst
     <h2>Homes available now</h2>
     <p class="sub">1 and 2 bedroom homes. See every available home with one tap.</p>
     <div class="plans" id="plans"><div class="plan"><b>1 bedroom</b><div class="pr">$1,294<i>starting at</i></div><span>Rent</span></div><div class="plan"><b>2 bedroom</b><div class="pr">$1,650<i>starting at</i></div><span>Rent</span></div></div>
-    <p class="asof" id="asof">Starting rents from livecuvee.com on Dec 20, 2026, and they change often. <a href="https://www.livecuvee.com/floorplans" target="_blank" rel="noopener">See every home live</a></p>
+    <p class="asof" id="asof">Starting rents from livecuvee.com on Dec 21, 2026, and they change often. <a href="https://www.livecuvee.com/floorplans" target="_blank" rel="noopener">See every home live</a></p>
   </section>
 
   <section class="sec">
@@ -125,7 +125,7 @@ $('#vcf').href='data:text/vcard;charset=utf-8,'+encodeURIComponent(v);
 $('#share').addEventListener('click',function(){var d={title:'Cuvee',text:'Take a look at Cuvee with me.',url:url};var cp=function(){var w;try{w=(navigator.clipboard&&window.isSecureContext)?navigator.clipboard.writeText(url):Promise.reject()}catch(x){w=Promise.reject()}w.then(function(){toast('Link copied. Paste it in a text.')},function(){window.prompt('Copy this link',url)})};var mob=!!(window.matchMedia&&matchMedia('(pointer:coarse)').matches);if(navigator.share&&mob){navigator.share(d).catch(function(e){if(!e||e.name!=='AbortError')cp()})}else{cp()}});
 // live prices and special from the morning refresh
 fetch('../../../live/cuvee-c6v2/data.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){var t=d&&d.talk,u=d&&d.compete&&d.compete.us;if(!t)return;
- var s=(u&&u.specialShort||'').replace(/ on select lease terms/,'');s=s.charAt(0).toUpperCase()+s.slice(1);if(s&&!/no special/i.test(s)){$('#offH').textContent=s.replace(/move in/g,'move in');$('#offP').textContent='Limited time. The leasing team confirms which homes and lease terms qualify.'}else if(/no special/i.test(t.offer||'')){$('#offH').textContent='Ask about this month\'s specials';$('#offP').textContent='Specials change often. The leasing team will share what is available today.'}
+ var s=(u&&u.specialShort||'').replace(/ on select lease terms/,'');s=s.charAt(0).toUpperCase()+s.slice(1);if(s&&!/no special/i.test(s)){$('#offH').textContent=s.replace(/move in/g,'move in');$('#offP').textContent=/\$99 admin/.test(t.offer||'')?'Limited time, plus a $99 admin fee and waived application fees on select terms. The leasing team confirms which homes and lease terms qualify.':'Limited time. The leasing team confirms which homes and lease terms qualify.'}else if(/no special/i.test(t.offer||'')){$('#offH').textContent='Ask about this month\'s specials';$('#offP').textContent='Specials change often. The leasing team will share what is available today.'}
  var m={'Studio from':'Studio','1 bed from':'1 bedroom','2 bed from':'2 bedroom'},h='';(t.prices||[]).forEach(function(p){if(m[p[1]])h+='<div class="plan"><b>'+m[p[1]]+'</b><div class="pr">'+p[0]+'<i>starting at</i></div><span>Rent</span></div>'});(t.more||[]).forEach(function(p){h+='<div class="plan"><b>'+p[1]+'</b><div class="pr">'+p[0]+'<i>starting at</i></div><span>Rent</span></div>'});if(h)$('#plans').innerHTML=h;
  if(t.checked)$('#asof').firstChild.textContent='Starting rents from livecuvee.com on '+t.checked+', 2026, and they change often. '}).catch(function(){});
 })();
