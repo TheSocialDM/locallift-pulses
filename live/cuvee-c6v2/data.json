@@ -1,8 +1,8 @@
 {
  "property": "Cuvee",
  "city": "Glendale, Arizona",
- "updated": "2026-12-21T06:20:00-07:00",
- "updatedLabel": "Dec 21, 6:20 am Phoenix time",
+ "updated": "2026-12-22T05:58:00-07:00",
+ "updatedLabel": "Dec 22, 5:58 am Phoenix time",
  "rv": {
   "rating": "3.4",
   "count": "106",
@@ -126,11 +126,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 20"
+  "through": "Dec 21"
  },
  "talk": {
-  "checked": "Dec 21",
-  "checkedIso": "2026-12-21",
+  "checked": "Dec 22",
+  "checkedIso": "2026-12-22",
   "offer": "Up to 12 weeks free plus 6 months free parking, limited time. Also a limited time $99 admin fee with application fees waived, on select terms. Ask your manager which homes and lease terms qualify.",
   "prices": [
    [
@@ -182,8 +182,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 21",
-  "checkedIso": "2026-12-21",
+  "checked": "Dec 22",
+  "checkedIso": "2026-12-22",
   "items": [
    {
     "name": "Broadstone Westgate",
@@ -242,8 +242,8 @@
     "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 21. Fees and review site ratings for all communities: market data Dec 20. Cuvee offer from its website Dec 21. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
     "url": "https://www.broadstonewestgate.com/",
     "feesChecked": "Dec 20",
-    "checked": "Dec 21",
-    "checkedIso": "2026-12-21"
+    "checked": "Dec 22",
+    "checkedIso": "2026-12-22"
    },
    {
     "name": "Glen 91",
@@ -302,8 +302,8 @@
     "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 21. Fees and review site ratings for all communities: market data Dec 20. Cuvee offer from its website Dec 21. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
     "url": "https://www.glen91.com/",
     "feesChecked": "Dec 20",
-    "checked": "Dec 21",
-    "checkedIso": "2026-12-21"
+    "checked": "Dec 22",
+    "checkedIso": "2026-12-22"
    },
    {
     "name": "Prose Desert River",
@@ -362,8 +362,8 @@
     "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 21. Fees and review site ratings for all communities: market data Dec 20. Cuvee offer from its website Dec 21. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
     "url": "https://www.prosedesertriver.com/",
     "feesChecked": "Dec 20",
-    "checked": "Dec 21",
-    "checkedIso": "2026-12-21"
+    "checked": "Dec 22",
+    "checkedIso": "2026-12-22"
    }
   ],
   "us": {
@@ -646,8 +646,8 @@
   ],
   "line": "Specials (their own sites Dec 21): Broadstone Westgate and Prose Desert River up to 12 weeks free, Glen 91 12 weeks free on 1 bedrooms.",
   "briefSrc": "Rival websites 12/21 · market data 12/20 · Cuvee website 12/21 · Google Dec 21",
-  "checked": "Dec 21",
-  "checkedIso": "2026-12-21"
+  "checked": "Dec 22",
+  "checkedIso": "2026-12-22"
  },
  "uploadUrl": "https://www.dropbox.com/request/dzhv3fp88ixy27w82n54",
  "dbxFolder": "Cuvee",

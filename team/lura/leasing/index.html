@@ -76,10 +76,10 @@ h1,h2,h3{font-family:Poppins,Inter,system-ui,sans-serif;font-weight:600;letter-s
     </div>
   </section>
 
-  <section class="offer" id="offer" data-end="2026-12-28">
+  <section class="offer" id="offer">
     <small>Current specials</small>
-    <h2 id="offH">2 months free on a 12 month lease</h2>
-    <p id="offP">Plus up to $2,000 in Look and Lease savings. Move in by Dec 28. The leasing team confirms which homes qualify.</p>
+    <h2 id="offH">1 month free rent</h2>
+    <p id="offP">Plus up to $1,000 in Look and Lease savings. Ask about December move in specials. The leasing team confirms which homes qualify.</p>
     <a class="btn" href="https://www.luravegas.com/floorplans" target="_blank" rel="noopener">See available homes</a>
   </section>
 
@@ -87,7 +87,7 @@ h1,h2,h3{font-family:Poppins,Inter,system-ui,sans-serif;font-weight:600;letter-s
     <h2>Homes available now</h2>
     <p class="sub">1 and 2 bedroom and penthouse homes. See every available home with one tap.</p>
     <div class="plans" id="plans"><div class="plan"><b>1 bedroom</b><div class="pr">$1,770<i>starting at</i></div><span>Base rent</span></div><div class="plan"><b>2 bedroom</b><div class="pr">$2,775<i>starting at</i></div><span>Base rent</span></div><div class="plan"><b>Penthouse</b><div class="pr">$3,195<i>starting at</i></div><span>Base rent</span></div></div>
-    <p class="asof" id="asof">Starting base rents from luravegas.com on Dec 21, 2026, and they change often. <a href="https://www.luravegas.com/floorplans" target="_blank" rel="noopener">See every home live</a></p>
+    <p class="asof" id="asof">Starting base rents from luravegas.com on Dec 22, 2026, and they change often. <a href="https://www.luravegas.com/floorplans" target="_blank" rel="noopener">See every home live</a></p>
   </section>
 
   <section class="sec">
@@ -133,7 +133,7 @@ $('#share').addEventListener('click',function(){var d={title:'Lura in Las Vegas'
 var offEnd=function(){var o=$('#offer'),end=new Date(o.dataset.end+'T23:59:59-08:00');if(Date.now()>end){$('#offH').textContent='Ask about this month\'s specials';$('#offP').textContent='Specials change often. The leasing team will share what is available today.'}};offEnd();
 // live prices and special from the morning refresh
 fetch('../../../live/lura-x5r9/data.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){var t=d&&d.talk,u=d&&d.compete&&d.compete.us;if(!t)return;
- var s=u&&u.specialShort||'';if(s&&!/no special/i.test(s)){$('#offH').textContent=s;$('#offP').textContent=/Look and Lease/.test(t.offer||'')?'Plus up to $2,000 in Look and Lease savings. Move in by Dec 28. The leasing team confirms which homes qualify.':'The leasing team confirms which homes qualify.'}else if(/no special/i.test(t.offer||'')){$('#offH').textContent='Ask about this month\'s specials';$('#offP').textContent='Specials change often. The leasing team will share what is available today.'}
+ var s=u&&u.specialShort||'';if(s&&!/no special/i.test(s)){$('#offH').textContent=s;$('#offP').textContent=/Look and Lease/.test(t.offer||'')?'Plus up to $1,000 in Look and Lease savings. Ask about December move in specials. The leasing team confirms which homes qualify.':'The leasing team confirms which homes qualify.'}else if(/no special/i.test(t.offer||'')){$('#offH').textContent='Ask about this month\'s specials';$('#offP').textContent='Specials change often. The leasing team will share what is available today.'}
  var m={'1 bed base rent from':'1 bedroom','2 bed base rent from':'2 bedroom','penthouse base rent from':'Penthouse'},h='';(t.prices||[]).forEach(function(p){if(m[p[1]])h+='<div class="plan"><b>'+m[p[1]]+'</b><div class="pr">'+p[0]+'<i>starting at</i></div><span>Base rent</span></div>'});(t.more||[]).forEach(function(p){var a=/from ([A-Z][a-z]{2} \d{1,2}, \d{4})/.exec(p[2]||'');h+='<div class="plan"><b>'+p[1]+'</b><div class="pr">'+p[0]+'<i>starting at</i></div><span>Base rent'+(a?' · available '+a[1]:'')+'</span></div>'});if(h)$('#plans').innerHTML=h;
  if(t.checked)$('#asof').firstChild.textContent='Starting base rents from luravegas.com on '+t.checked+', 2026, and they change often. ';offEnd()}).catch(function(){});
 })();
