@@ -1,8 +1,8 @@
 {
  "property": "Elevation SanTan",
  "city": "Gilbert, Arizona",
- "updated": "2026-12-22T05:58:00-07:00",
- "updatedLabel": "Dec 22, 5:58 am Phoenix time",
+ "updated": "2026-12-23T05:54:00-07:00",
+ "updatedLabel": "Dec 23, 5:54 am Phoenix time",
  "rv": {
   "rating": "4.4",
   "count": "123",
@@ -131,11 +131,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 21"
+  "through": "Dec 22"
  },
  "talk": {
-  "checked": "Dec 22",
-  "checkedIso": "2026-12-22",
+  "checked": "Dec 23",
+  "checkedIso": "2026-12-23",
   "offer": "Up to 10 weeks free on select homes and lease terms, while supplies last. Ask your manager which homes qualify.",
   "prices": [
    [
@@ -196,8 +196,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 22",
-  "checkedIso": "2026-12-22",
+  "checked": "Dec 23",
+  "checkedIso": "2026-12-23",
   "items": [
    {
     "name": "The Flats At SanTan",
@@ -256,8 +256,8 @@
     "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 21. Fees and review site ratings for all communities: market data Dec 20. Elevation SanTan offer from its website Dec 21.",
     "url": "https://www.flatsatsantan.com/",
     "feesChecked": "Dec 20",
-    "checked": "Dec 22",
-    "checkedIso": "2026-12-22"
+    "checked": "Dec 23",
+    "checkedIso": "2026-12-23"
    },
    {
     "name": "SanTan by Baron",
@@ -316,8 +316,8 @@
     "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 21. Fees and review site ratings for all communities: market data Dec 20. Elevation SanTan offer from its website Dec 21.",
     "url": "https://www.santanbybaron.com/",
     "feesChecked": "Dec 20",
-    "checked": "Dec 22",
-    "checkedIso": "2026-12-22"
+    "checked": "Dec 23",
+    "checkedIso": "2026-12-23"
    },
    {
     "name": "Redstone at SanTan Village",
@@ -376,8 +376,8 @@
     "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 21 (listed on mark-taylor.com). Fees and review site ratings for all communities: market data Dec 20. Elevation SanTan offer from its website Dec 21.",
     "url": "https://www.mark-taylor.com/apartments/az/gilbert/redstone-at-san-tan-village/floor-plans/",
     "feesChecked": "Dec 20",
-    "checked": "Dec 22",
-    "checkedIso": "2026-12-22"
+    "checked": "Dec 23",
+    "checkedIso": "2026-12-23"
    }
   ],
   "us": {
@@ -663,8 +663,8 @@
   ],
   "line": "Specials (their own sites Dec 21): The Flats up to 8 weeks free plus fees waived on a same day lease, SanTan by Baron up to 8 weeks free, Redstone up to 8 weeks free on move ins within 21 days.",
   "briefSrc": "Rival websites 12/21 · market data 12/20 · Elevation SanTan website 12/21 · Google Dec 21",
-  "checked": "Dec 22",
-  "checkedIso": "2026-12-22"
+  "checked": "Dec 23",
+  "checkedIso": "2026-12-23"
  },
  "uploadUrl": "https://www.dropbox.com/request/tarrxzwgs7sfi06vmdc0",
  "dbxFolder": "Elevation SanTan",

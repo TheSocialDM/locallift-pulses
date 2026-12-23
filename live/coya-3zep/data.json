@@ -1,14 +1,22 @@
 {
  "property": "COYA",
  "city": "Las Vegas, Nevada",
- "updated": "2026-12-22T05:58:00-07:00",
- "updatedLabel": "Dec 22, 5:58 am Phoenix time",
+ "updated": "2026-12-23T05:54:00-07:00",
+ "updatedLabel": "Dec 23, 5:54 am Phoenix time",
  "rv": {
   "rating": "4.8",
   "count": "63",
   "vs": "Lotus has 257. Every ask closes the gap."
  },
  "feed": [
+  {
+   "src": "Rival watch · their own sites",
+   "date": "Dec 23",
+   "tone": "good",
+   "title": "Jade and Lotus 2 bedrooms now start higher",
+   "body": "Read Dec 23: Jade's lowest listed 2 bedroom is now $2,010 base rent (was $1,855), so our $1,945 B3 now starts below it. Lotus listings now show totals with fees from $1,588 for a 1 bed (was $1,513) and $2,001 for a 2 bed (was $1,901). Ainsley is unchanged.",
+   "action": "On 2 bedroom tours, our $1,945 now starts below Jade's $2,010 base rent. Confirm the lease term before quoting a difference."
+  },
   {
    "src": "Rival watch · their own sites",
    "date": "Dec 22",
@@ -27,17 +35,17 @@
   },
   {
    "src": "MoveInLocal guide · last 7 days",
-   "date": "Dec 15 to Dec 21",
+   "date": "Dec 16 to Dec 22",
    "tone": "info",
    "title": "1 visit to your guide this week",
-   "body": "1 visit to your guide pages from Dec 15 to Dec 21. No Call, Tour or Apply taps."
+   "body": "1 visit to your guide pages from Dec 16 to Dec 22. No Call, Tour or Apply taps."
   },
   {
    "src": "Google reviews",
    "date": "Dec 19",
    "tone": "warn",
    "title": "New 1 star review on common areas and a charge",
-   "body": "A resident review on Dec 19 raises common area cleaning, several repair items and a cleaning charge they dispute. Not answered as of the morning of Dec 21. Rating is now 4.8 stars on 63 reviews.",
+   "body": "A resident review on Dec 19 raises common area cleaning, several repair items and a cleaning charge they dispute. Not answered as of Dec 23. Rating is now 4.8 stars on 63 reviews.",
    "link": "https://www.google.com/maps/place/?q=place_id:ChIJOZZh_l_FyIARsbADxMoG6wI",
    "linkLabel": "Open COYA's reviews on Google",
    "action": "Your manager answers it on Google and reaches out to talk it through."
@@ -48,18 +56,10 @@
    "tone": "good",
    "title": "New 5 star review, 4.8 stars on 63",
    "who": "Tonny M.",
-   "body": "A new five star review on Dec 19 thanks Jennifer for her service. Not answered as of the morning of Dec 21.",
+   "body": "A new five star review on Dec 19 thanks Jennifer for her service. Not answered as of Dec 23.",
    "link": "https://www.google.com/maps/place/?q=place_id:ChIJOZZh_l_FyIARsbADxMoG6wI",
    "linkLabel": "Open COYA's reviews on Google",
    "action": "Answer it with a short thank you."
-  },
-  {
-   "src": "Our website · coyaliving.com",
-   "date": "Dec 19",
-   "tone": "good",
-   "title": "Our 2 bedrooms start at $1,945 again",
-   "body": "Read Dec 19: coyaliving.com lists B3 home #207 at $1,945 base rent ($2,149 a month with required fees), available now, so 2 bedrooms start at $1,945 again (was $2,070). 1 bedrooms still start at $1,520 (A7) and 3 bedrooms at $2,785. Lotus, Jade and Ainsley are unchanged.",
-   "action": "Quote the $1,945 B3 with up to $2,000 in Look and Lease savings. Prices change often, so confirm the home with your manager."
   }
  ],
  "score": {
@@ -177,12 +177,12 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 21"
+  "through": "Dec 22"
  },
  "shortLink": "moveinlocal.com/review/coya",
  "talk": {
-  "checked": "Dec 22",
-  "checkedIso": "2026-12-22",
+  "checked": "Dec 23",
+  "checkedIso": "2026-12-23",
   "offer": "Up to $2,000 in Look and Lease savings, plus First Responder or Preferred Employer savings that stack on top.",
   "prices": [
    [
@@ -204,12 +204,12 @@
   {
    "title": "Reach out on the Dec 19 1 star review",
    "body": "A resident raised common area cleaning, repairs and a disputed cleaning charge. Manager replies on Google and offers a call.",
-   "due": "By Dec 22"
+   "due": "Still open today"
   },
   {
    "title": "Answer the Dec 19 5 star review",
    "body": "A short thank you on Google for the review that names Jennifer.",
-   "due": "By Dec 22"
+   "due": "Still open today"
   }
  ],
  "occupancy": null,
@@ -249,8 +249,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 22",
-  "checkedIso": "2026-12-22",
+  "checked": "Dec 23",
+  "checkedIso": "2026-12-23",
   "items": [
    {
     "name": "Green Leaf Lotus",
@@ -258,16 +258,16 @@
     "special": "Up to 4 weeks free on select homes, restrictions apply",
     "from": [
      [
-      "$1,513",
+      "$1,588",
       "1 bed total"
      ],
      [
-      "$1,901",
+      "$2,001",
       "2 bed total"
      ]
     ],
-    "fees": "Their rental listing shows total monthly prices with required fees: studio from $1,499, 1 bed (688 sq ft) from $1,513, 2 bed (1,065 sq ft) from $1,901. $50 application fee. Lease term, deposit and pet fees not confirmed.",
-    "tip": "They are right around the corner, now called Lotus, and carry more reviews. With required fees their listing starts at $1,513 for a 1 bed and $1,901 for a 2 bed; ours start at $1,724 and $2,149 with fees. Our 4.8 rating is higher than their 4.6. Lead with the Sky Lounge Strip views, the pet spa and dog park, and Look and Lease savings.",
+    "fees": "Their rental listing shows total monthly prices with required fees: studio from $1,499, 1 bed from $1,588, 2 bed from $2,001. $50 application fee. Lease term, deposit and pet fees not confirmed.",
+    "tip": "They are right around the corner, now called Lotus, and carry more reviews. With required fees their listing starts at $1,588 for a 1 bed and $2,001 for a 2 bed; ours start at $1,724 and $2,149 with fees. Our 4.8 rating is higher than their 4.6. Lead with the Sky Lounge Strip views, the pet spa and dog park, and Look and Lease savings.",
     "vs": [
      [
       "Special",
@@ -277,13 +277,13 @@
      ],
      [
       "1 bed total",
-      "$1,513",
+      "$1,588",
       "$1,724",
       "them"
      ],
      [
       "2 bed total",
-      "$1,901",
+      "$2,001",
       "$2,149",
       "them"
      ],
@@ -294,10 +294,10 @@
       "us"
      ]
     ],
-    "basis": "Their prices: total monthly prices on their rental listing (apartments.com) Dec 21, so this card compares totals, not base rents. Their special: their Zillow listing Dec 21. They now go by Lotus. Their rating: Dec 18 Weekly Pulse.",
+    "basis": "Their prices: total monthly prices on their rental listing (apartments.com) Dec 23, so this card compares totals, not base rents. Their special: their Zillow listing Dec 23. They now go by Lotus. Their rating: Dec 18 Weekly Pulse.",
     "url": "https://www.apartments.com/lotus-las-vegas-nv/crn20ng/",
-    "checked": "Dec 22",
-    "checkedIso": "2026-12-22",
+    "checked": "Dec 23",
+    "checkedIso": "2026-12-23",
     "feesChecked": "Dec 15"
    },
    {
@@ -310,12 +310,12 @@
       "1 bed"
      ],
      [
-      "$1,855",
+      "$2,010",
       "2 bed"
      ]
     ],
     "fees": "Deposit and pet fees not posted on their floor plans page.",
-    "tip": "They lead with up to 8 weeks free and list lower base rents (1 bed from $1,298, 2 bed from $1,855). Ask what total monthly price and lease term they were quoted. Our total with required fees starts at $1,724 for a 1 bed, plus the Sky Lounge, pet spa and dog park.",
+    "tip": "They lead with up to 8 weeks free and list a lower 1 bed base rent ($1,298). Our 2 bedrooms now start below theirs ($1,945 vs $2,010). Ask what total monthly price and lease term they were quoted. Our total with required fees starts at $1,724 for a 1 bed, plus the Sky Lounge, pet spa and dog park.",
     "vs": [
      [
       "Special",
@@ -331,9 +331,9 @@
      ],
      [
       "2 bed from",
-      "$1,855",
+      "$2,010",
       "$1,945",
-      "them"
+      "us"
      ],
      [
       "Google rating",
@@ -348,10 +348,10 @@
       "ask"
      ]
     ],
-    "basis": "Their prices: lowest listed base rent on mark-taylor.com today. Their lowest 1 bed (A1) and 2 bed (B4) plans both show their special promotion. Lease term not shown.",
+    "basis": "Their prices: lowest listed base rent on mark-taylor.com today. Their lowest 1 bed (A1) and 2 bed (B1A) plans show their prices. Lease term not shown.",
     "url": "https://www.mark-taylor.com/apartments/nv/las-vegas/jade-apartments/floor-plans",
-    "checked": "Dec 22",
-    "checkedIso": "2026-12-22"
+    "checked": "Dec 23",
+    "checkedIso": "2026-12-23"
    },
    {
     "name": "Ainsley at The Collective",
@@ -410,8 +410,8 @@
     "basis": "Their prices: lowest base rent on elysianliving.com, read today. Fees from their own floor plan page.",
     "url": "https://www.elysianliving.com/property/ainsley-at-the-collective/floor-plans",
     "feesChecked": "Dec 17",
-    "checked": "Dec 22",
-    "checkedIso": "2026-12-22"
+    "checked": "Dec 23",
+    "checkedIso": "2026-12-23"
    }
   ],
   "us": {
@@ -449,6 +449,51 @@
   },
   "changes": [
    {
+    "id": "2026-12-23-jade-2bed",
+    "rival": "Jade",
+    "row": "2 bed from",
+    "from": "$1,855",
+    "to": "$2,010",
+    "fromLabel": "Lowest was",
+    "flip": false,
+    "src": "mark-taylor.com",
+    "headline": "Jade 2 bedrooms now start at $2,010",
+    "detail": "Their lowest listed 2 bedroom (B1A, 1 home) is now $2,010 base rent; the lower priced 2 bedroom no longer shows a price. Our B3 starts at $1,945 base rent.",
+    "say": "Our 2 bedrooms now start below Jade on base rent. Confirm the lease term and their total before quoting a difference.",
+    "verified": "Dec 23",
+    "verifiedIso": "2026-12-23"
+   },
+   {
+    "id": "2026-12-23-lotus-2bed",
+    "rival": "Green Leaf Lotus",
+    "row": "2 bed total",
+    "from": "$1,901",
+    "to": "$2,001",
+    "fromLabel": "Lowest was",
+    "flip": true,
+    "src": "apartments.com",
+    "headline": "Lotus 2 bedrooms now start at $2,001 with fees",
+    "detail": "Their rental listing now shows 2 bedrooms from $2,001 a month with required fees (was $1,901) and 1 bedrooms from $1,588 (was $1,513). Ours start at $2,149 and $1,724 with fees.",
+    "say": "Ask for their total and term. Our 4.8 rating, Sky Lounge Strip views and pet spa are the edge.",
+    "verified": "Dec 23",
+    "verifiedIso": "2026-12-23"
+   },
+   {
+    "id": "2026-12-23-lotus-1bed",
+    "rival": "Green Leaf Lotus",
+    "row": "1 bed total",
+    "from": "$1,513",
+    "to": "$1,588",
+    "fromLabel": "Lowest was",
+    "flip": true,
+    "src": "apartments.com",
+    "headline": "Lotus 1 bedrooms now start at $1,588 with fees",
+    "detail": "Their rental listing now shows 1 bedrooms from $1,588 a month with required fees, up from $1,513. Ours start at $1,724 with fees.",
+    "say": "Ask for their total and term. Our 4.8 rating, Sky Lounge Strip views and pet spa are the edge.",
+    "verified": "Dec 23",
+    "verifiedIso": "2026-12-23"
+   },
+   {
     "id": "2026-12-18-ainsley-2bed",
     "rival": "Ainsley at The Collective",
     "row": "2 bed from",
@@ -477,21 +522,6 @@
     "say": "Ask for their total with fees and the lease term, then compare on the same term. Lead with what they cannot match here.",
     "verified": "Dec 18",
     "verifiedIso": "2026-12-18"
-   },
-   {
-    "id": "2026-12-15-lotus-1bed",
-    "rival": "Green Leaf Lotus",
-    "row": "1 bed total",
-    "from": "Not confirmed",
-    "to": "$1,513",
-    "fromLabel": "Was",
-    "flip": true,
-    "src": "apartments.com",
-    "headline": "Lotus lists 1 bedrooms from $1,513 with fees",
-    "detail": "Their rental listing shows total monthly prices: 1 bedrooms from $1,513 (688 sq ft) and 2 bedrooms from $1,901, with up to 4 weeks free on select homes. Ours start at $1,724 and $2,149 with required fees.",
-    "say": "We have up to $2,000 in Look and Lease savings, plus First Responder or Preferred Employer savings that stack. Ask what total and term they were quoted.",
-    "verified": "Dec 15",
-    "verifiedIso": "2026-12-15"
    }
   ]
  },
@@ -546,7 +576,7 @@
    [
     "Jade",
     "$1,298",
-    "$1,855"
+    "$2,010"
    ],
    [
     "Ainsley at The Collective",
@@ -555,8 +585,8 @@
    ],
    [
     "Green Leaf Lotus",
-    "$1,513 total",
-    "$1,901 total"
+    "$1,588 total",
+    "$2,001 total"
    ]
   ],
   "srh": [
@@ -579,7 +609,7 @@
     ],
     "h": "Use these on every tour",
     "b": "Sky Lounge with panoramic Strip views, Resort style pool, BBQ grills and firepit lounge, 24 hour fitness center, Co working space, Club Room, Pet spa and dog park, Reserved covered parking.",
-    "src": "COYA and Ainsley websites checked 12/22 · our reviews read Dec 21, rival ratings from the Dec 18 Weekly Pulse",
+    "src": "COYA and Ainsley websites checked 12/23 · our reviews read Dec 21, rival ratings from the Dec 18 Weekly Pulse",
     "cmp": {
      "cols": [
       "COYA",
@@ -627,7 +657,7 @@
     ],
     "h": "Ainsley and Jade lead with free weeks",
     "b": "COYA: Up to $2,000 in Look and Lease savings, plus First Responder or Preferred Employer savings that stack on top. Ainsley: 10 weeks free, plus a $1,000 gift card for the next 10 applicants who apply within 24 hours of touring. Apply by Dec 31 and move in by Jan 15. Jade: up to 8 weeks free on base rent, restrictions apply. Green Leaf Lotus (now Lotus): up to 4 weeks free on select homes, restrictions apply.",
-    "src": "COYA, Jade and Ainsley websites and Lotus rental listings checked 12/22",
+    "src": "COYA, Jade and Ainsley websites and Lotus rental listings checked 12/23",
     "list": [
      [
       "COYA",
@@ -658,10 +688,10 @@
      "m",
      "Measured"
     ],
-    "h": "Jade, Ainsley and Lotus list lower starting rents",
+    "h": "Jade, Ainsley and Lotus list lower 1 bedroom rents",
     "t": "rivals",
-    "src": "COYA, Jade and Ainsley websites and Lotus rental listings checked 12/22",
-    "more": "Base rents. Ainsley’s all in monthly price starts at $1,349 for a 1 bed, plus a $300 admin fee, a $250 cleaning fee and a $65 membership fee, so ask what total and term they were quoted. Jade lists 1 beds from $1,298 and 2 beds from $1,855. Green Leaf Lotus (now Lotus) lists totals with fees on its rental listing: 1 beds from $1,513 and 2 beds from $1,901, against our $1,724 and $2,149 with fees."
+    "src": "COYA, Jade and Ainsley websites and Lotus rental listings checked 12/23",
+    "more": "Base rents. Ainsley’s all in monthly price starts at $1,349 for a 1 bed, plus a $300 admin fee, a $250 cleaning fee and a $65 membership fee, so ask what total and term they were quoted. Jade lists 1 beds from $1,298 and 2 beds from $2,010. Green Leaf Lotus (now Lotus) lists totals with fees on its rental listing: 1 beds from $1,588 and 2 beds from $2,001, against our $1,724 and $2,149 with fees."
    },
    {
     "lab": "GOOGLE REVIEWS",
@@ -671,7 +701,7 @@
     ],
     "h": "Our 4.8 beats every rival on this page",
     "b": "Our rating is 4.8 from 63 Google reviews. Green Leaf Lotus is at 4.6 (257), Ainsley 4.6 (257) and Jade 4.3 (231).",
-    "src": "Google reviews Dec 21 · rival ratings from the Dec 18 Weekly Pulse",
+    "src": "Google reviews Dec 23 · rival ratings from the Dec 18 Weekly Pulse",
     "stats": [
      [
       "4.8",
@@ -710,7 +740,7 @@
     "k": "edge",
     "q": "Where do we stand out against rivals?",
     "a": "From the COYA website: Sky Lounge with panoramic Strip views, Resort style pool, BBQ grills and firepit lounge, 24 hour fitness center, Co working space, Club Room, Pet spa and dog park, Reserved covered parking, gated, access controlled, EV charging, Smart package lockers, 10 foot ceilings, Full size washer and dryer, Smart thermostat and doorbell camera.<ul><li>Google rating: 4.8 on 63 reviews, the highest of the communities on this page.</li><li>Pets: $50 a month, a $300 refundable pet deposit and no pet fee, no weight limits, up to 3 pets.</li><li>Every 2 bedroom has two baths.</li></ul>",
-    "s": "COYA and Ainsley websites checked 12/22 · our reviews read Dec 21, rival ratings from the Dec 18 Weekly Pulse"
+    "s": "COYA and Ainsley websites checked 12/23 · our reviews read Dec 21, rival ratings from the Dec 18 Weekly Pulse"
    },
    {
     "k": "ops",
@@ -722,31 +752,31 @@
     "k": "why",
     "q": "Why are tours not signing?",
     "a": "We cannot see each person’s reason, but here is what they see when they compare you:<ul><li>Jade and Ainsley list lower starting base rents. 1 bedroom from: Jade $1,298, Ainsley $1,292, ours $1,520.</li><li>Ainsley posts 10 weeks free plus a $1,000 gift card, and Jade up to 8 weeks free.</li></ul>What wins them back: Up to $2,000 in Look and Lease savings, plus First Responder or Preferred Employer savings that stack on top, the Sky Lounge with Strip views, our 4.8 rating and a total cost check (both add charges on top of base rent).",
-    "s": "COYA, Jade and Ainsley websites and Lotus rental listings checked 12/22"
+    "s": "COYA, Jade and Ainsley websites and Lotus rental listings checked 12/23"
    },
    {
     "k": "specials",
     "q": "What specials are rivals running?",
     "a": "Ainsley at The Collective: 10 weeks free, plus a $1,000 gift card for the next 10 applicants who apply within 24 hours of touring. Apply by Dec 31 and move in by Jan 15. Jade: up to 8 weeks free on base rent, restrictions apply. Green Leaf Lotus (now Lotus): up to 4 weeks free on select homes, restrictions apply. COYA: Up to $2,000 in Look and Lease savings, plus First Responder or Preferred Employer savings that stack on top.",
-    "s": "COYA, Jade and Ainsley websites and Lotus rental listings checked 12/22"
+    "s": "COYA, Jade and Ainsley websites and Lotus rental listings checked 12/23"
    },
    {
     "k": "rivals",
     "q": "Who are we up against?",
-    "a": "Green Leaf Lotus (now Lotus) around the corner on Procyon St (1 bedroom from $1,513 with fees, up to 4 weeks free on select homes), Jade on W Twain Ave (1 bedroom from $1,298, up to 8 weeks free) and Ainsley at The Collective on Paradise Rd (1 bedroom from $1,292, 10 weeks free plus a gift card). COYA’s 1 bedroom starts at $1,520 base rent, $1,724 with fees.",
-    "s": "COYA, Jade and Ainsley websites and Lotus rental listings checked 12/22"
+    "a": "Green Leaf Lotus (now Lotus) around the corner on Procyon St (1 bedroom from $1,588 with fees, up to 4 weeks free on select homes), Jade on W Twain Ave (1 bedroom from $1,298, up to 8 weeks free) and Ainsley at The Collective on Paradise Rd (1 bedroom from $1,292, 10 weeks free plus a gift card). COYA’s 1 bedroom starts at $1,520 base rent, $1,724 with fees.",
+    "s": "COYA, Jade and Ainsley websites and Lotus rental listings checked 12/23"
    },
    {
     "k": "price",
     "q": "Are we priced right?",
-    "a": "1 bed from: COYA $1,520, Jade $1,298, Ainsley $1,292.<br>2 bed from: COYA $1,945, Jade $1,855, Ainsley $1,747.<br>Green Leaf Lotus (now Lotus) lists totals with fees on its rental listing: 1 beds from $1,513 and 2 beds from $1,901, against our $1,724 and $2,149 with fees.<br>COYA, Jade and Ainsley figures are base rents. COYA’s website shows totals with $204 in required monthly fees, Jade and Ainsley add their own charges, and specials differ, so compare totals on the same lease term.",
-    "s": "COYA, Jade and Ainsley websites and Lotus rental listings checked 12/22"
+    "a": "1 bed from: COYA $1,520, Jade $1,298, Ainsley $1,292.<br>2 bed from: COYA $1,945, Jade $2,010, Ainsley $1,747.<br>Green Leaf Lotus (now Lotus) lists totals with fees on its rental listing: 1 beds from $1,588 and 2 beds from $2,001, against our $1,724 and $2,149 with fees.<br>COYA, Jade and Ainsley figures are base rents. COYA’s website shows totals with $204 in required monthly fees, Jade and Ainsley add their own charges, and specials differ, so compare totals on the same lease term.",
+    "s": "COYA, Jade and Ainsley websites and Lotus rental listings checked 12/23"
    },
    {
     "k": "reviews",
     "q": "How are our reviews?",
     "a": "4.8 stars from 63 Google reviews. Two new ones from Dec 19 still need an answer. Green Leaf Lotus 4.6 (257), Ainsley 4.6 (257), Jade 4.3 (231). Every review request counts.",
-    "s": "Google reviews Dec 21 · rival ratings from the Dec 18 Weekly Pulse"
+    "s": "Google reviews Dec 23 · rival ratings from the Dec 18 Weekly Pulse"
    },
    {
     "k": "ai",
@@ -756,8 +786,8 @@
    }
   ],
   "line": "Specials today: Ainsley 10 weeks free, Jade up to 8 weeks free, Lotus up to 4 weeks free on select homes.",
-  "briefSrc": "COYA, Jade and Ainsley websites and Lotus rental listings checked 12/22 · Google scan Dec 20",
-  "checked": "Dec 22",
-  "checkedIso": "2026-12-22"
+  "briefSrc": "COYA, Jade and Ainsley websites and Lotus rental listings checked 12/23 · Google scan Dec 20",
+  "checked": "Dec 23",
+  "checkedIso": "2026-12-23"
  }
 }
