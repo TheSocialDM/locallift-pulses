@@ -561,3 +561,73 @@ You take the calls and run the deals. We keep the posts going out.
 The free AI Visibility Report shows what Google's AI says about agents in your area. Link in the first comment.
 
 #RealEstateMarketing #RealtorMarketing #LocalLiftSignature #RealEstateAgent #NewYear
+
+## 2027-01-03 | signature-vr-2027-01-03.png | none
+The best thing to make on the first Sunday of the year might be a big pot of soup.
+
+Chop everything while the radio plays, let it simmer most of the afternoon, and pack the extra for the busy days ahead. Future you, running between showings on Wednesday, will be grateful.
+
+What soup do you make when it finally feels like winter?
+
+#SundaySoup #SlowSunday #RealtorLife #AgentLife #MealPrep
+
+## 2027-01-04 | signature-vr-2027-01-04.png | Curious what Google's AI says about agents in your area? Free AI Visibility Report: https://localliftsignature.com/
+Your clients from 2026 are settled in now. That makes early January a good time to ask for a Google review.
+
+They remember the move, and they have had some time in the house. The new year also puts many people in a reflective mood. A short, personal message tends to work better than a form email.
+
+Here is an example we made up to show the idea: "Happy New Year! It was a joy helping you find the house on Elm. If you have a minute, would you share a few words about how it went? Here is the link. Thank you either way."
+
+Keep it to one ask, and follow your brokerage's rules on reviews.
+
+How many of your 2026 clients have left a review so far?
+
+Curious what Google's AI says about agents in your area? Free AI Visibility Report in the first comment.
+
+#GoogleReviews #GoogleBusinessProfile #RealEstateAgent #RealtorTips #RealEstateMarketing
+
+## 2027-01-05 | signature-vr-2027-01-05.png | none
+One goal worth setting this week: pick one neighborhood you want to be known for in 2027.
+
+Not your whole market. One place. Then give it a little time every month: walk it, notice what opened and what closed, learn which streets people ask about, and share what you find in plain words.
+
+A year from now, when someone there asks who knows the area, you want your name to be the easy answer.
+
+Which neighborhood would you choose?
+
+#RealEstateAgent #LocalExpert #RealtorLife #NewYearGoals #NeighborhoodLove
+
+## 2027-01-06 | signature-vr-2027-01-06.png | See what Google's AI says about agents in your area, free: https://localliftsignature.com/
+A quick January check on your Google Business Profile: the service area.
+
+It is easy to set once and forget. Meanwhile, your business moves. Maybe you sold more in a neighboring city last year, or started working a ZIP code you had not served before.
+
+Open your profile, look at the cities and ZIP codes listed, and compare them with where your 2026 closings actually happened. Add what is missing, remove what no longer fits, and make sure your description names the same places.
+
+When did you last open your service area settings?
+
+See what Google's AI says about agents in your area. Free AI Visibility Report in the first comment.
+
+#GoogleBusinessProfile #RealEstateAgent #RealtorTips #LocalExpert #RealEstateMarketing
+
+## 2027-01-07 | signature-vr-2027-01-07.png | none
+Title reps, January is a good month for coffee.
+
+Agents are setting plans for the year, calendars are lighter than they will be in spring, and most people are open to a short conversation that is not about a specific file.
+
+Make a list of the agents you want to work with more in 2027. Ask each one for fifteen minutes. Bring one useful thing: a question their buyers keep asking, a closing delay you saw often last year and how to avoid it, a change worth knowing about.
+
+Who is the first agent on your list?
+
+#TitleRep #TitleInsurance #EscrowLife #RealEstateNetworking #NewYear
+
+## 2027-01-08 | signature-vr-2027-01-08.png | none
+For a lot of people, this weekend is when the holidays finally go back in their boxes.
+
+There is something satisfying about it. Every ornament back in its square, the lights wound up so next December is easier, the living room suddenly twice as big.
+
+Put on a playlist, take it slow, and leave one small thing out a little longer.
+
+Are you a take it all down on January 1 person, or a wait until February person?
+
+#WeekendPlans #RealtorLife #AgentLife #NewYear #HolidayDecor

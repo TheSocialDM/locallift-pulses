@@ -153,6 +153,13 @@ POSTS = {
  '2027-01-01': (A, dict(img=14710853, pos='35%', ph=760, nourl=1, eb='January 1, 2027', fs=140, h='Happy <i>New Year.</i>', p='Thank you for being here. Wishing you a good year ahead.')),
  '2027-01-02': (D, dict(img=7734597, eb='LocalLift Signature, $199 a month', fs=104, ph=640, pos='center 20%', h='You run the deals.<br><i>We keep the posts going.</i>',
      card="<div class=p style='color:#2a2725;margin-top:34px;max-width:900px'>12 original, locally researched topics a month for Instagram, Facebook, LinkedIn and Google Business Profile. Fully managed.</div>")),
+ '2027-01-03': (A, dict(img=8054741, pos='50%', ph=700, nourl=1, eb='Sunday', fs=112, h='Soup on the stove.<br><i>Nowhere to be.</i>', p='One pot, one slow afternoon, and enough left over for the week.')),
+ '2027-01-04': (C, dict(img=31989061, pos='65% center', eb='Google reviews', fs=104, top=790, h='Your 2026 clients<br><i>still remember.</i>', p='Early January is a natural time to ask for a Google review, while the move still feels recent.')),
+ '2027-01-05': (D, dict(img=7529934, eb='One goal for 2027', fs=108, ph=640, pos='center 70%', h='Pick one neighborhood<br><i>to be known for.</i>',
+     card="<div class=p style='color:#2a2725;margin-top:34px;max-width:880px'>Walk it every month, learn what changed, and share what you notice.</div>")),
+ '2027-01-06': (A, dict(img=9500155, pos='50%', ph=680, eb='Google Business Profile', fs=104, h='Is your service area<br><i>still up to date?</i>', p='Compare the areas on your profile with the cities and ZIP codes where your 2026 closings happened.')),
+ '2027-01-07': (B, dict(img=6457519, pos='center 30%', eb='Title reps', fs=112, h='Start the year<br><i>across the table.</i>', p='Fifteen minutes with each agent you want to work with more in 2027.')),
+ '2027-01-08': (B, dict(img=10424669, pos='center', nourl=1, eb='This weekend', fs=118, h='Every ornament<br><i>back in its square.</i>', p='Putting the holidays away is its own small ritual.')),
 }
 
 async def main(only=None):
