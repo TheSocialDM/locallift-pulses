@@ -1,8 +1,8 @@
 {
  "property": "Cuvee",
  "city": "Glendale, Arizona",
- "updated": "2026-12-23T05:54:00-07:00",
- "updatedLabel": "Dec 23, 5:54 am Phoenix time",
+ "updated": "2026-12-24T05:56:00-07:00",
+ "updatedLabel": "Dec 24, 5:56 am Phoenix time",
  "rv": {
   "rating": "3.4",
   "count": "106",
@@ -126,11 +126,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 22"
+  "through": "Dec 23"
  },
  "talk": {
-  "checked": "Dec 23",
-  "checkedIso": "2026-12-23",
+  "checked": "Dec 24",
+  "checkedIso": "2026-12-24",
   "offer": "Up to 12 weeks free plus 6 months free parking, limited time. Also a limited time $99 admin fee with application fees waived, on select terms. Ask your manager which homes and lease terms qualify.",
   "prices": [
    [
@@ -182,8 +182,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 23",
-  "checkedIso": "2026-12-23",
+  "checked": "Dec 24",
+  "checkedIso": "2026-12-24",
   "items": [
    {
     "name": "Broadstone Westgate",
@@ -239,11 +239,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 21. Fees and review site ratings for all communities: market data Dec 20. Cuvee offer from its website Dec 21. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
+    "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 24. Fees and review site ratings for all communities: market data Dec 20. Cuvee offer from its website Dec 24. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
     "url": "https://www.broadstonewestgate.com/",
     "feesChecked": "Dec 20",
-    "checked": "Dec 23",
-    "checkedIso": "2026-12-23"
+    "checked": "Dec 24",
+    "checkedIso": "2026-12-24"
    },
    {
     "name": "Glen 91",
@@ -299,11 +299,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 21. Fees and review site ratings for all communities: market data Dec 20. Cuvee offer from its website Dec 21. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
+    "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 24. Fees and review site ratings for all communities: market data Dec 20. Cuvee offer from its website Dec 24. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
     "url": "https://www.glen91.com/",
     "feesChecked": "Dec 20",
-    "checked": "Dec 23",
-    "checkedIso": "2026-12-23"
+    "checked": "Dec 24",
+    "checkedIso": "2026-12-24"
    },
    {
     "name": "Prose Desert River",
@@ -359,11 +359,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 21. Fees and review site ratings for all communities: market data Dec 20. Cuvee offer from its website Dec 21. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
+    "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 24. Fees and review site ratings for all communities: market data Dec 20. Cuvee offer from its website Dec 24. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
     "url": "https://www.prosedesertriver.com/",
     "feesChecked": "Dec 20",
-    "checked": "Dec 23",
-    "checkedIso": "2026-12-23"
+    "checked": "Dec 24",
+    "checkedIso": "2026-12-24"
    }
   ],
   "us": {
