@@ -239,7 +239,7 @@ Put the full monthly number where they look first.
 (Example figures.)
 
 #ApartmentMarketing #RenterExperience #PropertyManagement #MultifamilyMarketing #ApartmentLiving
-## 2027-01-06 fb | How we think about advertised rent: https://www.thesocialdm.com/apartment-advertised-rent-total-monthly-cost
+## 2027-01-06 fb | How we think about advertised rent: https://www.thesocialdm.com/blog/apartment-advertised-rent-total-monthly-cost
 The renter budgeted for $1,850. The lease says $1,970.
 
 In this example the difference is trash, pest control, package lockers and a parking space that was never optional. Every line may be fair. Finding them one at a time is what hurts.
@@ -247,7 +247,7 @@ In this example the difference is trash, pest control, package lockers and a par
 Rules on advertised rent are tightening in several places this year, so it is a good month to look at your own listings. Ask your legal team what applies to you. Then check whether your website, your Google listing and your apartment site ads all show the same monthly number.
 
 #PropertyManagement #ApartmentMarketing #Multifamily #RenterExperience #MultifamilyMarketing
-## 2027-01-06 li | More on advertised rent and total monthly cost: https://www.thesocialdm.com/apartment-advertised-rent-total-monthly-cost
+## 2027-01-06 li | More on advertised rent and total monthly cost: https://www.thesocialdm.com/blog/apartment-advertised-rent-total-monthly-cost
 The two most expensive words in leasing might be "plus fees."
 
 Take an example. The ad says $1,850. Trash, pest control, package lockers and required parking bring the month to $1,970. The renter learns that at the application, after the tour, after telling a friend they found a place.
@@ -257,7 +257,7 @@ I don't think most communities are hiding anything. I think the number lives in 
 New rules on advertised rent took effect in Illinois on January 1, and other places are moving the same way. Check with counsel on what applies to you. Then pick one monthly number and make every listing agree with it.
 
 #Multifamily #PropertyManagement #ApartmentMarketing
-## 2027-01-06 co | More on advertised rent and total monthly cost: https://www.thesocialdm.com/apartment-advertised-rent-total-monthly-cost
+## 2027-01-06 co | More on advertised rent and total monthly cost: https://www.thesocialdm.com/blog/apartment-advertised-rent-total-monthly-cost
 A renter should be able to do the math before the tour.
 
 In the example here, $1,850 in rent becomes $1,970 a month once trash, pest control, package lockers and required parking are added. If the ad only shows the first number, the leasing team has to explain the second one in person.
