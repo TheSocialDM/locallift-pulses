@@ -3,7 +3,7 @@
  "pages": {
   "montage": {
    "site": "https://www.montagetigard.com/floorplans",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "style": "left",
    "plans": [
     [
@@ -22,11 +22,11 @@
      "1,169 sq ft · 2 left"
     ]
    ],
-   "asof": "One bedroom homes start at $1,990. Prices and availability from montagetigard.com on Dec 25, 2026, and they change often."
+   "asof": "One bedroom homes start at $1,990. Prices and availability from montagetigard.com on Dec 26, 2026, and they change often."
   },
   "stillwater": {
    "site": "https://www.livestillwaterlakes.com/floorplans",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "plans": [
     [
      "Studio",
@@ -49,11 +49,11 @@
      "Base rent"
     ]
    ],
-   "asof": "Starting base rents from livestillwaterlakes.com on Dec 25, 2026, and they change often."
+   "asof": "Starting base rents from livestillwaterlakes.com on Dec 26, 2026, and they change often."
   },
   "lura": {
    "site": "https://www.luravegas.com/floorplans",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "plans": [
     [
      "1 bedroom",
@@ -71,12 +71,12 @@
      "Base rent"
     ]
    ],
-   "asof": "Starting base rents from luravegas.com on Dec 25, 2026, and they change often.",
+   "asof": "Starting base rents from luravegas.com on Dec 26, 2026, and they change often.",
    "sub": "1 and 2 bedroom and penthouse homes. See every available home with one tap."
   },
   "fora": {
    "site": "https://www.foravegas.com/floorplans",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "plans": [
     [
      "1 bedroom",
@@ -94,11 +94,11 @@
      "Base rent"
     ]
    ],
-   "asof": "Starting base rents from foravegas.com on Dec 25, 2026, and they change often."
+   "asof": "Starting base rents from foravegas.com on Dec 26, 2026, and they change often."
   },
   "coya": {
    "site": "https://www.coyaliving.com/floorplans",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "plans": [
     [
      "1 bedroom",
@@ -116,11 +116,11 @@
      "Base rent"
     ]
    ],
-   "asof": "Starting base rents from coyaliving.com on Dec 25, 2026, and they change often."
+   "asof": "Starting base rents from coyaliving.com on Dec 26, 2026, and they change often."
   },
   "huxley": {
    "site": "https://www.huxleyscottsdale.com/floorplans",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "plans": [
     [
      "Studio",
@@ -138,12 +138,12 @@
      "up to 1,100 sq ft · 1 available, move in Mar 5"
     ]
    ],
-   "asof": "Starting rents from huxleyscottsdale.com on Dec 25, 2026, and they change often.",
+   "asof": "Starting rents from huxleyscottsdale.com on Dec 26, 2026, and they change often.",
    "sub": "Studio, 1 and 2 bedroom homes available now. Other 2 bedrooms by inquiry, starting at $2,500. See every available home with one tap."
   },
   "cuvee": {
    "site": "https://www.livecuvee.com/floorplans",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "plans": [
     [
      "1 bedroom",
@@ -156,11 +156,11 @@
      "Rent"
     ]
    ],
-   "asof": "Starting rents from livecuvee.com on Dec 25, 2026, and they change often."
+   "asof": "Starting rents from livecuvee.com on Dec 26, 2026, and they change often."
   },
   "elevation-santan": {
    "site": "https://www.elevationsantan.com/floorplans",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "plans": [
     [
      "Studio",
@@ -178,7 +178,7 @@
      "Rent"
     ]
    ],
-   "asof": "Starting rents from elevationsantan.com on Dec 25, 2026, and they change often."
+   "asof": "Starting rents from elevationsantan.com on Dec 26, 2026, and they change often."
   }
  }
 }

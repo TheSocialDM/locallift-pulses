@@ -1,8 +1,8 @@
 {
  "property": "Huxley Scottsdale",
  "city": "Scottsdale, Arizona",
- "updated": "2026-12-25T05:54:00-07:00",
- "updatedLabel": "Dec 25, 5:54 am Phoenix time",
+ "updated": "2026-12-26T05:56:00-07:00",
+ "updatedLabel": "Dec 26, 5:56 am Phoenix time",
  "rv": {
   "rating": "4.5",
   "count": "29",
@@ -55,7 +55,7 @@
   [
    "4.5",
    "Google rating",
-   "29 reviews, read Dec 21"
+   "29 reviews, read Dec 26"
   ],
   [
    "3.0",
@@ -130,8 +130,8 @@
   "through": "Dec 24"
  },
  "talk": {
-  "checked": "Dec 25",
-  "checkedIso": "2026-12-25",
+  "checked": "Dec 26",
+  "checkedIso": "2026-12-26",
   "offer": "Up to 11 weeks free, limited time, on select lease terms. Ask your manager which homes qualify.",
   "prices": [
    [
@@ -197,8 +197,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 25",
-  "checkedIso": "2026-12-25",
+  "checked": "Dec 26",
+  "checkedIso": "2026-12-26",
   "items": [
    {
     "name": "Broadstone Scottsdale Quarter",
@@ -254,11 +254,11 @@
       "even"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 20 to Dec 19. Special read on their own site Dec 25. Fees and review site ratings for all communities: market data Dec 20. Huxley offer from its website Dec 25.",
+    "basis": "Rents: average asking rent in the market data, Nov 20 to Dec 19. Special read on their own site Dec 26. Fees and review site ratings for all communities: market data Dec 20. Huxley offer from its website Dec 25.",
     "url": "https://www.broadstonescottsdalequarter.com/",
     "feesChecked": "Dec 20",
-    "checked": "Dec 25",
-    "checkedIso": "2026-12-25"
+    "checked": "Dec 26",
+    "checkedIso": "2026-12-26"
    },
    {
     "name": "The Core Scottsdale",
@@ -314,11 +314,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 20 to Dec 19. Special read on their own site Dec 25. Fees and review site ratings for all communities: market data Dec 20. Huxley offer from its website Dec 25.",
+    "basis": "Rents: average asking rent in the market data, Nov 20 to Dec 19. Special read on their own site Dec 26. Fees and review site ratings for all communities: market data Dec 20. Huxley offer from its website Dec 25.",
     "url": "https://www.corescottsdaleapartments.com/",
     "feesChecked": "Dec 20",
-    "checked": "Dec 25",
-    "checkedIso": "2026-12-25"
+    "checked": "Dec 26",
+    "checkedIso": "2026-12-26"
    },
    {
     "name": "Residences Kierland",
@@ -374,11 +374,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 20 to Dec 19. Special read on their own site Dec 25. Fees and review site ratings for all communities: market data Dec 20. Huxley offer from its website Dec 25.",
+    "basis": "Rents: average asking rent in the market data, Nov 20 to Dec 19. Special read on their own site Dec 26. Fees and review site ratings for all communities: market data Dec 20. Huxley offer from its website Dec 25.",
     "url": "https://www.residenceskierland.com/",
     "feesChecked": "Dec 20",
-    "checked": "Dec 25",
-    "checkedIso": "2026-12-25"
+    "checked": "Dec 26",
+    "checkedIso": "2026-12-26"
    }
   ],
   "us": {
@@ -420,23 +420,7 @@
     ]
    ]
   },
-  "changes": [
-   {
-    "id": "2026-12-19-core-special",
-    "rival": "The Core Scottsdale",
-    "row": "Special",
-    "from": "Reduced 2 bedroom rates plus 50% off the first 3 months",
-    "to": "1 month free on a look and lease",
-    "fromLabel": "Was",
-    "flip": false,
-    "src": "corescottsdaleapartments.com",
-    "headline": "The Core Scottsdale now offers 1 month free on a look and lease",
-    "detail": "Their homepage banner now reads 1 month free look and lease. The reduced 2 bedroom rates and 50% off the first 3 months are no longer shown.",
-    "say": "Our up to 11 weeks free on select lease terms is the bigger offer. Ask what term and total they were quoted.",
-    "verified": "Dec 19",
-    "verifiedIso": "2026-12-19"
-   }
-  ]
+  "changes": []
  },
  "market": {
   "rvh": [

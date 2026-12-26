@@ -1,14 +1,29 @@
 {
  "property": "Stillwater Lakes",
  "city": "Kissimmee, Florida",
- "updated": "2026-12-25T05:54:00-07:00",
- "updatedLabel": "Dec 25, 5:54 am Phoenix time",
+ "updated": "2026-12-26T05:56:00-07:00",
+ "updatedLabel": "Dec 26, 5:56 am Phoenix time",
  "rv": {
   "rating": "4.2",
   "count": "21",
   "vs": "Cielo View has 82. Every ask closes the gap."
  },
  "feed": [
+  {
+   "src": "MoveInLocal guide · last 7 days",
+   "date": "Dec 20 to Dec 26",
+   "tone": "info",
+   "title": "No visits to your guide this week",
+   "body": "No visits to your guide pages from Dec 20 to Dec 26."
+  },
+  {
+   "src": "Weekly Pulse · AI answers",
+   "date": "Dec 25",
+   "tone": "good",
+   "title": "AI answers name you in 17 of 96",
+   "body": "On the Dec 25 panel, AI assistants named Stillwater Lakes in 17 of 96 renter answers, recommended it in 11 and listed it first in 7. On Google Maps you are 5th at your own door and in the top 20 at 5 of 49 points.",
+   "action": "Keep the review ask at every move in and every completed work order. Cielo View has 82 reviews to our 21."
+  },
   {
    "src": "Google reviews",
    "date": "Dec 24",
@@ -38,21 +53,6 @@
    "action": "Quote 1 bedrooms from $1,552. Lead with 2 months free plus $1,200 off in Buildings 1 and 2 with move in by Jan 4, and ask rivals what term and total they quoted."
   },
   {
-   "src": "Weekly Pulse · AI answers",
-   "date": "Dec 20",
-   "tone": "good",
-   "title": "AI answers name you in 21 of 96",
-   "body": "On the Dec 20 panel, AI assistants named Stillwater Lakes in 21 of 96 renter answers, level with Dec 11, and 18 of the 21 recommend you. On Google Maps you are 7th at your own door.",
-   "action": "Ask for one review this week: Cielo View has 82 to our 21."
-  },
-  {
-   "src": "MoveInLocal guide · last 7 days",
-   "date": "Dec 18 to Dec 24",
-   "tone": "good",
-   "title": "1 visit to your guide and 1 Apply tap",
-   "body": "1 visit to your guide pages from Dec 18 to Dec 24, with 1 Apply tap."
-  },
-  {
    "src": "Rival watch · their own sites",
    "date": "Dec 19",
    "tone": "info",
@@ -63,12 +63,12 @@
  ],
  "score": {
   "index": 59,
-  "prev": 60,
-  "date": "Dec 18 Weekly Pulse",
+  "prev": 59,
+  "date": "Dec 25 Weekly Pulse",
   "parts": [
    [
     "Reputation",
-    61
+    63
    ],
    [
     "Search",
@@ -95,51 +95,51 @@
    "21 reviews, newest Dec 24"
   ],
   [
-   "7th",
+   "5th",
    "At your front door",
-   "Google Maps, Dec 20"
+   "Google Maps, Dec 25"
   ],
   [
-   "21 of 96",
+   "17 of 96",
    "AI answers name you",
-   "Panel of Dec 20"
+   "Panel of Dec 25"
   ],
   [
-   "2 of 49",
+   "5 of 49",
    "Map points in top 20",
-   "Scan of Dec 20"
+   "Scan of Dec 25"
   ]
  ],
  "rivals": {
-  "date": "Dec 20 map scan",
+  "date": "Dec 25 map scan",
   "rows": [
    [
     "The Jamison",
     "4.2",
     255,
-    31,
-    45
-   ],
-   [
-    "Verano",
-    "4.7",
-    570,
-    23,
-    45
+    29,
+    43
    ],
    [
     "Mosaic at Lake Toho",
     "4.5",
     187,
     20,
-    49
+    48
+   ],
+   [
+    "Verano",
+    "4.7",
+    570,
+    16,
+    43
    ],
    [
     "Cielo View",
     "4.9",
     82,
-    18,
-    38
+    16,
+    37
    ],
    [
     "Heritage Key Villas",
@@ -151,12 +151,12 @@
    [
     "Stillwater Lakes (you)",
     "4.2",
-    20,
+    21,
     0,
-    2
+    5
    ]
   ],
-  "note": "Map ranks from the Dec 20 scan. Review counts as last read."
+  "note": "Map ranks from the Dec 25 scan. Review counts as last read."
  },
  "ask": {
   "title": "This week: ask for one review",
@@ -180,8 +180,8 @@
  },
  "shortLink": "moveinlocal.com/review/stillwater-lakes",
  "talk": {
-  "checked": "Dec 25",
-  "checkedIso": "2026-12-25",
+  "checked": "Dec 26",
+  "checkedIso": "2026-12-26",
   "offer": "2 months free (50% off 4 months on a 15 month lease), plus $1,200 off in Buildings 1 and 2 with move in by Jan 4.",
   "prices": [
    [
@@ -250,8 +250,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 25",
-  "checkedIso": "2026-12-25",
+  "checked": "Dec 26",
+  "checkedIso": "2026-12-26",
   "items": [
    {
     "name": "Cielo View",
@@ -316,8 +316,8 @@
     "basis": "Their prices: lowest base rent on their own site. Lease term not shown. Ask what term they were quoted.",
     "url": "https://cieloviewapts.com/floorplans/",
     "feesChecked": "Nov 19",
-    "checked": "Dec 25",
-    "checkedIso": "2026-12-25"
+    "checked": "Dec 26",
+    "checkedIso": "2026-12-26"
    },
    {
     "name": "The Jamison",
@@ -386,8 +386,8 @@
     "basis": "Their prices: lowest base rent on greystar.com, 12 month lease. Mandatory monthly costs are added on top.",
     "url": "https://www.greystar.com/the-jamison-kissimmee-fl/p_16895",
     "feesChecked": "Dec 21",
-    "checked": "Dec 25",
-    "checkedIso": "2026-12-25"
+    "checked": "Dec 26",
+    "checkedIso": "2026-12-26"
    },
    {
     "name": "Mosaic at Lake Toho",
@@ -456,8 +456,8 @@
     "basis": "Their prices: lowest posted rent on their own site, shown on an 18 month lease. Ask what term they were quoted.",
     "url": "https://www.advenirliving.com/laketoho/kissimmee/mosaic-at-lake-toho/conventional/",
     "feesChecked": "Nov 19",
-    "checked": "Dec 25",
-    "checkedIso": "2026-12-25"
+    "checked": "Dec 26",
+    "checkedIso": "2026-12-26"
    }
   ],
   "us": {
@@ -574,36 +574,6 @@
     "say": "Our studios are bigger at 678 square feet, with 2 months free on a 15 month lease. Ask what term and total they were quoted.",
     "verified": "Dec 20",
     "verifiedIso": "2026-12-20"
-   },
-   {
-    "id": "2026-12-19-jamison-2bed",
-    "rival": "The Jamison",
-    "row": "2 bed from",
-    "from": "$1,540",
-    "to": "$1,620",
-    "flip": true,
-    "src": "greystar.com",
-    "headline": "The Jamison 2 bedrooms now start at $1,620",
-    "detail": "Their lowest 2 bedroom now lists $1,620 base rent on a 12 month lease, up from $1,540, with monthly fees on top. Ours start at $1,902 (B2, 1,162 sq ft).",
-    "say": "Ours comes with 2 months free on a 15 month lease, and they post no special. Ask what total and term they were quoted.",
-    "fromLabel": "Lowest was",
-    "verified": "Dec 19",
-    "verifiedIso": "2026-12-19"
-   },
-   {
-    "id": "2026-12-19-jamison-1bed",
-    "rival": "The Jamison",
-    "row": "1 bed from",
-    "from": "$1,349",
-    "to": "$1,359",
-    "flip": true,
-    "src": "greystar.com",
-    "headline": "The Jamison 1 bedrooms now start at $1,359",
-    "detail": "Their lowest 1 bedroom now lists $1,359 base rent on a 12 month lease, up from $1,349, with monthly fees on top. Ours start at $1,552 (A2).",
-    "say": "Ours comes with 2 months free on a 15 month lease, and they post no special. Ask what total and term they were quoted.",
-    "fromLabel": "Lowest was",
-    "verified": "Dec 19",
-    "verifiedIso": "2026-12-19"
    }
   ]
  },
@@ -727,7 +697,7 @@
     ],
     "h": "Use these on every tour",
     "b": "Resort style pool, Grand clubhouse and fireplace lounge, Game room and club room, Café with free coffee, Fitness center, Coworking hub and private offices, Two dog parks and pet wash, Pond and walking path, Courtyard with grills, Package lockers, EV charging, Garages for rent.",
-    "src": "Stillwater Lakes and rival websites · checked 12/25",
+    "src": "Stillwater Lakes and rival websites · checked 12/26",
     "cmp": {
      "cols": [
       "Stillwater",
@@ -775,7 +745,7 @@
     ],
     "h": "2 of 3 rivals post a special today",
     "b": "Stillwater Lakes: 2 months free (50% off 4 months on a 15 month lease), plus $1,200 off in Buildings 1 and 2 with move in by Jan 4. Mosaic at Lake Toho: up to 10 weeks free, conditions apply. Cielo View: 2 months free on select homes. The Jamison: no special posted.",
-    "src": "Each community’s website · checked 12/25",
+    "src": "Each community’s website · checked 12/26",
     "list": [
      [
       "Stillwater Lakes",
@@ -807,7 +777,7 @@
     ],
     "h": "All three rivals now list lower starting rents",
     "t": "rivals",
-    "src": "Each community’s website · checked 12/25",
+    "src": "Each community’s website · checked 12/26",
     "more": "Base rents. Our 1 bedrooms start at $1,552 (A2) now that the $1,424 A1 home is gone. The Jamison adds mandatory monthly costs on top, and Mosaic prices an 18 month lease, so ask what total and term they were quoted."
    },
    {
@@ -817,16 +787,16 @@
      "m",
      "Measured"
     ],
-    "h": "Cielo View has 82 reviews to our 20",
-    "b": "Our rating is 4.2 from 20 Google reviews.",
-    "src": "Google map scan · Dec 20",
+    "h": "Cielo View has 82 reviews to our 21",
+    "b": "Our rating is 4.2 from 21 Google reviews.",
+    "src": "Google reviews Dec 26 · Cielo View from the Dec 25 Google map scan",
     "stats": [
      [
       "4.2",
       "Our Google rating"
      ],
      [
-      "20",
+      "21",
       "Our reviews"
      ],
      [
@@ -843,11 +813,11 @@
      "Signal"
     ],
     "h": "AI assistants name Stillwater Lakes",
-    "b": "Named in 21 of 96 answers to renter questions, 18 of them recommending it.",
-    "src": "AI answer panel · Dec 20",
+    "b": "Named in 17 of 96 answers to renter questions, 11 of them recommending it.",
+    "src": "AI answer panel · Dec 25",
     "stats": [
      [
-      "21",
+      "17",
       "of 96 AI answers name you"
      ]
     ]
@@ -858,7 +828,7 @@
     "k": "edge",
     "q": "Where do we stand out against rivals?",
     "a": "From the Stillwater Lakes website: resort style pool, grand clubhouse and fireplace lounge, game room and club room, café with free coffee, fitness center, coworking hub and private offices, two dog parks and pet wash, pond and walking path, courtyard with grills, package lockers, EV charging, garages for rent.<ul><li>Deposit: $350 vs $500 at The Jamison and $500 at Mosaic at Lake Toho.</li><li>Pets: $20 a month and a $200 pet fee, vs $25 a month and a $350 pet fee at The Jamison.</li><li>Studios from $1,516 and townhomes. Cielo View has 1 and 2 bedrooms only.</li></ul>",
-    "s": "Stillwater Lakes and rival websites · checked 12/25"
+    "s": "Stillwater Lakes and rival websites · checked 12/26"
    },
    {
     "k": "ops",
@@ -870,41 +840,41 @@
     "k": "why",
     "q": "Why are tours not signing?",
     "a": "We cannot see each person’s reason, but here is what they see when they compare you:<ul><li>All three list lower starting rents on 1 bedrooms: The Jamison $1,359, Mosaic at Lake Toho $1,399 and Cielo View $1,549, against our $1,552.</li><li>Mosaic posts up to 10 weeks free, and Cielo View posts 2 months free on select homes.</li><li>Cielo View has 82 Google reviews to our 21.</li></ul>What wins them back: 2 months free (50% off 4 months on a 15 month lease), plus $1,200 off in Buildings 1 and 2 with move in by Jan 4, the $350 deposit, studios and townhomes, and a total cost check (The Jamison adds monthly fees, Mosaic prices an 18 month lease).",
-    "s": "Each community’s website · checked 12/25"
+    "s": "Each community’s website · checked 12/26"
    },
    {
     "k": "specials",
     "q": "What specials are rivals running?",
     "a": "Mosaic at Lake Toho: up to 10 weeks free, conditions apply. Cielo View: 2 months free on select homes, limited time holiday savings. The Jamison: no special posted. Stillwater Lakes: 2 months free (50% off 4 months on a 15 month lease), plus $1,200 off in Buildings 1 and 2 with move in by Jan 4.",
-    "s": "Each community’s website · checked 12/25"
+    "s": "Each community’s website · checked 12/26"
    },
    {
     "k": "rivals",
     "q": "Who are we up against?",
     "a": "Cielo View (1 beds from $1,549, 2 months free on select homes), The Jamison (from $1,359, no special posted, monthly fees added) and Mosaic at Lake Toho (from $1,399, up to 10 weeks free, conditions apply). Stillwater Lakes 1 beds now start at $1,552 and 3 beds at $2,354.",
-    "s": "Each community’s website · checked 12/25"
+    "s": "Each community’s website · checked 12/26"
    },
    {
     "k": "price",
     "q": "Are we priced right?",
     "a": "1 bed from: Stillwater Lakes $1,552, Cielo View $1,549, The Jamison $1,359, Mosaic at Lake Toho $1,399.<br>2 bed from: Stillwater Lakes $1,902, Cielo View $1,859, The Jamison $1,620, Mosaic at Lake Toho $1,799.<br>Studios from: Stillwater Lakes $1,516, The Jamison $1,425, Mosaic at Lake Toho $1,299. Cielo View has no studios.<br>3 bed from: Stillwater Lakes $2,354.<br>These are base rents. The Jamison adds mandatory monthly costs, Mosaic prices an 18 month lease and ours is on a 15 month lease, so confirm the term before quoting a difference.",
-    "s": "Each community’s website · checked 12/25"
+    "s": "Each community’s website · checked 12/26"
    },
    {
     "k": "reviews",
     "q": "How are our reviews?",
     "a": "4.2 stars from 21 Google reviews. Cielo View 4.9 (82), Mosaic at Lake Toho 4.5 (187), The Jamison 4.2 (255). Every review request counts.",
-    "s": "Google reviews Dec 25 · rival ratings from the Dec 20 Google map scan"
+    "s": "Google reviews Dec 26 · rival ratings from the Dec 25 Google map scan"
    },
    {
     "k": "ai",
     "q": "Is AI sending renters our way?",
-    "a": "AI assistants named Stillwater Lakes in 21 of 96 answers to renter questions, 18 of them recommending it, and listed it first in 6.",
-    "s": "AI answer panel · Dec 20"
+    "a": "AI assistants named Stillwater Lakes in 17 of 96 answers to renter questions, 11 of them recommending it, and listed it first in 7.",
+    "s": "AI answer panel · Dec 25"
    }
   ],
   "line": "Specials today: Mosaic up to 10 weeks free, conditions apply. Cielo View 2 months free on select homes. The Jamison posts no special.",
-  "briefSrc": "Websites checked 12/25 · Google scan Dec 20",
+  "briefSrc": "Websites checked 12/26 · Google scan Dec 25",
   "checked": "Dec 23",
   "checkedIso": "2026-12-23"
  }

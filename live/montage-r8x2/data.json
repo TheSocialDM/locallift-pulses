@@ -1,9 +1,17 @@
 {
  "property": "Montage",
  "city": "Tigard, Oregon",
- "updated": "2026-12-25T05:54:00-07:00",
- "updatedLabel": "Dec 25, 5:54 am Phoenix time",
+ "updated": "2026-12-26T05:56:00-07:00",
+ "updatedLabel": "Dec 26, 5:56 am Phoenix time",
  "feed": [
+  {
+   "src": "MoveInLocal guide · last 7 days",
+   "date": "Dec 20 to Dec 26",
+   "tone": "good",
+   "title": "2 visits to your guide and 1 Apply tap",
+   "body": "2 visits to your guide pages from Dec 20 to Dec 26, with 1 Apply tap.",
+   "action": "When a roommate pair asks, lead with the $2,270 C1 2 bedroom, $1,135 each."
+  },
   {
    "src": "Rival watch · their own sites",
    "date": "Dec 25",
@@ -11,6 +19,14 @@
    "title": "The Overland 1 bedrooms now start at $1,415",
    "body": "Read Dec 25: The Overland now lists an Urban One Bedroom (606 sq ft, 1 available) at $1,415 base rent on a 12 month lease; the lowest was $1,420. Their 2 bedrooms still start at $1,924. The Steward, Mercato Grove, every rival offer and our own prices and offer are unchanged.",
    "action": "On select 2 bedrooms, lead with price drops plus 2 months free through Dec 31. Ask what term and total they were quoted."
+  },
+  {
+   "src": "Weekly Pulse · AI answers",
+   "date": "Dec 25",
+   "tone": "good",
+   "title": "AI assistants name you in 40 of 96 answers",
+   "body": "On the Dec 25 panel, AI assistants named Montage in 40 of 96 renter answers, more than any community in your comp set, and picked it first in 13. The Steward was named in 30. On Google Maps you are 1st at your door and in the top 20 at 24 of 49 points.",
+   "action": "One new Google review puts you ahead of The Steward: you both have 34 at 4.7."
   },
   {
    "src": "Rival watch · their own sites",
@@ -29,34 +45,18 @@
    "action": "On select 2 bedrooms, lead with price drops plus 2 months free through Dec 31. Do not quote the $1,000 bonus."
   },
   {
-   "src": "Weekly Pulse · AI answers",
-   "date": "Dec 20",
-   "tone": "good",
-   "title": "AI assistants picked you first in 20 answers",
-   "body": "On the Dec 20 panel, AI assistants named Montage in 41 of 96 renter answers and picked it first in 20 (38 and 15 on Dec 11, counted the same way). The Steward was picked first in 8. On Google Maps you are 1st at your door and in the top 20 at 24 of 49 points.",
-   "action": "One new Google review puts you ahead of The Steward: you both have 34 at 4.7."
-  },
-  {
    "src": "Montage website · last 4 weeks",
    "date": "Nov 23 to Dec 20",
    "tone": "info",
    "title": "Google search brought the most website leads",
    "body": "34 completed website forms from Nov 23 to Dec 20: 18 from Google search, 8 direct and 8 from Google Ads. Calls and walk ins are not counted.",
    "action": "Ask every tour how they found us and tap it in the app."
-  },
-  {
-   "src": "MoveInLocal guide · last 7 days",
-   "date": "Dec 18 to Dec 24",
-   "tone": "good",
-   "title": "2 visits to your guide and 1 Apply tap",
-   "body": "2 visits to your guide pages from Dec 18 to Dec 24, with 1 Apply tap.",
-   "action": "When a roommate pair asks, lead with the $2,270 C1 2 bedroom, $1,135 each."
   }
  ],
  "score": {
   "index": 71,
   "prev": 71,
-  "date": "Dec 18 Weekly Pulse",
+  "date": "Dec 25 Weekly Pulse",
   "parts": [
    [
     "Reputation",
@@ -89,35 +89,35 @@
   [
    "1st",
    "At your front door",
-   "Google Maps, Dec 20"
+   "Google Maps, Dec 25"
   ],
   [
-   "41 of 96",
+   "40 of 96",
    "AI answers name you",
-   "Panel of Dec 20"
+   "Panel of Dec 25"
   ],
   [
    "24 of 49",
    "Map points in top 20",
-   "Scan of Dec 20"
+   "Scan of Dec 25"
   ]
  ],
  "rivals": {
-  "date": "Dec 20 map scan",
+  "date": "Dec 25 map scan",
   "rows": [
    [
     "The Overland",
     "4.0",
     62,
-    13,
-    40
+    18,
+    43
    ],
    [
     "The Steward",
     "4.7",
     34,
     1,
-    30
+    31
    ],
    [
     "Montage (you)",
@@ -127,18 +127,18 @@
     24
    ],
    [
-    "Mercato Grove",
-    "4.4",
-    87,
+    "Pacific Ridge",
+    "4.1",
+    15,
     0,
     6
    ],
    [
-    "Pacific Ridge",
-    "4.1",
-    14,
+    "Mercato Grove",
+    "4.4",
+    87,
     0,
-    6
+    4
    ],
    [
     "Willow Apartments",
@@ -148,7 +148,7 @@
     0
    ]
   ],
-  "note": "Map ranks from the Dec 20 scan. Review counts as last read."
+  "note": "Map ranks from the Dec 25 scan. Review counts as last read."
  },
  "ask": {
   "title": "This week: ask for one review",
@@ -172,8 +172,8 @@
  },
  "shortLink": "moveinlocal.com/review/montage",
  "talk": {
-  "checked": "Dec 25",
-  "checkedIso": "2026-12-25",
+  "checked": "Dec 26",
+  "checkedIso": "2026-12-26",
   "offer": "Select 2 bedrooms: price drops plus 2 months free, through Dec 31.",
   "prices": [
    [
@@ -238,8 +238,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 25",
-  "checkedIso": "2026-12-25",
+  "checked": "Dec 26",
+  "checkedIso": "2026-12-26",
   "items": [
    {
     "name": "The Overland",
@@ -308,8 +308,8 @@
     "basis": "Their prices: lowest base rent on their own site, each shown for a 12 month lease. Other fees apply on top.",
     "url": "https://www.livetheoverland.com/floorplans",
     "feesChecked": "Dec 21",
-    "checked": "Dec 25",
-    "checkedIso": "2026-12-25"
+    "checked": "Dec 26",
+    "checkedIso": "2026-12-26"
    },
    {
     "name": "The Steward",
@@ -374,8 +374,8 @@
     "basis": "Their prices: lowest base rent listed. Lease term not shown.",
     "url": "https://bethesteward.com/floorplans/",
     "feesChecked": "Nov 16",
-    "checked": "Dec 25",
-    "checkedIso": "2026-12-25"
+    "checked": "Dec 26",
+    "checkedIso": "2026-12-26"
    },
    {
     "name": "Mercato Grove",
@@ -440,8 +440,8 @@
     "basis": "Their prices: lowest base rent listed on greystar.com Dec 21 (1 bed on a 12 month lease, 2 bed on a 13 month lease). Their special: mercatogrove.com homepage.",
     "url": "https://www.greystar.com/mercato-grove-apartments-lake-oswego-or/p_17860",
     "feesChecked": "Dec 21",
-    "checked": "Dec 25",
-    "checkedIso": "2026-12-25"
+    "checked": "Dec 26",
+    "checkedIso": "2026-12-26"
    }
   ],
   "us": {
@@ -545,51 +545,6 @@
     "say": "Our 1 bedrooms are bigger at 873 square feet, with a $400 deposit and $35 pet rent. Ask what term and total they were quoted.",
     "verified": "Dec 22",
     "verifiedIso": "2026-12-22"
-   },
-   {
-    "id": "2026-12-19-mercato-1bed",
-    "rival": "Mercato Grove",
-    "row": "1 bed from",
-    "from": "$2,117",
-    "to": "$2,069",
-    "flip": false,
-    "src": "greystar.com",
-    "headline": "Mercato Grove 1 bedrooms now start at $2,069",
-    "detail": "Their lowest 1 bedroom (C13, 546 sq ft) now lists $2,069 base rent on a 12 month lease, down from $2,117. Ours still start lower at $1,990 (B4 Type A, 873 sq ft).",
-    "say": "Our 1 bedrooms still start lower, with more space. Ask what term and total they were quoted.",
-    "fromLabel": "Lowest was",
-    "verified": "Dec 19",
-    "verifiedIso": "2026-12-19"
-   },
-   {
-    "id": "2026-12-19-overland-2bed",
-    "rival": "The Overland",
-    "row": "2 bed from",
-    "from": "$1,887",
-    "to": "$1,825",
-    "flip": true,
-    "src": "livetheoverland.com",
-    "headline": "The Overland 2 bedrooms now start at $1,825",
-    "detail": "Their lowest 2 bedroom now lists $1,825 base rent on a 12 month lease, down from $1,887. Ours start at $2,270 (C1, 957 sq ft).",
-    "say": "On select 2 bedrooms we have price drops plus 2 months free, against their up to 6 weeks on select homes. Ask what term and total they were quoted.",
-    "fromLabel": "Lowest was",
-    "verified": "Dec 19",
-    "verifiedIso": "2026-12-19"
-   },
-   {
-    "id": "2026-12-19-overland-1bed",
-    "rival": "The Overland",
-    "row": "1 bed from",
-    "from": "$1,486",
-    "to": "$1,446",
-    "flip": true,
-    "src": "livetheoverland.com",
-    "headline": "The Overland 1 bedrooms now start at $1,446",
-    "detail": "Their lowest 1 bedroom now lists $1,446 base rent on a 12 month lease, down from $1,486. Ours start at $1,990 (B4 Type A, 873 sq ft).",
-    "say": "Our 1 bedroom is 873 sq ft, so compare size and total. Ask what term and total they were quoted.",
-    "fromLabel": "Lowest was",
-    "verified": "Dec 19",
-    "verifiedIso": "2026-12-19"
    }
   ]
  },
@@ -758,7 +713,7 @@
     ],
     "h": "Use these on every tour",
     "b": "Pool and spa, sky lounge, golf simulator game room, dog park and indoor pet spa, guest suite, private garages with direct hallway access, and EV charging. Deposit is $400 vs $500 at The Overland and Mercato Grove. Pet rent is $35 a month vs $50 at The Overland and $55 at Mercato Grove, with no pet fee and up to 3 pets.",
-    "src": "Montage and rival websites · checked 12/25",
+    "src": "Montage and rival websites · checked 12/26",
     "cmp": {
      "cols": [
       "Montage",
@@ -801,7 +756,7 @@
     ],
     "h": "Your 2 months free runs through Dec 31",
     "b": "Montage: select 2 bedrooms get price drops plus 2 months free, through Dec 31. The Overland: up to 6 weeks free. The Steward: free rent on qualifying new leases, amount not posted. Mercato Grove: up to 6 weeks free plus 6 months free parking.",
-    "src": "Each community’s website · checked 12/25",
+    "src": "Each community’s website · checked 12/26",
     "list": [
      [
       "Montage",
@@ -845,7 +800,7 @@
     ],
     "h": "The Overland and The Steward list lower starting rents",
     "t": "rivals",
-    "src": "Each community’s website · checked 12/25"
+    "src": "Each community’s website · checked 12/26"
    },
    {
     "lab": "GOOGLE LISTING LEADS",
@@ -879,11 +834,11 @@
      "Signal"
     ],
     "h": "AI assistants name Montage",
-    "b": "ChatGPT sent 29 website visits in 4 weeks, with no completed forms traced to it.",
-    "src": "AI answer panel 12/20 · website visits Nov 23 to Dec 20",
+    "b": "Named in 40 of 96 answers to renter questions, first pick in 13. ChatGPT sent 29 website visits in 4 weeks, with no completed forms traced to it.",
+    "src": "AI answer panel 12/25 · website visits Nov 23 to Dec 20",
     "stats": [
      [
-      "41",
+      "40",
       "of 96 AI answers name you"
      ],
      [
@@ -902,7 +857,7 @@
     "k": "edge",
     "q": "Where do we stand out against rivals?",
     "a": "From the Montage website: pool and spa, sky lounge, golf simulator game room, dog park and indoor pet spa, guest suite, private garages with direct hallway access, and EV charging.<ul><li>Deposit: $400 vs $500 at The Overland and Mercato Grove (The Steward is also $400).</li><li>Pet rent: $35 a month vs $50 at The Overland and $55 at Mercato Grove, with no pet fee and up to 3 pets.</li><li>Google rating: 4.7, tied with The Steward for the highest of the 4.</li></ul>",
-    "s": "Montage and rival websites · checked 12/25, rival ratings from the Dec 18 Weekly Pulse"
+    "s": "Montage and rival websites · checked 12/26, rival ratings from the Dec 18 Weekly Pulse"
    },
    {
     "k": "ops",
@@ -914,13 +869,13 @@
     "k": "why",
     "q": "Why are tours not signing?",
     "a": "We cannot see each person’s reason, but here is what they see when they compare you:<ul><li>The Overland lists 1 beds from $1,415. Montage 1 beds start at $1,990, Mercato Grove at $2,069, and The Steward lists no 1 beds today.</li><li>The Overland adds up to 6 weeks free on select homes. Your 2 months free is on select 2 bedrooms only.</li><li>The Steward lists 2 beds from $1,999 and The Overland from $1,924, vs your $2,270.</li></ul>What wins them back: price drops plus 2 months free on select 2 beds through Dec 31, the $400 deposit, $35 pet rent and the 4.7 rating.",
-    "s": "Each community’s website · checked 12/25"
+    "s": "Each community’s website · checked 12/26"
    },
    {
     "k": "specials",
     "q": "What specials are rivals running?",
     "a": "The Overland: up to 6 weeks free. The Steward: free rent on qualifying new leases, amount not posted. Mercato Grove: up to 6 weeks free plus 6 months free parking. Montage: select 2 bedrooms get price drops plus 2 months free, through Dec 31.",
-    "s": "Each community’s website · checked 12/25"
+    "s": "Each community’s website · checked 12/26"
    },
    {
     "k": "src",
@@ -932,13 +887,13 @@
     "k": "rivals",
     "q": "Who are we up against?",
     "a": "The Overland (1 beds from $1,415, up to 6 weeks free), The Steward (2 beds from $1,999, no 1 beds listed today, free rent on qualifying new leases) and Mercato Grove (1 beds from $2,069, up to 6 weeks free plus 6 months free parking). Montage 1 beds start at $1,990.",
-    "s": "Each community’s website · checked 12/25"
+    "s": "Each community’s website · checked 12/26"
    },
    {
     "k": "price",
     "q": "Are we priced right?",
     "a": "1 bed from: Montage $1,990, The Overland $1,415, The Steward none listed, Mercato Grove $2,069.<br>2 bed from: Montage $2,270, The Overland $1,924, The Steward $1,999, Mercato Grove $2,856.<br>Your $400 deposit and $35 pet rent are both lower than The Overland and Mercato Grove. The Steward also asks a $400 deposit. Montage's lease term is not posted, so confirm the term with the office before quoting a difference.",
-    "s": "Each community’s website · checked 12/25"
+    "s": "Each community’s website · checked 12/26"
    },
    {
     "k": "gbp",
@@ -950,17 +905,17 @@
     "k": "reviews",
     "q": "How are our reviews?",
     "a": "4.7 stars from 34 Google reviews, level with The Steward 4.7 (34). Mercato Grove 4.4 (87), The Overland 4.0 (62). Our newest review is from Nov 12, so every review request counts.",
-    "s": "Google reviews Dec 23 · rival ratings from the Dec 18 Weekly Pulse"
+    "s": "Google reviews Dec 26 · rival ratings from the Dec 25 Weekly Pulse"
    },
    {
     "k": "ai",
     "q": "Is AI sending renters our way?",
-    "a": "AI assistants named Montage in 41 of 96 answers to renter questions and picked it first in 20. ChatGPT sent 29 website visits in 4 weeks, with no completed forms traced to it. Bing search sent 41 visits.",
-    "s": "AI answer panel 12/20 · website visits Nov 23 to Dec 20"
+    "a": "AI assistants named Montage in 40 of 96 answers to renter questions, 19 of them recommending it, and picked it first in 13. ChatGPT sent 29 website visits in 4 weeks, with no completed forms traced to it. Bing search sent 41 visits.",
+    "s": "AI answer panel 12/25 · website visits Nov 23 to Dec 20"
    }
   ],
   "line": "Leads in 4 weeks: Google search 18, direct 8, Google Ads 8.",
-  "briefSrc": "Websites checked 12/25 · leads Nov 23 to Dec 20",
+  "briefSrc": "Websites checked 12/26 · leads Nov 23 to Dec 20",
   "checked": "Dec 23",
   "checkedIso": "2026-12-23"
  }

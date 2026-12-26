@@ -1,8 +1,8 @@
 {
  "property": "Cuvee",
  "city": "Glendale, Arizona",
- "updated": "2026-12-25T05:54:00-07:00",
- "updatedLabel": "Dec 25, 5:54 am Phoenix time",
+ "updated": "2026-12-26T05:56:00-07:00",
+ "updatedLabel": "Dec 26, 5:56 am Phoenix time",
  "rv": {
   "rating": "3.4",
   "count": "106",
@@ -40,21 +40,13 @@
    "title": "No new reviews, 3.4 stars on 106",
    "body": "Read Dec 17: no new reviews since Nov 25. That review about access codes and keys, the hot tub and the coffee station has a reply, posted Dec 2. You are at 3.4 stars on 106 reviews.",
    "link": "https://www.google.com/maps/place/?q=place_id:ChIJWW93lKNBK4cRWrru46ZzwgU"
-  },
-  {
-   "src": "Rival watch · their own sites",
-   "date": "Dec 11",
-   "tone": "info",
-   "title": "Prose Desert River added a $250 gift card",
-   "body": "Read Dec 11: Prose Desert River now shows up to 12 weeks free base rent plus a $250 gift card with move in by Jan 15, 2027. Broadstone Westgate (up to 12 weeks free plus up to $1,500 off move in on 2 bedrooms) and Glen 91 (12 weeks free on 1 bedrooms, 10 on 2 bedrooms) are unchanged.",
-   "action": "Ours is up to 12 weeks free plus 6 months free parking. Ask which homes and lease terms their offer covers."
   }
  ],
  "tiles": [
   [
    "3.4",
    "Google rating",
-   "106 reviews, read Dec 21"
+   "106 reviews, read Dec 26"
   ],
   [
    "89.0%",
@@ -129,8 +121,8 @@
   "through": "Dec 24"
  },
  "talk": {
-  "checked": "Dec 25",
-  "checkedIso": "2026-12-25",
+  "checked": "Dec 26",
+  "checkedIso": "2026-12-26",
   "offer": "Up to 12 weeks free plus 6 months free parking, limited time. Also a limited time $99 admin fee with application fees waived, on select terms. Ask your manager which homes and lease terms qualify.",
   "prices": [
    [
@@ -182,8 +174,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 25",
-  "checkedIso": "2026-12-25",
+  "checked": "Dec 26",
+  "checkedIso": "2026-12-26",
   "items": [
    {
     "name": "Broadstone Westgate",
@@ -239,11 +231,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 25. Fees and review site ratings for all communities: market data Dec 20. Cuvee offer from its website Dec 25. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
+    "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 26. Fees and review site ratings for all communities: market data Dec 20. Cuvee offer from its website Dec 25. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
     "url": "https://www.broadstonewestgate.com/",
     "feesChecked": "Dec 20",
-    "checked": "Dec 25",
-    "checkedIso": "2026-12-25"
+    "checked": "Dec 26",
+    "checkedIso": "2026-12-26"
    },
    {
     "name": "Glen 91",
@@ -299,11 +291,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 25. Fees and review site ratings for all communities: market data Dec 20. Cuvee offer from its website Dec 25. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
+    "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 26. Fees and review site ratings for all communities: market data Dec 20. Cuvee offer from its website Dec 25. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
     "url": "https://www.glen91.com/",
     "feesChecked": "Dec 20",
-    "checked": "Dec 25",
-    "checkedIso": "2026-12-25"
+    "checked": "Dec 26",
+    "checkedIso": "2026-12-26"
    },
    {
     "name": "Prose Desert River",
@@ -359,11 +351,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 25. Fees and review site ratings for all communities: market data Dec 20. Cuvee offer from its website Dec 25. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
+    "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 26. Fees and review site ratings for all communities: market data Dec 20. Cuvee offer from its website Dec 25. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
     "url": "https://www.prosedesertriver.com/",
     "feesChecked": "Dec 20",
-    "checked": "Dec 25",
-    "checkedIso": "2026-12-25"
+    "checked": "Dec 26",
+    "checkedIso": "2026-12-26"
    }
   ],
   "us": {
