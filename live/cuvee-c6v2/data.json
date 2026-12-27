@@ -1,8 +1,8 @@
 {
  "property": "Cuvee",
  "city": "Glendale, Arizona",
- "updated": "2026-12-26T05:56:00-07:00",
- "updatedLabel": "Dec 26, 5:56 am Phoenix time",
+ "updated": "2026-12-27T05:52:00-07:00",
+ "updatedLabel": "Dec 27, 5:52 am Phoenix time",
  "rv": {
   "rating": "3.4",
   "count": "106",
@@ -46,7 +46,7 @@
   [
    "3.4",
    "Google rating",
-   "106 reviews, read Dec 26"
+   "106 reviews, read Dec 27"
   ],
   [
    "89.0%",
@@ -118,11 +118,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 24"
+  "through": "Dec 25"
  },
  "talk": {
-  "checked": "Dec 26",
-  "checkedIso": "2026-12-26",
+  "checked": "Dec 27",
+  "checkedIso": "2026-12-27",
   "offer": "Up to 12 weeks free plus 6 months free parking, limited time. Also a limited time $99 admin fee with application fees waived, on select terms. Ask your manager which homes and lease terms qualify.",
   "prices": [
    [
@@ -174,8 +174,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 26",
-  "checkedIso": "2026-12-26",
+  "checked": "Dec 27",
+  "checkedIso": "2026-12-27",
   "items": [
    {
     "name": "Broadstone Westgate",
@@ -231,11 +231,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 26. Fees and review site ratings for all communities: market data Dec 20. Cuvee offer from its website Dec 25. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
+    "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 27. Fees and review site ratings for all communities: market data Dec 20. Cuvee offer from its website Dec 27. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
     "url": "https://www.broadstonewestgate.com/",
     "feesChecked": "Dec 20",
-    "checked": "Dec 26",
-    "checkedIso": "2026-12-26"
+    "checked": "Dec 27",
+    "checkedIso": "2026-12-27"
    },
    {
     "name": "Glen 91",
@@ -291,11 +291,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 26. Fees and review site ratings for all communities: market data Dec 20. Cuvee offer from its website Dec 25. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
+    "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 27. Fees and review site ratings for all communities: market data Dec 20. Cuvee offer from its website Dec 27. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
     "url": "https://www.glen91.com/",
     "feesChecked": "Dec 20",
-    "checked": "Dec 26",
-    "checkedIso": "2026-12-26"
+    "checked": "Dec 27",
+    "checkedIso": "2026-12-27"
    },
    {
     "name": "Prose Desert River",
@@ -351,11 +351,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 26. Fees and review site ratings for all communities: market data Dec 20. Cuvee offer from its website Dec 25. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
+    "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 27. Fees and review site ratings for all communities: market data Dec 20. Cuvee offer from its website Dec 27. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
     "url": "https://www.prosedesertriver.com/",
     "feesChecked": "Dec 20",
-    "checked": "Dec 26",
-    "checkedIso": "2026-12-26"
+    "checked": "Dec 27",
+    "checkedIso": "2026-12-27"
    }
   ],
   "us": {
