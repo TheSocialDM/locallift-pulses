@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-28",
  "data_note": "Market posts show their source and data date.",
  "month_label": "December 2026",
  "posts": [
@@ -7,70 +7,78 @@
    "key": "market",
    "day": "Monday",
    "label": "Market Update",
-   "img": "2026-12-21_market.jpg",
-   "google_img": "2026-12-21_market_photo.jpg",
-   "alt": "Scottsdale market update post: more homes for sale, 4.2 months of supply, over desert mountains and a valley of homes",
-   "caption": "Scottsdale buyers had more to choose from in November. There were 1,458 single family homes for sale, up 4.7% from 1,393 a year ago, and supply rose to 4.2 months from 4.1. Source: Phoenix REALTORS, ARMLS data, November 2026 vs November 2025. #ScottsdaleAZ #ScottsdaleRealEstate",
-   "google": "<b>Scottsdale homes, November 2026.</b> 1,458 single family homes were for sale, up 4.7% from a year ago, with 4.2 months of supply, up from 4.1. Thinking about buying or selling? Ask me what it means for you. Source: Phoenix REALTORS, ARMLS data."
+   "img": "2026-12-28_market.jpg",
+   "google_img": "2026-12-28_market_photo.jpg",
+   "alt": "Scottsdale market update post: sold 21 days faster year over year, 67 days vs 88, over a wide valley of homes and distant mountains",
+   "caption": "Scottsdale single family homes sold faster in November. Homes spent 67 days on market until sale, down 23.9% from 88 days in November 2025. Source: Phoenix REALTORS, ARMLS data, November 2026 vs November 2025. #ScottsdaleAZ #ScottsdaleRealEstate",
+   "google": "<b>Scottsdale homes, November 2026.</b> Single family homes spent 67 days on market until sale, down from 88 a year ago. Thinking about buying or selling? Ask me what it means for you. Source: Phoenix REALTORS, ARMLS data."
   },
   {
    "key": "corner",
    "day": "Wednesday",
    "label": "Community Spotlight",
-   "img": "2026-12-21_corner.jpg",
-   "google_img": "2026-12-21_corner_photo.jpg",
-   "alt": "Holiday Lights at McCormick Stillman Railroad Park, through Dec 30 post, over soft gold holiday light bokeh",
-   "caption": "Holiday Lights at McCormick Stillman Railroad Park, 7301 E Indian Bend Rd, runs nightly through Dec 30, 5:30 to 9:30 pm, with train and carousel rides. No Holiday Lights on Dec 24 and 25. Tickets are $15 for ages 3 and up (2 and under free) and must be bought in advance online. Who is riding the train this year? #ScottsdaleAZ #ScottsdaleHolidays",
-   "google": "<b>Holiday Lights at McCormick Stillman Railroad Park, through Dec 30.</b> Nightly 5:30 to 9:30 pm with train and carousel rides; no Holiday Lights Dec 24 and 25. Tickets $15 for ages 3 and up, bought in advance online. Thinking about a move? Ask me about homes in Scottsdale."
+   "img": "2026-12-28_corner.jpg",
+   "google_img": "2026-12-28_corner_photo.jpg",
+   "alt": "NYE Party on the Park, Thursday Dec 31 at Scottsdale Civic Center post, over gold sparkle and a champagne bottle on a dark table",
+   "caption": "NYE Party on the Park is new this year at Scottsdale Civic Center in Old Town. Thursday, Dec 31 from 8 pm, with The Docksiders, a countdown and a drone show right after. Ages 21+. General admission is $89, all in. Where are you ringing in 2027? #ScottsdaleAZ #ScottsdaleNYE",
+   "google": "<b>NYE Party on the Park, Thursday, Dec 31.</b> Scottsdale Civic Center, from 8 pm, with The Docksiders, a midnight countdown and a drone show. Ages 21+, general admission $89. Thinking about a move? Ask me about homes in Scottsdale."
   },
   {
    "key": "smart",
    "day": "Friday",
-   "label": "Seller Tip",
-   "img": "2026-12-21_seller.jpg",
-   "google_img": "2026-12-21_seller_photo.jpg",
-   "alt": "Know your net before you list seller tip post, hands with a pen and calculator",
-   "caption": "Know your net before you list. A net sheet estimates what you keep: your price minus the loan payoff, agreed commissions, title, escrow and HOA fees, and prorated taxes. Run your net at a few prices first. #ScottsdaleAZ #HomeSellingTips",
-   "google": "<b>Selling in Scottsdale? Know your net before you list.</b> A net sheet estimates what you keep: your price minus the loan payoff, agreed commissions, title, escrow and HOA fees, and prorated taxes. Run it at a few prices first."
+   "label": "Buyer Tip",
+   "img": "2026-12-28_buyer.jpg",
+   "google_img": "2026-12-28_buyer_photo.jpg",
+   "alt": "Buying in 2027? Check your credit first buyer tip post, woman reading papers at a kitchen table",
+   "caption": "Buying in 2027? Check your credit first. Pull your free credit reports from all three bureaus at AnnualCreditReport.com and dispute any errors before a lender checks your credit. Fixing a mistake can take weeks, so start early. #ScottsdaleAZ #HomeBuyingTips",
+   "google": "<b>Buying in 2027? Check your credit first.</b> Pull your free credit reports at AnnualCreditReport.com and dispute any errors before a lender checks your credit. Fixing a mistake can take weeks, so start early."
   }
  ],
  "tiles": [
   {
    "key": "questions",
-   "img": "2026-12-14_market.jpg",
-   "alt": "Scottsdale market update post: pending sales down 54%, sellers got 96% of list, over a desert valley with city lights at dusk"
+   "img": "2026-12-21_market.jpg",
+   "alt": "Scottsdale market update post: more homes for sale, 4.2 months of supply, over desert mountains and a valley of homes"
   },
   {
    "key": "lesson",
-   "img": "2026-12-14_buyer.jpg",
-   "alt": "Ask about seller credits in your offer buyer tip post, couple signing papers"
+   "img": "2026-12-21_seller.jpg",
+   "alt": "Know your net before you list seller tip post, hands with a pen and calculator"
   }
  ],
  "brief": {
-  "headline": "More homes for sale. 4.2 months of supply.",
+  "headline": "Sold 21 days faster. Year over year.",
   "stats": [
    [
-    "1,458",
-    "Scottsdale single family homes for sale, Nov 2026, up 4.7% from 1,393 a year ago"
+    "67",
+    "Days on market until sale, Scottsdale single family, Nov 2026, down 23.9%"
    ],
    [
-    "4.2",
-    "Months of supply, Scottsdale single family, Nov 2026, up from 4.1 a year ago"
+    "88",
+    "Days on market until sale, Scottsdale single family, Nov 2025"
    ]
   ],
-  "line": "Scottsdale buyers had more homes to choose from in November, with 4.2 months of supply.",
-  "say": "“In November, Scottsdale had 1,458 single family homes for sale, up 4.7% from a year ago, and 4.2 months of supply.”",
+  "line": "Scottsdale single family homes sold 21 days faster in November than a year ago.",
+  "say": "“In November, Scottsdale single family homes spent 67 days on market until sale, down from 88 a year ago.”",
   "src": "Market numbers from Phoenix REALTORS, ARMLS data through Nov 2026, as of Dec 3 2026."
  },
- "float": "Scottsdale in November 2026: 1,458 single family homes for sale, up 4.7% from a year ago, with 4.2 months of supply.",
+ "float": "Scottsdale in November 2026: single family homes spent 67 days on market until sale, down from 88 a year ago.",
  "feed": [
+  {
+   "img": "2026-12-28_buyer.jpg",
+   "alt": "Buying in 2027? Check your credit first buyer tip post, woman reading papers at a kitchen table"
+  },
+  {
+   "img": "2026-12-28_corner.jpg",
+   "alt": "NYE Party on the Park, Thursday Dec 31 at Scottsdale Civic Center post, over gold sparkle and a champagne bottle on a dark table"
+  },
+  {
+   "img": "2026-12-28_market.jpg",
+   "alt": "Scottsdale market update post: sold 21 days faster year over year, 67 days vs 88, over a wide valley of homes and distant mountains"
+  },
   {
    "img": "2026-12-21_seller.jpg",
    "alt": "Know your net before you list seller tip post, hands with a pen and calculator"
-  },
-  {
-   "img": "2026-12-21_corner.jpg",
-   "alt": "Holiday Lights at McCormick Stillman Railroad Park, through Dec 30 post, over soft gold holiday light bokeh"
   },
   {
    "img": "2026-12-21_market.jpg",
@@ -91,14 +99,6 @@
   {
    "img": "2026-12-07_market.jpg",
    "alt": "Scottsdale market update post: houses up 5.9%, condos down 1%, over a desert valley with saguaros and homes"
-  },
-  {
-   "img": "2026-11-30_buyer.jpg",
-   "alt": "Read the HOA papers before you fall in love buyer tip post"
-  },
-  {
-   "img": "2026-11-30_market.jpg",
-   "alt": "Scottsdale market update post: fewer new listings, sales still up this year"
   }
  ]
 }
