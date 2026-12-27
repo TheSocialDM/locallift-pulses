@@ -1,0 +1,5 @@
+{"edition":"No. 10","built":"2026-12-27",
+"melanie":{"brand":5426985,"id":488232466,"uuid":"2695313724220132960","when":"2026-12-31T08:11 America/Phoenix","note":"replaced loaded post 484398883 in place, image added"},
+"pillar":{"brand":8337591,"id":488232486,"uuid":"4290537670880675169","when":"2026-12-31T08:41","note":"replaced loaded post 484398903 in place, auto publish"},
+"michael":{"brand":5426568,"id":488232955,"uuid":"-3808016681030499824","when":"2027-01-04T07:41","note":"createScheduledPostForReview optional, reviewer michaelshad@me.com"},
+"locallift":{"brand":8337527,"id":488232991,"uuid":"683365526693888706","when":"2027-01-06T12:41","note":"auto publish; company page also has a post 8:15 AM that day"}}

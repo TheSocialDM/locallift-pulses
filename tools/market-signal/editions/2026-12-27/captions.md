@@ -32,7 +32,7 @@ When the market shifts like this, a plan built for heavy competition may need a 
 
 1. Decide now which result in your own numbers would lead you to change course.
 2. Review which marketing sources produced signed leases this year, not only leads.
-3. Review where this year's new residents moved from, if applications record it.
+3. Note where this year's new residents moved from, if applications record it.
 4. Sort this year's move out reasons and note which ones came up most.
 
 Which of these would be hardest for your team to answer today?
