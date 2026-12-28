@@ -1,14 +1,30 @@
 {
  "property": "Elevation SanTan",
  "city": "Gilbert, Arizona",
- "updated": "2026-12-27T05:52:00-07:00",
- "updatedLabel": "Dec 27, 5:52 am Phoenix time",
+ "updated": "2026-12-28T06:04:00-07:00",
+ "updatedLabel": "Dec 28, 6:04 am Phoenix time",
  "rv": {
   "rating": "4.4",
   "count": "123",
   "vs": "Rival scores come from review sites, not Google. Every ask grows our Google count."
  },
  "feed": [
+  {
+   "src": "Elevation SanTan website",
+   "date": "Dec 28",
+   "tone": "info",
+   "title": "1 bedrooms now start at $1,775",
+   "body": "Read Dec 28: elevationsantan.com now shows the A3 1 bedroom as Inquire for details too, so the lowest 1 bedroom listed as available is $1,775 (A2, 1 available), up from $1,660. Studios still start at $1,465 and 2 bedrooms at $1,875. Our offer and every rival offer are unchanged.",
+   "action": "Quote 1 bedrooms from $1,775. Ask your manager which homes and lease terms get the up to 10 weeks free."
+  },
+  {
+   "src": "Market Survey",
+   "date": "Dec 27",
+   "tone": "good",
+   "title": "We are leasing faster than the market",
+   "body": "Leases from Nov 22 to Dec 26: Elevation SanTan signed 3.8 a week against a 2.2 rival average, and the last 5 weeks ran 3, 4, 4, 5 and 3. Only Redstone signed more (6.0 a week). You are 95.6% leased, the same as the rival average.",
+   "action": "Keep the pace: up to 10 weeks free on select homes is longer than The Flats, Baron and Redstone post."
+  },
   {
    "src": "Elevation SanTan website",
    "date": "Dec 24",
@@ -24,14 +40,6 @@
    "title": "1 bedrooms now start at $1,585",
    "body": "Read Dec 22: elevationsantan.com lists 1 bedroom homes from $1,585 (A1), up from $1,530. Studios still start at $1,465 (S1) and 2 bedrooms at $1,875 (B2), with 10 weeks free on select homes and lease terms while supplies last. Rival offers are unchanged.",
    "action": "Quote 1 bedrooms from $1,585. Ask your manager which homes and lease terms get the 10 weeks free."
-  },
-  {
-   "src": "Market Survey",
-   "date": "Dec 20",
-   "tone": "good",
-   "title": "We are leasing faster than the market",
-   "body": "Leases from Nov 15 to Dec 19: Elevation SanTan signed 3.4 a week against a 2.2 rival average, and the last 5 weeks ran 1, 3, 4, 4 and 5. Only Redstone signed more (5.0 a week). You are 95.6% leased, rivals average 95.4%.",
-   "action": "Keep the pace: up to 10 weeks free on select homes is longer than The Flats, Baron and Redstone post."
   },
   {
    "src": "Google reviews",
@@ -50,33 +58,23 @@
    "title": "Our offer: up to 10 weeks free",
    "body": "elevationsantan.com shows up to 10 weeks free on select homes. Studios from $1,465 (S1), 1 bedroom homes from $1,530 (A3) and 2 bedroom homes from $1,875 (B2).",
    "action": "Ask the move in date and lease term first, then confirm which homes qualify with your manager."
-  },
-  {
-   "src": "Google reviews",
-   "date": "Dec 15",
-   "tone": "good",
-   "title": "New 5 star review, 4.4 stars on 122",
-   "who": "Wanda G.",
-   "body": "A new five star review on Dec 15 thanks Michelle and Chris and says they are quick to fix a problem and friendly while they do it. Answered the same day.",
-   "link": "https://www.google.com/maps/place/?q=place_id:ChIJy6RcQwerK4cREMsjY-w7B3c",
-   "linkLabel": "Open Elevation SanTan reviews on Google"
   }
  ],
  "tiles": [
   [
    "4.4",
    "Google rating",
-   "123 reviews, read Dec 27"
+   "123 reviews, read Dec 28"
   ],
   [
    "95.6%",
    "Leased",
-   "Rivals 95.4%, Market Survey Dec 20"
+   "Rivals 95.6%, Market Survey Dec 27"
   ],
   [
    "$285",
    "Move in cost",
-   "Rivals $189 avg, Market Survey Dec 20"
+   "Rivals $189 avg, Market Survey Dec 27"
   ],
   [
    "443",
@@ -85,19 +83,19 @@
   ]
  ],
  "rivals": {
-  "date": "Dec 20 market data",
+  "date": "Dec 27 market data",
   "rows": [
    [
     "The Flats At SanTan",
     "4.7",
-    216,
+    215,
     0,
     0
    ],
    [
     "Redstone at SanTan Village",
-    "2.2",
-    94,
+    "2.1",
+    91,
     0,
     0
    ],
@@ -109,7 +107,7 @@
     0
    ]
   ],
-  "note": "All ratings here are review site averages from the Dec 20 market data, not Google. Our Google rating is 4.4 (123)."
+  "note": "All ratings here are review site averages from the Dec 27 market data, not Google. Our Google rating is 4.4 (123)."
  },
  "ask": {
   "title": "This week: ask for one review",
@@ -131,11 +129,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 25"
+  "through": "Dec 27"
  },
  "talk": {
-  "checked": "Dec 27",
-  "checkedIso": "2026-12-27",
+  "checked": "Dec 28",
+  "checkedIso": "2026-12-28",
   "offer": "Up to 10 weeks free on select homes and lease terms, while supplies last. Ask your manager which homes qualify.",
   "prices": [
    [
@@ -143,7 +141,7 @@
     "Studio from"
    ],
    [
-    "$1,660",
+    "$1,775",
     "1 bed from"
    ],
    [
@@ -196,8 +194,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 27",
-  "checkedIso": "2026-12-27",
+  "checked": "Dec 28",
+  "checkedIso": "2026-12-28",
   "items": [
    {
     "name": "The Flats At SanTan",
@@ -205,16 +203,16 @@
     "special": "Up to 8 weeks free on select homes, app and admin fees waived when you tour and lease the same day",
     "from": [
      [
-      "$1,539",
+      "$1,551",
       "1 bed avg"
      ],
      [
-      "$1,964",
+      "$1,940",
       "2 bed avg"
      ]
     ],
     "fees": "Move in cost $75 (application, admin waived) in market data.",
-    "tip": "Right next door. Their 1 and 2 bedroom averages ask less. We sign more leases a week (3.4 to their 1.8). Compare totals on the same term, then lead with our up to 10 weeks free on select homes, the fourth floor sky lounge and the two level fitness center.",
+    "tip": "Right next door. Their 1 and 2 bedroom averages ask less. We sign more leases a week (3.8 to their 1.8). Compare totals on the same term, then lead with our up to 10 weeks free on select homes, the fourth floor sky lounge and the two level fitness center.",
     "vs": [
      [
       "Special",
@@ -224,13 +222,13 @@
      ],
      [
       "1 bed average",
-      "$1,539",
-      "$1,628",
+      "$1,551",
+      "$1,629",
       "them"
      ],
      [
       "2 bed average",
-      "$1,964",
+      "$1,940",
       "$2,096",
       "them"
      ],
@@ -242,22 +240,22 @@
      ],
      [
       "Review site rating",
-      "4.7 (216)",
+      "4.7 (215)",
       "4.5 (69)",
       "them"
      ],
      [
       "Leases a week",
       "1.8",
-      "3.4",
+      "3.8",
       "us"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 27. Fees and review site ratings for all communities: market data Dec 20. Elevation SanTan offer from its website Dec 27.",
+    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 28. Fees and review site ratings for all communities: market data Dec 27. Elevation SanTan offer from its website Dec 28.",
     "url": "https://www.flatsatsantan.com/",
-    "feesChecked": "Dec 20",
-    "checked": "Dec 27",
-    "checkedIso": "2026-12-27"
+    "feesChecked": "Dec 27",
+    "checked": "Dec 28",
+    "checkedIso": "2026-12-28"
    },
    {
     "name": "SanTan by Baron",
@@ -265,16 +263,16 @@
     "special": "Up to 8 weeks free this season (no garage offer shown on their site today)",
     "from": [
      [
-      "$1,428",
+      "$1,421",
       "1 bed avg"
      ],
      [
-      "$1,871",
+      "$1,868",
       "2 bed avg"
      ]
     ],
     "fees": "Move in cost $107 (application plus admin) in market data.",
-    "tip": "They sign 2.4 leases a week and post up to 8 weeks free. We offer up to 10 weeks free on select homes. Compare totals on the same term, then show the sky lounge and two level fitness center.",
+    "tip": "They sign 2.0 leases a week and post up to 8 weeks free. We offer up to 10 weeks free on select homes. Compare totals on the same term, then show the sky lounge and two level fitness center.",
     "vs": [
      [
       "Special",
@@ -284,13 +282,13 @@
      ],
      [
       "1 bed average",
-      "$1,428",
-      "$1,628",
+      "$1,421",
+      "$1,629",
       "them"
      ],
      [
       "2 bed average",
-      "$1,871",
+      "$1,868",
       "$2,096",
       "them"
      ],
@@ -308,16 +306,16 @@
      ],
      [
       "Leases a week",
-      "2.4",
-      "3.4",
+      "2.0",
+      "3.8",
       "us"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 27. Fees and review site ratings for all communities: market data Dec 20. Elevation SanTan offer from its website Dec 27.",
+    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 28. Fees and review site ratings for all communities: market data Dec 27. Elevation SanTan offer from its website Dec 28.",
     "url": "https://www.santanbybaron.com/",
-    "feesChecked": "Dec 20",
-    "checked": "Dec 27",
-    "checkedIso": "2026-12-27"
+    "feesChecked": "Dec 27",
+    "checked": "Dec 28",
+    "checkedIso": "2026-12-28"
    },
    {
     "name": "Redstone at SanTan Village",
@@ -325,16 +323,16 @@
     "special": "Up to 8 weeks free on move ins within 21 days, up to 6 weeks on move ins over 30 days, plus waived app and admin fees (14 to 18 month leases)",
     "from": [
      [
-      "$1,351",
+      "$1,374",
       "1 bed avg"
      ],
      [
-      "$1,627",
+      "$1,690",
       "2 bed avg"
      ]
     ],
     "fees": "Move in cost $55 (application) in market data.",
-    "tip": "They lease fastest, 5.0 a week, at lower averages, with up to 8 weeks free on move ins within 21 days (up to 6 weeks on move ins over 30 days). On review sites our score is far higher (4.5 to their 2.2). Compare totals on the same term.",
+    "tip": "They lease fastest, 6.0 a week, at lower averages, with up to 8 weeks free on move ins within 21 days (up to 6 weeks on move ins over 30 days). On review sites our score is far higher (4.5 to their 2.1). Compare totals on the same term.",
     "vs": [
      [
       "Special",
@@ -344,13 +342,13 @@
      ],
      [
       "1 bed average",
-      "$1,351",
-      "$1,628",
+      "$1,374",
+      "$1,629",
       "them"
      ],
      [
       "2 bed average",
-      "$1,627",
+      "$1,690",
       "$2,096",
       "them"
      ],
@@ -362,29 +360,29 @@
      ],
      [
       "Review site rating",
-      "2.2 (94)",
+      "2.1 (91)",
       "4.5 (69)",
       "us"
      ],
      [
       "Leases a week",
-      "5.0",
-      "3.4",
+      "6.0",
+      "3.8",
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 19 to Dec 18. Special read on their own site Dec 27 (listed on mark-taylor.com). Fees and review site ratings for all communities: market data Dec 20. Elevation SanTan offer from its website Dec 27.",
+    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 28 (listed on mark-taylor.com). Fees and review site ratings for all communities: market data Dec 27. Elevation SanTan offer from its website Dec 28.",
     "url": "https://www.mark-taylor.com/apartments/az/gilbert/redstone-at-san-tan-village/floor-plans/",
-    "feesChecked": "Dec 20",
-    "checked": "Dec 27",
-    "checkedIso": "2026-12-27"
+    "feesChecked": "Dec 27",
+    "checked": "Dec 28",
+    "checkedIso": "2026-12-28"
    }
   ],
   "us": {
    "special": "Up to 10 weeks free on select homes and lease terms, while supplies last. Ask your manager which homes qualify.",
    "from": [
     [
-     "$1,660",
+     "$1,775",
      "1 bed"
     ],
     [
@@ -411,10 +409,10 @@
    ],
    "specialShort": "up to 10 weeks free on select homes",
    "ends": "while supplies last",
-   "basis": "Rival rents are averages in the market data (Nov 19 to Dec 18), compared with Elevation SanTan's average. Lease terms differ by community, so confirm the term before quoting a difference.",
+   "basis": "Rival rents are averages in the market data (Nov 26 to Dec 25), compared with Elevation SanTan's average. Lease terms differ by community, so confirm the term before quoting a difference.",
    "avg": [
     [
-     "$1,628",
+     "$1,629",
      "1 bed avg"
     ],
     [
@@ -434,23 +432,23 @@
   "rv": [
    [
     "Elevation SanTan",
-    "$1,628",
+    "$1,629",
     "$2,096"
    ],
    [
     "The Flats At SanTan",
-    "$1,539",
-    "$1,964"
+    "$1,551",
+    "$1,940"
    ],
    [
     "SanTan by Baron",
-    "$1,428",
-    "$1,871"
+    "$1,421",
+    "$1,868"
    ],
    [
     "Redstone at SanTan Village",
-    "$1,351",
-    "$1,627"
+    "$1,374",
+    "$1,690"
    ]
   ],
   "srh": [
@@ -461,8 +459,8 @@
   "sr": [],
   "pts": [
    "Our offer: up to 10 weeks free on select homes. Confirm which homes qualify with your manager.",
-   "We sign 3.4 leases a week against a 2.2 rival average. A2, B3 and B4 ask more than the rival average for their bedroom type.",
-   "On review sites our score beats Redstone (4.5 to 2.2). Lead with the sky lounge, two level fitness center, gated access and garages on select homes."
+   "We sign 3.8 leases a week against a 2.2 rival average, second only to Redstone. A2, A3, B3 and B4 ask more than market for their size.",
+   "On review sites our score beats Redstone (4.5 to 2.1). Lead with the sky lounge, two level fitness center, gated access and garages on select homes."
   ],
   "cards": [
    {
@@ -473,7 +471,7 @@
     ],
     "h": "Use these on every tour",
     "b": "Fourth floor sky lounge, resort style pool and spa with cabanas, two level fitness center, lounge with built in workstations, two gated dog parks, pet wash, garages on select homes, gated access. Walk to SanTan Village.",
-    "src": "Elevation SanTan website 11/29 · market data 12/20",
+    "src": "Elevation SanTan website 11/29 · market data 12/27",
     "cmp": {
      "cols": [
       "Us",
@@ -485,7 +483,7 @@
        "Review sites",
        "4.5",
        "4.7",
-       "2.2"
+       "2.1"
       ],
       [
        "Move in cost",
@@ -495,9 +493,9 @@
       ],
       [
        "1 bed average",
-       "$1,628",
-       "$1,539",
-       "$1,351"
+       "$1,629",
+       "$1,551",
+       "$1,374"
       ]
      ]
     },
@@ -521,7 +519,7 @@
     ],
     "h": "Our up to 10 weeks free is the longest of these 5",
     "b": "The Flats, SanTan by Baron and Redstone post up to 8 weeks free, and Town Commons up to 6 weeks.",
-    "src": "The Flats, Baron, Redstone and Elevation SanTan websites 12/21 · Town Commons website 12/20",
+    "src": "The Flats, Baron, Redstone and Elevation SanTan websites 12/28 · Town Commons website 12/20",
     "list": [
      [
       "Elevation SanTan",
@@ -556,10 +554,10 @@
      "m",
      "Measured"
     ],
-    "h": "We lease 3.4 a week, rivals average 2.2",
+    "h": "We lease 3.8 a week, rivals average 2.2",
     "t": "rivals",
-    "src": "Market Survey · leases 11/15 to 12/19 · rents market data 11/19 to 12/18",
-    "more": "Only Redstone (5.0 a week) signs more; Town Commons and Azul at Spectrum are level with us at 3.4. Our last 5 weeks ran 1, 3, 4, 4 and 5. We are 95.6% leased, rivals average 95.4%."
+    "src": "Market Survey · leases 11/22 to 12/26 · rents market data 11/26 to 12/25",
+    "more": "Only Redstone (6.0 a week) signs more; Town Commons is next at 3.6. Our last 5 weeks ran 3, 4, 4, 5 and 3. We are 95.6% leased, rivals average 95.6%."
    },
    {
     "lab": "GOOGLE REVIEWS",
@@ -569,7 +567,7 @@
     ],
     "h": "4.4 stars on 123 reviews",
     "b": "The seven newest reviews all have replies. Recent 5 star reviews name Michelle, Chris and Kristina.",
-    "src": "Google Dec 21",
+    "src": "Google Dec 28",
     "stats": [
      [
       "4.4",
@@ -628,31 +626,31 @@
     "k": "why",
     "q": "Why are tours not signing?",
     "a": "We cannot see each person’s reason, but here is what they see when they compare you:<ul><li>The Flats At SanTan next door waives app and admin fees on a same day lease.</li><li>Move in cost is $285 against a $189 rival average.</li><li>The Flats, SanTan by Baron and Redstone ask less on average for 1 and 2 bedrooms.</li></ul>What wins them back: up to 10 weeks free, the sky lounge, gated access and garages on select homes.",
-    "s": "Market Survey · market data 12/20"
+    "s": "Market Survey · market data 12/27"
    },
    {
     "k": "specials",
     "q": "What specials are rivals running?",
     "a": "The Flats At SanTan: up to 8 weeks free, fees waived on a same day lease. SanTan by Baron: up to 8 weeks free. Redstone: up to 8 weeks free on move ins within 21 days, app and admin fees waived. Town Commons: up to 6 weeks free on select homes. Ours: up to 10 weeks free on select homes.",
-    "s": "The Flats, Baron, Redstone and Elevation SanTan websites 12/21 · Town Commons website 12/20"
+    "s": "The Flats, Baron, Redstone and Elevation SanTan websites 12/28 · Town Commons website 12/20"
    },
    {
     "k": "rivals",
     "q": "Who is taking our renters?",
-    "a": "The rivals leasing fastest: Redstone at SanTan Village (5.0 a week), Town Commons and Azul at Spectrum (3.4 each), Atlas Mesa (3.2) and Soltra at San Tan Village (2.8). Elevation SanTan signs 3.4 a week at 95.6% leased.",
-    "s": "Market Survey · leases 11/15 to 12/19"
+    "a": "The rivals leasing fastest: Redstone at SanTan Village (6.0 a week), Town Commons (3.6), Soltra at San Tan Village (3.4), Azul at Spectrum and Atlas Mesa (3.2 each). Elevation SanTan signs 3.8 a week at 95.6% leased.",
+    "s": "Market Survey · leases 11/22 to 12/26"
    },
    {
     "k": "price",
     "q": "Are we priced right?",
-    "a": "Our 1 bedroom average asking rent is $1,628 and 2 bedroom $2,096. Against the rival average for the same bedroom type, B4 asks about 20% more, A2 about 13% and B3 about 4%. S2 and B2 are at market and listed longest, so feature them first.",
-    "s": "Market Survey · website prices 12/20"
+    "a": "Our 1 bedroom average asking rent is $1,629 and 2 bedroom $2,096. For their size, 4 of our 7 listed plans ask 3% or more above market (A2, A3, B3 and B4); B4 and A2 are the furthest above. S2 and B2 are at market and listed longest, so feature them first. S1 reads below market.",
+    "s": "Market Survey · website prices 12/26"
    },
    {
     "k": "reviews",
     "q": "How are our reviews?",
     "a": "4.4 stars from 123 Google reviews. The seven newest all have replies.",
-    "s": "Google · read Dec 21"
+    "s": "Google · read Dec 28"
    },
    {
     "k": "ai",
@@ -661,10 +659,10 @@
     "s": "LocalLift Live"
    }
   ],
-  "line": "Specials (their own sites Dec 21): The Flats up to 8 weeks free plus fees waived on a same day lease, SanTan by Baron up to 8 weeks free, Redstone up to 8 weeks free on move ins within 21 days.",
-  "briefSrc": "Rival websites 12/21 · market data 12/20 · Elevation SanTan website 12/21 · Google Dec 21",
-  "checked": "Dec 23",
-  "checkedIso": "2026-12-23"
+  "line": "Specials (their own sites Dec 28): The Flats up to 8 weeks free plus fees waived on a same day lease, SanTan by Baron up to 8 weeks free, Redstone up to 8 weeks free on move ins within 21 days.",
+  "briefSrc": "Rival websites 12/28 · market data 12/27 · Elevation SanTan website 12/28 · Google Dec 28",
+  "checked": "Dec 28",
+  "checkedIso": "2026-12-28"
  },
  "uploadUrl": "https://www.dropbox.com/request/tarrxzwgs7sfi06vmdc0",
  "dbxFolder": "Elevation SanTan",
