@@ -8,7 +8,35 @@
 # small folders publish again. Every other media folder below stays
 # unpublished. New big media belongs in its own repo, not here.
 exclude:
-  - "social"
+  # Dec 29 2026: only the six client social reports publish (social/coya,
+  # fora, haven, lura, montage, stillwater). Everything else in social is
+  # internal and stays unpublished. The named lines cover today's folders; the
+  # patterns also block any NEW social folder. A new report folder (a seventh
+  # property) needs its name let through these patterns first.
+  - "social/market-signal"
+  - "social/michael-shad"
+  - "social/nail-consultants"
+  - "social/signature-vr"
+  - "social/socialdm-*"
+  - "social/[!cfhlms]*"
+  - "social/c[!o]*"
+  - "social/co[!y]*"
+  - "social/coya[!/]*"
+  - "social/f[!o]*"
+  - "social/fo[!r]*"
+  - "social/fora[!/]*"
+  - "social/h[!a]*"
+  - "social/ha[!v]*"
+  - "social/haven[!/]*"
+  - "social/l[!u]*"
+  - "social/lu[!r]*"
+  - "social/lura[!/]*"
+  - "social/m[!o]*"
+  - "social/mo[!n]*"
+  - "social/montage[!/]*"
+  - "social/s[!t]*"
+  - "social/st[!i]*"
+  - "social/stillwater[!/]*"
   - "media/2nd-and-john"
   - "media/56-north"
   - "media/_pushtest"
