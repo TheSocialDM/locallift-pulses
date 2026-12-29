@@ -41,7 +41,7 @@ META = {
  'medical': ('Medical Practice Marketing and SEO | The SocialDM',
              'AI ready SEO, Google Business Profile care, careful review management and clear service pages that help medical practices become the trusted local choice.', 'service', 'Medical practice marketing and SEO'),
  'real-estate': ('Real Estate Marketing for Agents and Teams | The SocialDM',
-                 'Social, Google and AI visibility for real estate agents, teams and brokerages. Individual agents start with LocalLift Signature at $199 a month, no contract.', 'service', 'Real estate agent marketing'),
+                 'Done for you Instagram posts for Realtors in Phoenix and nationwide: 3 local posts a week, $199 a month, no contract. Plus plans for teams and brokerages.', 'service', 'Real estate agent marketing'),
  'med-spa': ('Med Spa Marketing and Local SEO | The SocialDM',
               'Social, Google and AI visibility for med spas and aesthetic practices, so new clients find you, trust you and book. Client privacy first.', 'service', 'Med spa marketing and local SEO'),
  'hair-salon': ('Hair Salon Marketing for Salons and Stylists | The SocialDM',

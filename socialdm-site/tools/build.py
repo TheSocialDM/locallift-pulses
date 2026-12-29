@@ -145,6 +145,14 @@ CTA = lambda depth: f'''<section class="wrap"><div class="cta"><div class="eyebr
 
 CTA_HUB = lambda depth: f'''<section class="wrap"><div class="cta"><div class="eyebrow">Get your visibility plan</div><h2 style="margin-top:16px">See where you show up, and where you don&rsquo;t.</h2><p>We check Google Search, Google Maps and AI answers for your business and send a clear plan to close the gaps.</p><a class="btn btn-light" href="{link('contact',depth)}">Get your visibility plan</a></div></section>'''
 
+def meta_desc(t, lim=158):
+    """Search description: whole text when it fits, else the last full sentence, else a word break with an ellipsis."""
+    t = re.sub(r'\s+', ' ', t or '').strip()
+    if len(t) <= lim: return t
+    cut = [m.end() for m in re.finditer(r'[.!?](?=\s)', t[:lim + 1]) if m.end() <= lim]
+    if cut and cut[-1] >= 60: return t[:cut[-1]]
+    return t[:lim - 1].rsplit(' ', 1)[0].rstrip(',;:') + '\u2026'
+
 # ---------- collect posts ----------
 posts = []
 for p in d['posts']:
@@ -155,12 +163,12 @@ for p in d['posts']:
     if abs(len(a) - len(b)) > max(14, len(p['title'].split()) + 8):
         report['text_diffs'].append((slug, len(a), len(b)))
     ex = BeautifulSoup(p.get('excerpt') or '', 'html.parser').get_text(' ', strip=True)
-    if not ex:
+    if not ex or ex == 'It all begins with an idea.':   # Squarespace placeholder, never real copy
         fp = BeautifulSoup(body, 'html.parser').find('p')
         ex = fp.get_text(' ', strip=True) if fp else ''
     iso, nice, yr = fmt(p['publishOn'])
     hero = local_image(p['assetUrl']) if p.get('assetUrl') else None
-    posts.append(dict(slug=slug, title=undash(html.unescape(p['title']).replace('\xa0',' ')), seoTitle=undash(sd.get('seoTitle') or ''), seoDesc=undash(sd.get('seoDescription') or ''),
+    posts.append(dict(slug=slug, title=undash(html.unescape(p['title']).replace('\xa0',' ')), seoTitle=undash(sd.get('seoTitle') or ''), seoDesc=re.sub(r'^Description:\s*', '', undash(sd.get('seoDescription') or '')),
         excerpt=undash(ex), body=body, iso=iso, nice=nice, year=yr, hero=hero, author='The SocialDM Insights Team', updated=fmt(p['updatedOn'])[0], new=False, faq=[], alt=undash(p['title'])))
 TODAY = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=7)).strftime('%Y-%m-%d')   # Phoenix date, no DST
 VERTICALS = {'ai-search': ('AI Search', 'AI Search Insights', 'How local businesses get named in ChatGPT, Gemini and Google AI answers.'),
@@ -192,6 +200,23 @@ for f in sorted(glob.glob(NEW + '/*.json')):
         author='The SocialDM Insights Team', updated=iso, new=True, faq=n.get('faq', []), alt=n.get('imageAlt', n['title']), takeaways=n.get('takeaways', []), vertical=n.get('vertical', 'multifamily')))
     POST_SLUGS.add(n['slug'])
 posts.sort(key=lambda x: x['iso'], reverse=True)
+
+# ---------- answer first blocks on older posts (question, short answer, link, FAQs at the end) ----------
+LEGACY_ANSWERS = {
+ 'why-your-apartment-community-isnt-showing-up-in-chatgpt': dict(updated='2026-12-29',
+  q='How do I get my apartment community recommended by ChatGPT?',
+  a='Make your community the easiest one for AI to describe accurately. Answer renter questions in plain words on your website, keep rent, specials and amenities the same on every site, keep your Google Business Profile complete and current, and keep recent reviews coming with a reply to each one. Then ask ChatGPT the questions your renters ask, and fix what it gets wrong or leaves out.',
+  more=('Read the 6 step guide', 'https://www.thesocialdm.com/answers/get-apartment-community-recommended-by-chatgpt'),
+  faq=[dict(q='Why is my apartment community not showing up in ChatGPT?', a='Usually because the facts AI can read about it are thin, out of date or different from one site to the next. Start with your website, your Google Business Profile and your listing sites, and make rent, specials, pet policy and amenities say the same thing on all of them.'),
+       dict(q='Can I pay ChatGPT to recommend my apartments?', a='No. ChatGPT does show ads, but OpenAI says they are labeled as sponsored and do not influence its answers. What you can do is keep the facts about your community clear, consistent and current.')]),
+}
+for _p in posts:
+    _x = LEGACY_ANSWERS.get(_p['slug'])
+    if not _x: continue
+    _e = html.escape
+    _p['body'] = (f'<h2>{_e(_x["q"])}</h2><p>{_e(_x["a"])}</p><p><a href="{_x["more"][1]}">{_e(_x["more"][0])}</a></p><hr>' + _p['body']
+                  + '<h2>Questions we hear</h2>' + ''.join(f'<h3>{_e(f["q"])}</h3><p>{_e(f["a"])}</p>' for f in _x['faq']))
+    _p['faq'] = [dict(q=_x['q'], a=_x['a'])] + _x['faq']; _p['updated'] = max(_p['updated'] or '', _x['updated'])
 
 def fix_internal(h, depth):
     def rep(m):
@@ -258,7 +283,7 @@ for i, p in enumerate(posts):
     ld = {'@context':'https://schema.org','@type':'BlogPosting','headline':p['title'],'datePublished':p['iso'],'dateModified':p['updated'],
           'mainEntityOfPage':f'{SITE}/blog/{p["slug"]}','wordCount':nwords,'inLanguage':'en-US',
           'author':({'@type':'Organization','name':'The SocialDM Insights Team','url':SITE+'/about','parentOrganization':{'@type':'Organization','name':'The SocialDM','url':SITE}} if p['author']=='The SocialDM Insights Team' else {'@type':'Organization','name':'The SocialDM','url':SITE}),
-          'publisher':{'@type':'Organization','name':'The SocialDM','logo':{'@type':'ImageObject','url':SITE+'/logo.png'}},'description':p['seoDesc'] or p['excerpt'][:155]}
+          'publisher':{'@type':'Organization','name':'The SocialDM','logo':{'@type':'ImageObject','url':SITE+'/logo.png'}},'description':p['seoDesc'] or meta_desc(p['excerpt'])}
     if p['hero']: ld['image'] = f'{SITE}/{p["hero"][0]}'
     head = f'<script type="application/ld+json">{json.dumps(ld)}</script>'
     head += '<script type="application/ld+json">' + json.dumps({'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[
@@ -274,7 +299,7 @@ for i, p in enumerate(posts):
 <section class="wrap related"><div class="eyebrow">Keep reading</div><div class="posts">{''.join(card(q,1) for q in related)}</div></section>{CTA(1)}</main>'''
     title = (p['seoTitle'] or p['title'])
     if 'The SocialDM' not in title: title += ' | The SocialDM'
-    desc = (p['seoDesc'] or p['excerpt'])[:158]
+    desc = meta_desc(p['seoDesc'] or p['excerpt'])
     open(f'{OUT}/blog/{p["slug"]}.html','w').write(shell(title, desc, f'/blog/{p["slug"]}', 1, main, head, p['hero'][0] if p['hero'] else None, 'article'))
 
 # ---------- blog index ----------
@@ -312,7 +337,7 @@ def carry(path, title_fallback=None):
     for x in m.select('.blog-item-top-wrapper, .blog-item-comments, .item-pagination, .blog-meta-section, .blog-item-author-profile-wrapper'): x.decompose()
     body = clean(str(m), depth, strip_title=head)
     if not desc:
-        fp = BeautifulSoup(body,'html.parser').find('p'); desc = fp.get_text(' ',strip=True)[:155] if fp else title
+        fp = BeautifulSoup(body,'html.parser').find('p'); desc = meta_desc(fp.get_text(' ',strip=True)) if fp else title
     main = f'<main class="paper"><article class="art"><div class="art-head wrap"><h1>{html.escape(undash(head))}</h1></div><div class="art-body wrap">{fix_internal(body,depth)}</div></article>{CTA(depth)}</main>'
     open(f'{OUT}{path}.html','w').write(shell(undash(title), undash(desc), path, depth, main))
 for pth in ['/apartment-seo-for-multifamily-communities','/montage-tigard','/pillar-communities','/apartment-seo-blog-hub/cuvee-apartments-westgate-glendale']:
