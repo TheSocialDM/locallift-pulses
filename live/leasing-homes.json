@@ -120,12 +120,12 @@
   },
   "huxley": {
    "site": "https://www.huxleyscottsdale.com/floorplans",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "plans": [
     [
-     "Studio",
-     "$1,605",
-     "Rent"
+     "Studio · A7",
+     "$1,792",
+     "521 sq ft · 1 available, move in Jan 22"
     ],
     [
      "1 bedroom",
@@ -138,8 +138,8 @@
      "up to 1,100 sq ft · 1 available, move in Mar 5"
     ]
    ],
-   "asof": "Starting rents from huxleyscottsdale.com on Dec 28, 2026, and they change often.",
-   "sub": "Studio, 1 and 2 bedroom homes available now. Other 2 bedrooms by inquiry, starting at $2,500. See every available home with one tap."
+   "asof": "Starting rents from huxleyscottsdale.com on Dec 29, 2026, and they change often.",
+   "sub": "A 1 bedroom at $1,719 is available now. The A7 studio at $1,792 opens Jan 22 and the B5 2 bedroom at $2,761 opens Mar 5. More floor plans are by inquiry, with 2 bedrooms from $2,500. See every available home with one tap."
   },
   "cuvee": {
    "site": "https://www.livecuvee.com/floorplans",

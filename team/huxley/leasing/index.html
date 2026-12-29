@@ -85,9 +85,9 @@ body{font-family:Inter,system-ui,sans-serif}h1,h2,h3{font-family:Montserrat,syst
 
   <section class="sec">
     <h2>Homes available now</h2>
-    <p class="sub">Studio, 1 and 2 bedroom homes available now. Other 2 bedrooms by inquiry, starting at $2,500. See every available home with one tap.</p>
-    <div class="plans" id="plans"><div class="plan"><b>Studio</b><div class="pr">$1,605<i>starting at</i></div><span>Rent</span></div><div class="plan"><b>1 bedroom</b><div class="pr">$1,719<i>starting at</i></div><span>Rent</span></div><div class="plan"><b>2 bedroom · B5</b><div class="pr">$2,761<i>starting at</i></div><span>up to 1,100 sq ft · 1 available, move in Mar 5</span></div></div>
-    <p class="asof" id="asof">Starting rents from huxleyscottsdale.com on Dec 28, 2026, and they change often. <a href="https://www.huxleyscottsdale.com/floorplans" target="_blank" rel="noopener">See every home live</a></p>
+    <p class="sub">A 1 bedroom at $1,719 is available now. The A7 studio at $1,792 opens Jan 22 and the B5 2 bedroom at $2,761 opens Mar 5. More floor plans are by inquiry, with 2 bedrooms from $2,500. See every available home with one tap.</p>
+    <div class="plans" id="plans"><div class="plan"><b>Studio · A7</b><div class="pr">$1,792<i>starting at</i></div><span>521 sq ft · 1 available, move in Jan 22</span></div><div class="plan"><b>1 bedroom</b><div class="pr">$1,719<i>starting at</i></div><span>Rent</span></div><div class="plan"><b>2 bedroom · B5</b><div class="pr">$2,761<i>starting at</i></div><span>up to 1,100 sq ft · 1 available, move in Mar 5</span></div></div>
+    <p class="asof" id="asof">Starting rents from huxleyscottsdale.com on Dec 29, 2026, and they change often. <a href="https://www.huxleyscottsdale.com/floorplans" target="_blank" rel="noopener">See every home live</a></p>
   </section>
 
   <section class="sec">
@@ -126,7 +126,7 @@ $('#share').addEventListener('click',function(){var d={title:'Huxley Scottsdale'
 // live prices and special from the morning refresh
 fetch('../../../live/huxley-h7k2/data.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){var t=d&&d.talk,u=d&&d.compete&&d.compete.us;if(!t)return;
  var s=(u&&u.specialShort||'').replace(/ on select lease terms/,'');s=s.charAt(0).toUpperCase()+s.slice(1);if(s&&!/no special/i.test(s)){$('#offH').textContent=s.replace(/move in/g,'move in');$('#offP').textContent='Limited time, on select lease terms. The leasing team confirms which homes qualify.'}else if(/no special/i.test(t.offer||'')){$('#offH').textContent='Ask about this month\'s specials';$('#offP').textContent='Specials change often. The leasing team will share what is available today.'}
- var m={'1 bed from':'1 bedroom','2 bed from':'2 bedroom'},h='';(t.prices||[]).forEach(function(p){if(m[p[1]])h+='<div class="plan"><b>'+m[p[1]]+'</b><div class="pr">'+p[0]+'<i>starting at</i></div><span>Rent</span></div>'});(t.more||[]).forEach(function(p){h+='<div class="plan"><b>'+p[1]+'</b><div class="pr">'+p[0]+'<i>starting at</i></div><span>Rent</span></div>'});if(h)$('#plans').innerHTML=h;
+ var m={'Studio from':'Studio','1 bed from':'1 bedroom','2 bed from':'2 bedroom'},h='';(t.prices||[]).forEach(function(p){if(m[p[1]])h+='<div class="plan"><b>'+m[p[1]]+'</b><div class="pr">'+p[0]+'<i>starting at</i></div><span>Rent</span></div>'});(t.more||[]).forEach(function(p){h+='<div class="plan"><b>'+p[1]+'</b><div class="pr">'+p[0]+'<i>starting at</i></div><span>Rent</span></div>'});if(h)$('#plans').innerHTML=h;
  if(t.checked)$('#asof').firstChild.textContent='Starting rents from huxleyscottsdale.com on '+t.checked+', 2026, and they change often. '}).catch(function(){});
 })();
 </script>
