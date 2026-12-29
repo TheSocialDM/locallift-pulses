@@ -1,8 +1,8 @@
 {
  "property": "Elevation SanTan",
  "city": "Gilbert, Arizona",
- "updated": "2026-12-28T06:04:00-07:00",
- "updatedLabel": "Dec 28, 6:04 am Phoenix time",
+ "updated": "2026-12-29T05:57:00-07:00",
+ "updatedLabel": "Dec 29, 5:57 am Phoenix time",
  "rv": {
   "rating": "4.4",
   "count": "123",
@@ -11,11 +11,11 @@
  "feed": [
   {
    "src": "Elevation SanTan website",
-   "date": "Dec 28",
+   "date": "Dec 29",
    "tone": "info",
-   "title": "1 bedrooms now start at $1,775",
-   "body": "Read Dec 28: elevationsantan.com now shows the A3 1 bedroom as Inquire for details too, so the lowest 1 bedroom listed as available is $1,775 (A2, 1 available), up from $1,660. Studios still start at $1,465 and 2 bedrooms at $1,875. Our offer and every rival offer are unchanged.",
-   "action": "Quote 1 bedrooms from $1,775. Ask your manager which homes and lease terms get the up to 10 weeks free."
+   "title": "1 bedrooms now start at $1,585",
+   "body": "Read Dec 29: elevationsantan.com lists the A1 1 bedroom (705 sq ft, 2 available) at $1,585, down from $1,775 yesterday. Studios still start at $1,465 and 2 bedrooms at $1,875. Our offer and every rival offer are unchanged.",
+   "action": "Quote 1 bedrooms from $1,585. Ask your manager which homes and lease terms get the up to 10 weeks free."
   },
   {
    "src": "Market Survey",
@@ -24,22 +24,6 @@
    "title": "We are leasing faster than the market",
    "body": "Leases from Nov 22 to Dec 26: Elevation SanTan signed 3.8 a week against a 2.2 rival average, and the last 5 weeks ran 3, 4, 4, 5 and 3. Only Redstone signed more (6.0 a week). You are 95.6% leased, the same as the rival average.",
    "action": "Keep the pace: up to 10 weeks free on select homes is longer than The Flats, Baron and Redstone post."
-  },
-  {
-   "src": "Elevation SanTan website",
-   "date": "Dec 24",
-   "tone": "info",
-   "title": "1 bedrooms now start at $1,660",
-   "body": "Read Dec 24: elevationsantan.com now shows the A1 1 bedroom as Inquire for details, so 1 bedroom homes start at $1,660 (A3), up from $1,585. Studios still start at $1,465 and 2 bedrooms at $1,875. Our offer and every rival offer are unchanged.",
-   "action": "Quote 1 bedrooms from $1,660. Ask your manager which homes and lease terms get the up to 10 weeks free."
-  },
-  {
-   "src": "Elevation SanTan website",
-   "date": "Dec 22",
-   "tone": "info",
-   "title": "1 bedrooms now start at $1,585",
-   "body": "Read Dec 22: elevationsantan.com lists 1 bedroom homes from $1,585 (A1), up from $1,530. Studios still start at $1,465 (S1) and 2 bedrooms at $1,875 (B2), with 10 weeks free on select homes and lease terms while supplies last. Rival offers are unchanged.",
-   "action": "Quote 1 bedrooms from $1,585. Ask your manager which homes and lease terms get the 10 weeks free."
   },
   {
    "src": "Google reviews",
@@ -129,11 +113,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 27"
+  "through": "Dec 28"
  },
  "talk": {
-  "checked": "Dec 28",
-  "checkedIso": "2026-12-28",
+  "checked": "Dec 29",
+  "checkedIso": "2026-12-29",
   "offer": "Up to 10 weeks free on select homes and lease terms, while supplies last. Ask your manager which homes qualify.",
   "prices": [
    [
@@ -141,7 +125,7 @@
     "Studio from"
    ],
    [
-    "$1,775",
+    "$1,585",
     "1 bed from"
    ],
    [
@@ -194,8 +178,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 28",
-  "checkedIso": "2026-12-28",
+  "checked": "Dec 29",
+  "checkedIso": "2026-12-29",
   "items": [
    {
     "name": "The Flats At SanTan",
@@ -251,11 +235,11 @@
       "us"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 28. Fees and review site ratings for all communities: market data Dec 27. Elevation SanTan offer from its website Dec 28.",
+    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 29. Fees and review site ratings for all communities: market data Dec 27. Elevation SanTan offer from its website Dec 29.",
     "url": "https://www.flatsatsantan.com/",
     "feesChecked": "Dec 27",
-    "checked": "Dec 28",
-    "checkedIso": "2026-12-28"
+    "checked": "Dec 29",
+    "checkedIso": "2026-12-29"
    },
    {
     "name": "SanTan by Baron",
@@ -311,11 +295,11 @@
       "us"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 28. Fees and review site ratings for all communities: market data Dec 27. Elevation SanTan offer from its website Dec 28.",
+    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 29. Fees and review site ratings for all communities: market data Dec 27. Elevation SanTan offer from its website Dec 29.",
     "url": "https://www.santanbybaron.com/",
     "feesChecked": "Dec 27",
-    "checked": "Dec 28",
-    "checkedIso": "2026-12-28"
+    "checked": "Dec 29",
+    "checkedIso": "2026-12-29"
    },
    {
     "name": "Redstone at SanTan Village",
@@ -371,18 +355,18 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 28 (listed on mark-taylor.com). Fees and review site ratings for all communities: market data Dec 27. Elevation SanTan offer from its website Dec 28.",
+    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 29 (listed on mark-taylor.com). Fees and review site ratings for all communities: market data Dec 27. Elevation SanTan offer from its website Dec 29.",
     "url": "https://www.mark-taylor.com/apartments/az/gilbert/redstone-at-san-tan-village/floor-plans/",
     "feesChecked": "Dec 27",
-    "checked": "Dec 28",
-    "checkedIso": "2026-12-28"
+    "checked": "Dec 29",
+    "checkedIso": "2026-12-29"
    }
   ],
   "us": {
    "special": "Up to 10 weeks free on select homes and lease terms, while supplies last. Ask your manager which homes qualify.",
    "from": [
     [
-     "$1,775",
+     "$1,585",
      "1 bed"
     ],
     [

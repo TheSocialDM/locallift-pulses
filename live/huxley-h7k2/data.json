@@ -1,8 +1,8 @@
 {
  "property": "Huxley Scottsdale",
  "city": "Scottsdale, Arizona",
- "updated": "2026-12-28T06:04:00-07:00",
- "updatedLabel": "Dec 28, 6:04 am Phoenix time",
+ "updated": "2026-12-29T05:57:00-07:00",
+ "updatedLabel": "Dec 29, 5:57 am Phoenix time",
  "rv": {
   "rating": "4.5",
   "count": "29",
@@ -120,7 +120,7 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 27"
+  "through": "Dec 28"
  },
  "talk": {
   "checked": "Dec 29",
@@ -190,8 +190,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 28",
-  "checkedIso": "2026-12-28",
+  "checked": "Dec 29",
+  "checkedIso": "2026-12-29",
   "items": [
    {
     "name": "Broadstone Scottsdale Quarter",
@@ -247,11 +247,11 @@
       "us"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 28. Fees and review site ratings for all communities: market data Dec 27. Huxley offer from its website Dec 28.",
+    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 29. Fees and review site ratings for all communities: market data Dec 27. Huxley offer from its website Dec 29.",
     "url": "https://www.broadstonescottsdalequarter.com/",
     "feesChecked": "Dec 27",
-    "checked": "Dec 28",
-    "checkedIso": "2026-12-28"
+    "checked": "Dec 29",
+    "checkedIso": "2026-12-29"
    },
    {
     "name": "The Core Scottsdale",
@@ -307,11 +307,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 28. Fees and review site ratings for all communities: market data Dec 27. Huxley offer from its website Dec 28.",
+    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 29. Fees and review site ratings for all communities: market data Dec 27. Huxley offer from its website Dec 29.",
     "url": "https://www.corescottsdaleapartments.com/",
     "feesChecked": "Dec 27",
-    "checked": "Dec 28",
-    "checkedIso": "2026-12-28"
+    "checked": "Dec 29",
+    "checkedIso": "2026-12-29"
    },
    {
     "name": "Residences Kierland",
@@ -367,11 +367,11 @@
       "us"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 28. Fees and review site ratings for all communities: market data Dec 27. Huxley offer from its website Dec 28.",
+    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 29. Fees and review site ratings for all communities: market data Dec 27. Huxley offer from its website Dec 29.",
     "url": "https://www.residenceskierland.com/",
     "feesChecked": "Dec 27",
-    "checked": "Dec 28",
-    "checkedIso": "2026-12-28"
+    "checked": "Dec 29",
+    "checkedIso": "2026-12-29"
    }
   ],
   "us": {

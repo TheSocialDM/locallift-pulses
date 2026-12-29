@@ -1,8 +1,8 @@
 {
  "property": "Lura",
  "city": "Las Vegas, Nevada",
- "updated": "2026-12-28T06:04:00-07:00",
- "updatedLabel": "Dec 28, 6:04 am Phoenix time",
+ "updated": "2026-12-29T05:57:00-07:00",
+ "updatedLabel": "Dec 29, 5:57 am Phoenix time",
  "rv": {
   "rating": "4.8",
   "count": "134",
@@ -11,10 +11,18 @@
  "feed": [
   {
    "src": "MoveInLocal guide · last 7 days",
-   "date": "Dec 22 to Dec 28",
+   "date": "Dec 23 to Dec 29",
    "tone": "good",
-   "title": "3 visits to your guide this week",
-   "body": "3 visits to your guide pages from Dec 22 to Dec 28. No Call, Tour or Apply taps."
+   "title": "2 visits to your guide this week",
+   "body": "2 visits to your guide pages from Dec 23 to Dec 29. No Call, Tour or Apply taps."
+  },
+  {
+   "src": "Rival watch · their own sites",
+   "date": "Dec 29",
+   "tone": "info",
+   "title": "Jade lists a 2 bedroom again, from $2,010",
+   "body": "Read Dec 29 on mark-taylor.com: their B1A 2 bedroom (1,064 sq ft, 1 home) shows $2,010 base rent, plus monthly charges. Our 2 bedrooms start at $2,775 base rent.",
+   "action": "Ask what total and term they were quoted."
   },
   {
    "src": "Rival watch · their own sites",
@@ -39,14 +47,6 @@
    "title": "1st at your front door",
    "body": "On the Dec 25 map scan you are 1st at your door and 3rd a mile south, in the top 20 at 14 of 49 points. AI assistants named Lura in 15 of 96 renter answers, recommended it in 11 and ranked it first in 7.",
    "action": "Spectra Paradise has 189 Google reviews to our 134. Our 4.8 is higher, so every new review closes the count gap."
-  },
-  {
-   "src": "Rival watch · their own sites",
-   "date": "Dec 24",
-   "tone": "info",
-   "title": "Jade lists no 2 bedrooms today",
-   "body": "Read Dec 24: every Jade 2 bedroom plan shows Call for pricing (lowest was $2,010). Ainsley now offers its $1,000 gift card to the next 5 applicants who apply within 24 hours of touring, apply by Dec 31 and move in by Jan 31. Flatiron LV lists no studio today. Our prices and offer are unchanged.",
-   "action": "Ask what home, term and total they were quoted. Lead with 1 month free plus up to $1,000 in Look and Lease savings."
   },
   {
    "src": "Lura website",
@@ -165,12 +165,12 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 27"
+  "through": "Dec 28"
  },
  "shortLink": "moveinlocal.com/review/lura",
  "talk": {
-  "checked": "Dec 28",
-  "checkedIso": "2026-12-28",
+  "checked": "Dec 29",
+  "checkedIso": "2026-12-29",
   "offer": "1 month free rent, plus up to $1,000 in Look and Lease savings. Ask about December move in specials.",
   "prices": [
    [
@@ -226,8 +226,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 28",
-  "checkedIso": "2026-12-28",
+  "checked": "Dec 29",
+  "checkedIso": "2026-12-29",
   "items": [
    {
     "name": "Jade",
@@ -239,7 +239,7 @@
       "1 bed"
      ],
      [
-      "None listed",
+      "$2,010",
       "2 bed"
      ]
     ],
@@ -260,9 +260,9 @@
      ],
      [
       "2 bed from",
-      "None listed",
+      "$2,010",
       "$2,775",
-      "ask"
+      "them"
      ],
      [
       "Google rating",
@@ -292,8 +292,8 @@
     "basis": "Their prices: lowest base rent on mark-taylor.com. Both plans show their special promotion today. Monthly charges are added on top.",
     "url": "https://www.mark-taylor.com/apartments/nv/las-vegas/jade-apartments/floor-plans",
     "feesChecked": "Nov 24",
-    "checked": "Dec 28",
-    "checkedIso": "2026-12-28"
+    "checked": "Dec 29",
+    "checkedIso": "2026-12-29"
    },
    {
     "name": "Ainsley at The Collective",
@@ -358,8 +358,8 @@
     "basis": "Their prices: lowest base rent on elysianliving.com. Their all in monthly price adds utilities and fees.",
     "url": "https://www.elysianliving.com/property/ainsley-at-the-collective/floor-plans",
     "feesChecked": "Dec 17",
-    "checked": "Dec 28",
-    "checkedIso": "2026-12-28"
+    "checked": "Dec 29",
+    "checkedIso": "2026-12-29"
    },
    {
     "name": "Flatiron LV",
@@ -412,8 +412,8 @@
     "basis": "Their special: flatironlv.com homepage today. Their prices: lowest listed on their floor plans page today. Lease term not posted.",
     "url": "https://www.flatironlv.com/floorplans",
     "feesChecked": "Nov 24",
-    "checked": "Dec 28",
-    "checkedIso": "2026-12-28"
+    "checked": "Dec 29",
+    "checkedIso": "2026-12-29"
    }
   ],
   "us": {
@@ -448,6 +448,21 @@
    "basis": "Our offer is on a 12 month lease. Lease terms differ by community, so confirm the term before quoting a difference."
   },
   "changes": [
+   {
+    "id": "2026-12-29-jade-2bed",
+    "rival": "Jade",
+    "row": "2 bed from",
+    "from": "None listed",
+    "to": "$2,010",
+    "fromLabel": "Was",
+    "flip": true,
+    "src": "mark-taylor.com",
+    "verified": "Dec 29",
+    "verifiedIso": "2026-12-29",
+    "headline": "Jade lists a 2 bedroom again, from $2,010",
+    "detail": "Their B1A 2 bedroom (1,064 sq ft, 1 home) shows $2,010 base rent; yesterday every 2 bedroom said Call for pricing. Monthly charges are added on top. Our 2 bedrooms start at $2,775 base rent.",
+    "say": "Ask what total and term they were quoted, then compare the same term."
+   },
    {
     "id": "2026-12-28-ainsley-1bed",
     "rival": "Ainsley at The Collective",
@@ -485,7 +500,7 @@
     "from": "$2,010",
     "to": "None listed",
     "fromLabel": "Lowest was",
-    "flip": false,
+    "flip": true,
     "src": "mark-taylor.com",
     "headline": "Jade lists no 2 bedrooms today",
     "detail": "Every Jade 2 bedroom plan shows Call for pricing today; yesterday the lowest was $2,010. Their 1 bedrooms still start at $1,298. Our 2 bedrooms start at $2,775 base rent.",
@@ -500,7 +515,7 @@
     "from": "$1,855",
     "to": "$2,010",
     "fromLabel": "Lowest was",
-    "flip": false,
+    "flip": true,
     "src": "mark-taylor.com",
     "headline": "Jade 2 bedrooms now start at $2,010",
     "detail": "Their lowest listed 2 bedroom (B1A, 1 home) is now $2,010; the lower priced 2 bedroom no longer shows a price. Their 1 bedrooms still start at $1,298, with up to 8 weeks free. Ours start at $2,775.",
@@ -573,7 +588,7 @@
    [
     "Jade",
     "$1,298",
-    "None listed"
+    "$2,010"
    ],
    [
     "Ainsley at The Collective",
@@ -606,7 +621,7 @@
     ],
     "h": "Use these on every tour",
     "b": "Walk to the Strip over the Harmon Bridge, Sky Lounge with Strip views, free gated garage parking, resort style pool, firepit lounge and BBQ grills, 24/7 athletic center, The Hive coworking, clubhouse and TV lounge, EV charging, 24/7 package lockers, 10 foot ceilings, full size washer and dryer.",
-    "src": "Lura and rival websites · checked 12/28",
+    "src": "Lura and rival websites · checked 12/29",
     "cmp": {
      "cols": [
       "Lura",
@@ -654,7 +669,7 @@
     ],
     "h": "All 3 rivals post a special too",
     "b": "Lura: 1 month free rent, plus up to $1,000 in Look and Lease savings. Ask about December move in specials. Ainsley: 10 weeks free, plus a $1,000 gift card for the next 5 applicants who apply within 24 hours of touring. Apply by Dec 31 and move in by Jan 31. Jade: up to 8 weeks free on base rent, restrictions apply. Flatiron LV: 1 month free on select move in ready homes, restrictions apply.",
-    "src": "Each community’s website · checked 12/28",
+    "src": "Each community’s website · checked 12/29",
     "list": [
      [
       "Lura",
@@ -687,7 +702,7 @@
     ],
     "h": "All 3 rivals list lower starting rents on 1 and 2 bedrooms",
     "t": "rivals",
-    "src": "Each community’s website · checked 12/28",
+    "src": "Each community’s website · checked 12/29",
     "more": "Base rents. Jade adds about $375 in monthly charges on a 1 bed, and Ainsley adds utilities and set charges plus admin and cleaning fees, so ask what total and term they were quoted. Flatiron LV lists 1 beds from $1,468 and 2 beds from $1,938."
    },
    {
@@ -698,7 +713,7 @@
     ],
     "h": "Our 4.8 beats every rival on this page",
     "b": "Our rating is 4.8 from 134 Google reviews. Ainsley is at 4.6 (257), Jade 4.3 (231) and Flatiron LV 4.2 (285).",
-    "src": "Google reviews Dec 28 · rival ratings from the Dec 18 Weekly Pulse",
+    "src": "Google reviews Dec 29 · rival ratings from the Dec 18 Weekly Pulse",
     "stats": [
      [
       "4.8",
@@ -737,7 +752,7 @@
     "k": "edge",
     "q": "Where do we stand out against rivals?",
     "a": "From the Lura website: Walk to the Strip over the Harmon Bridge, Sky Lounge with Strip views, free gated garage parking, resort style pool, firepit lounge and BBQ grills, 24/7 athletic center, The Hive coworking, clubhouse and TV lounge, EV charging, 24/7 package lockers, 10 foot ceilings, full size washer and dryer.<ul><li>Google rating: 4.8 on 134 reviews, the highest of the communities on this page.</li><li>Free gated garage parking and a walk to the Strip over the Harmon Bridge.</li><li>Pets: $50 a month and a $500 pet fee, no weight limits, up to 3 pets.</li></ul>",
-    "s": "Lura and rival websites · checked 12/28"
+    "s": "Lura and rival websites · checked 12/29"
    },
    {
     "k": "ops",
@@ -749,31 +764,31 @@
     "k": "why",
     "q": "Why are tours not signing?",
     "a": "We cannot see each person’s reason, but here is what they see when they compare you:<ul><li>Jade, Ainsley and Flatiron LV list lower starting rents. 1 beds: Jade $1,298, Ainsley $1,299, Flatiron LV $1,468, ours $1,770.</li><li>Ainsley posts 10 weeks free plus a $1,000 gift card, and Jade up to 8 weeks free.</li></ul>What wins them back: 1 month free rent plus up to $1,000 in Look and Lease savings, the walk to the Strip, free garage parking, our 4.8 rating and a total cost check (Jade and Ainsley add monthly charges on top of base rent).",
-    "s": "Each community’s website · checked 12/28"
+    "s": "Each community’s website · checked 12/29"
    },
    {
     "k": "specials",
     "q": "What specials are rivals running?",
     "a": "Ainsley at The Collective: 10 weeks free, plus a $1,000 gift card for the next 5 applicants who apply within 24 hours of touring. Apply by Dec 31 and move in by Jan 31. Jade: up to 8 weeks free on base rent, restrictions apply. Flatiron LV: 1 month free on select move in ready homes, restrictions apply. Lura: 1 month free rent, plus up to $1,000 in Look and Lease savings. Ask about December move in specials.",
-    "s": "Each community’s website · checked 12/28"
+    "s": "Each community’s website · checked 12/29"
    },
    {
     "k": "rivals",
     "q": "Who are we up against?",
     "a": "Jade on W Twain Ave (1 beds from $1,298, up to 8 weeks free), Ainsley at The Collective on Paradise Rd (1 beds from $1,299, 10 weeks free plus a gift card) and Flatiron LV by the Palms (1 beds from $1,468, 1 month free on select homes). Lura 1 beds start at $1,770 base rent.",
-    "s": "Each community’s website · checked 12/28"
+    "s": "Each community’s website · checked 12/29"
    },
    {
     "k": "price",
     "q": "Are we priced right?",
-    "a": "1 bed from: Lura $1,770, Jade $1,298, Ainsley $1,299.<br>2 bed from: Lura $2,775, Jade none listed, Ainsley $1,747.<br>Flatiron LV lists 1 beds from $1,468 and 2 beds from $1,938.<br>These are base rents. Lura’s website shows totals with $200 in mandatory monthly fees, Jade and Ainsley add their own monthly charges, and specials differ, so compare totals on the same lease term.",
-    "s": "Each community’s website · checked 12/28"
+    "a": "1 bed from: Lura $1,770, Jade $1,298, Ainsley $1,299.<br>2 bed from: Lura $2,775, Jade $2,010, Ainsley $1,747.<br>Flatiron LV lists 1 beds from $1,468 and 2 beds from $1,938.<br>These are base rents. Lura’s website shows totals with $200 in mandatory monthly fees, Jade and Ainsley add their own monthly charges, and specials differ, so compare totals on the same lease term.",
+    "s": "Each community’s website · checked 12/29"
    },
    {
     "k": "reviews",
     "q": "How are our reviews?",
     "a": "4.8 stars from 134 Google reviews. Ainsley 4.6 (257), Jade 4.3 (231), Flatiron LV 4.2 (285). Spectra Paradise has 189 and holds the top three at the most map points near us. Every review request counts.",
-    "s": "Google reviews Dec 28 · rival ratings from the Dec 25 Weekly Pulse"
+    "s": "Google reviews Dec 29 · rival ratings from the Dec 25 Weekly Pulse"
    },
    {
     "k": "ai",
@@ -783,7 +798,7 @@
    }
   ],
   "line": "Specials today: Ainsley 10 weeks free plus a gift card for fast applicants, Jade up to 8 weeks free, Flatiron LV 1 month free on select homes.",
-  "briefSrc": "Websites checked 12/28 · Google scan Dec 25",
+  "briefSrc": "Websites checked 12/29 · Google scan Dec 25",
   "checked": "Dec 23",
   "checkedIso": "2026-12-23"
  }
