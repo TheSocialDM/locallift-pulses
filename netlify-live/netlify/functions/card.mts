@@ -28,6 +28,8 @@ const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&l
 
 export default async (req: Request, context: Context) => {
   const store = getStore("card-events")
+  // Launch film QR scans live in their own store so they can never crowd out card activity
+  const filmStore = getStore("film-events")
   const origin = req.headers.get("origin")
   const h: Record<string, string> =
     origin && ORIGINS.has(origin)
@@ -48,7 +50,9 @@ export default async (req: Request, context: Context) => {
       dev: /iPhone|iPad|Android|Mobile/i.test(req.headers.get("user-agent") || "") ? "phone" : "computer",
     }
     if (!ev.c || !ev.e) return new Response("Bad", { status: 400, headers: h })
-    await store.setJSON(`${ev.at}-${Math.random().toString(36).slice(2, 8)}`, ev)
+    if (ev.c === "film-test") return new Response("ok", { headers: { ...h, "Cache-Control": "no-store" } })
+    if (ev.c.startsWith("film-") && !["film-wide", "film-vertical"].includes(ev.c)) return new Response("Bad", { status: 400, headers: h })
+    await (ev.c.startsWith("film-") ? filmStore : store).setJSON(`${ev.at}-${Math.random().toString(36).slice(2, 8)}`, ev)
     return new Response("ok", { headers: { ...h, "Cache-Control": "no-store" } })
   }
 
@@ -63,6 +67,10 @@ export default async (req: Request, context: Context) => {
   const { blobs } = await store.list()
   const keys = blobs.map((b) => b.key).sort().reverse().slice(0, 1500)
   const evs = (await Promise.all(keys.map((k) => store.get(k, { type: "json" })))).filter(Boolean) as Record<string, string>[]
+
+  const filmKeys = (await filmStore.list()).blobs.map((b) => b.key).sort().reverse()
+  const film = (await Promise.all(filmKeys.slice(0, 1500).map((k) => filmStore.get(k, { type: "json" })))).filter(Boolean) as Record<string, string>[]
+  const filmNote = filmKeys.length > 1500 ? "<p>All scans is the full count. The other rows use the newest 1,500 scans.</p>" : ""
 
   if (url.searchParams.get("format") === "json") {
     return new Response(JSON.stringify(evs), { headers: { "Content-Type": "application/json", "Cache-Control": "no-store" } })
@@ -90,6 +98,13 @@ ${table("Which card", count((e) => (e.e === "open" ? e.c : "")))}
 ${table("How they got it", count((e) => (e.e === "open" ? e.s || "direct link" : "")))}
 ${table("Tagged people or events", count((e) => (e.e === "open" ? e.t : "")))}
 ${table("What they tapped", count((e) => (e.e !== "open" ? e.e + (e.l ? ": " + e.l : "") : "")))}
+${table("LocalLift Live film, QR scans", [
+  ["All scans", filmKeys.length],
+  ["People (devices)", new Set(film.map((e) => e.v)).size],
+  ["From the wide video", film.filter((e) => e.c === "film-wide").length],
+  ["From the vertical video", film.filter((e) => e.c === "film-vertical").length],
+])}${filmNote}
+<h2>Latest film scans</h2><table class="log">${film.slice(0, 100).map((e) => `<tr><td>${fmt(e.at)}</td><td>${e.c === "film-wide" ? "Wide video" : "Vertical video"}<br>${esc([e.city, e.region].filter(Boolean).join(", "))} · ${esc(e.dev)} · person ${esc(e.v)}</td></tr>`).join("") || "<tr><td>None yet</td><td></td></tr>"}</table>
 <h2>Latest activity</h2><table class="log">${evs.slice(0, 200).map((e) => `<tr><td>${fmt(e.at)}<br><b>${esc(e.e)}</b>${e.l ? " " + esc(e.l) : ""}</td><td>${esc(e.c)}${e.t ? ", " + esc(e.t) : ""}${e.s ? ", via " + esc(e.s) : ""}<br>${esc([e.city, e.region].filter(Boolean).join(", "))} · ${esc(e.dev)} · person ${esc(e.v)}</td></tr>`).join("")}</table>
 </div></body></html>`
   return new Response(html, { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" } })

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>LocalLift Live by The SocialDM</title>
+<noscript><meta http-equiv="refresh" content="0;url=/promo-ll-k7q3/"></noscript>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#fff;color:#1d1d1f;font:17px/1.5 -apple-system,system-ui,sans-serif;text-align:center}a{color:#A3185B}</style></head>
+<body><p>Opening LocalLift Live<br><a href="/promo-ll-k7q3/">Tap here if it does not open</a></p>
+<script>
+// Launch film QR (vertical version): count the scan with an anonymous id, then open the LocalLift Live page.
+(function(){
+var go='/promo-ll-k7q3/',me=false,v='anon',test=false;
+try{test=new URLSearchParams(location.search).get('t')==='test'}catch(e){}
+try{me=localStorage.getItem('sdmme')==='1';v=localStorage.getItem('sdmv')||Math.random().toString(36).slice(2,10);localStorage.setItem('sdmv',v)}catch(e){}
+if(!me){try{var b=JSON.stringify({c:test?'film-test':'film-vertical',e:'open',s:'qr',t:'',l:'',v:v});
+if(!(navigator.sendBeacon&&navigator.sendBeacon('/api/card',new Blob([b],{type:'application/json'}))))fetch('/api/card',{method:'POST',body:b,headers:{'Content-Type':'application/json'},keepalive:true})}catch(e){}}
+location.replace(go);
+})();
+</script></body></html>
