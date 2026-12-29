@@ -2,4 +2,6 @@
   publish = "."
   command = ""
   functions = "netlify/functions"
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- ."
+  # Build only when the latest commit touched this folder. The old check compared with the build cache;
+  # with no cache both sides were the same commit, so real changes were skipped (found Dec 29 2026).
+  ignore = "git diff --quiet HEAD^ HEAD -- ."
