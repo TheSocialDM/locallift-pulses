@@ -50,7 +50,9 @@ ic=icon()
 for s in (180,192,512): ic.resize((s,s),Image.LANCZOS).save(F+f'/icon-{s}.png')
 def save(src,dst,mw,q):
     im=Image.open(os.path.join(R,src)).convert('RGB');im.thumbnail((mw,mw));im.save(dst,quality=q)
-save(P['hero'],F+'/hero.jpg',1400,85)
+_h=Image.open(os.path.join(R,P['hero'])).convert('RGB')
+if P.get('hero_top'): _h=_h.crop((0,int(_h.height*P['hero_top']),_h.width,_h.height))   # trims a watermark at the top
+_h.thumbnail((1400,1400));_h.save(F+'/hero.jpg',quality=85)
 for s in P['shots']: save(s[1],F+f'/shots/{s[0]}.jpg',1000,82)
 shutil.copy(R+'/live/huxley-h7k2/qr.js',F+'/qr.js')
 # ---------- market survey

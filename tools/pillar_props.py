@@ -60,7 +60,7 @@ PROPS={
   place='ChIJx1apuClxK4cRHcu5NackJc4',dbx='56th North',upload='https://www.dropbox.com/request/qy6dktg2aehqq0p5hhit',
   col=('#17697c','#114e5c','#135a6a','#0c3a45','#8fd0de','#e6f3f6','#eef7f9'),rgba='rgba(23,105,124,',dark='#7fd6e8',hint='rgba(12,58,69,.92)',
   word=('56','NORTH'),
-  hero='media/56-north/56-north-apartments-phoenix-az-resort-pool.jpg',
+  hero='media/56-north/56-north-apartments-phoenix-az-resort-pool.jpg',hero_top=.25,
   shots=[('pool','media/56-north/56-north-apartments-phoenix-az-resort-pool.jpg','Pool, golden hour','Amenity','Shoot low across the water and keep residents out of the frame.',1),
     ('cabana','media/pillar-dec/56-north/56-north-phoenix-az-poolside-cabana-lounge.jpg','Glass cabana lounge','Amenity','Fan on, blue cushions straight, pool behind.'),
     ('bikes','media/56-north/56-north-apartments-phoenix-az-fitness-center.jpg','Spin bikes and windows','Amenity','Early light, bikes in a line.'),
