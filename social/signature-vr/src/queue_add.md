@@ -631,3 +631,84 @@ Put on a playlist, take it slow, and leave one small thing out a little longer.
 Are you a take it all down on January 1 person, or a wait until February person?
 
 #WeekendPlans #RealtorLife #AgentLife #NewYear #HolidayDecor
+
+## 2027-01-09 | signature-vr-2027-01-09.png | none
+Saturday plan: the farmers market, even in January.
+
+If your market runs through winter, this is a lovely time to go. Fewer crowds, vendors with time to talk, and something in your bag you would never find at the grocery store.
+
+It is also one of the best places to hear what people love about where they live.
+
+What is the one stall you never skip?
+
+#FarmersMarket #ShopLocal #RealtorLife #WeekendPlans #NeighborhoodLove
+
+## 2027-01-10 | signature-vr-2027-01-10.png | none
+Your car is half office, half closet, and by January it usually shows.
+
+Sunday is a good day to fix that. Pull out the open house signs from October, the empty water bottles, the receipts under the seat. Vacuum the seats and the floor mats. Then restock the basics: a phone charger, pens, a few bottles of water, an umbrella.
+
+The first client who rides with you this year will notice, even if they never say so.
+
+What is the strangest thing you have found in your car?
+
+#AgentLife #RealtorLife #SundayReset #RealEstateAgent #NewYear
+
+## 2027-01-11 | signature-vr-2027-01-11.png | See what Google's AI says about agents in your area, free: https://localliftsignature.com/
+Your LinkedIn headline gets a glance. Your About section is what people actually read.
+
+Many agent About sections are a list of awards and years in the business. That is fine, but the reader usually wants three simpler things: who you help, where you work, and what working with you is like.
+
+Here is an example we made up to show the idea (not a real agent):
+Before: Award winning Realtor with 12 years of experience and a passion for real estate.
+After: I help people buy and sell on the north side, where I have lived for a decade. Many of my clients have not moved in years, so I explain every step before it happens.
+
+Write it in plain words, the way you would say it over coffee.
+
+What is the first line of yours?
+
+See what Google's AI says about agents in your area. Free AI Visibility Report in the first comment.
+
+#LinkedInTips #RealEstateAgent #RealtorTips #PersonalBrand #RealEstateMarketing
+
+## 2027-01-12 | signature-vr-2027-01-12.png | none
+The first room a buyer walks into this month is the entry, and in January it works harder than usual.
+
+Wet boots, cold air, a coat with nowhere to go. A few small things help sellers make it feel welcoming:
+A sturdy mat outside and another just inside.
+A boot tray, or a basket of shoe covers by the door.
+An empty hook or a little room in the closet for coats.
+A light on over the door for late afternoon showings.
+
+It takes about ten minutes, and it is the first impression buyers carry through the rest of the house.
+
+What do you ask sellers to set by the door this time of year?
+
+#ListingTips #WinterShowings #RealEstateAgent #HomeStaging #RealtorLife
+
+## 2027-01-13 | signature-vr-2027-01-13.png | Curious what Google's AI says about agents in your area? Free AI Visibility Report: https://localliftsignature.com/
+Here is a January list worth writing by hand: the ten questions buyers and sellers asked you most in 2026.
+
+Not the ones you wish they asked. The real ones. How long does closing usually take here? Should we sell first or buy first? What happens at the final walk through? What will the HOA let us change?
+
+Each one can become a post, a page on your website, or a Google Business Profile update. Answered in plain words, with what you know about your area, they help the next person with the same question, and they give search tools something clear to work with.
+
+Which question did you hear most?
+
+Curious what Google's AI says about agents in your area? Free AI Visibility Report in the first comment.
+
+#AISearch #RealEstateAgent #RealtorTips #LocalExpert #RealEstateMarketing
+
+## 2027-01-14 | signature-vr-2027-01-14.png | none
+Somewhere in your contacts, a past client is about to send this text: we are thinking about selling this spring.
+
+January is when many of those conversations start. A calm first answer helps:
+Offer to walk through the house before they fix anything.
+Give them a short list of what matters most and what can wait.
+Sketch a rough timeline, working back from when they want to move.
+
+No pressure, and no price guess over text. Just a plan they can think about.
+
+How do you usually answer that first text?
+
+#SellingYourHome #RealEstateAgent #PastClients #RealtorTips #SpringMarket

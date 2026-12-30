@@ -160,6 +160,14 @@ POSTS = {
  '2027-01-06': (A, dict(img=9500155, pos='50%', ph=680, eb='Google Business Profile', fs=104, h='Is your service area<br><i>still up to date?</i>', p='Compare the areas on your profile with the cities and ZIP codes where your 2026 closings happened.')),
  '2027-01-07': (B, dict(img=6457519, pos='center 30%', eb='Title reps', fs=112, h='Start the year<br><i>across the table.</i>', p='Fifteen minutes with each agent you want to work with more in 2027.')),
  '2027-01-08': (B, dict(img=10424669, pos='center', nourl=1, eb='This weekend', fs=118, h='Every ornament<br><i>back in its square.</i>', p='Putting the holidays away is its own small ritual.')),
+ '2027-01-09': (A, dict(img=36033532, pos='62%', ph=700, nourl=1, eb='Saturday', fs=118, h='The market<br><i>in January.</i>', p='Fewer crowds, and the vendors have time to talk.')),
+ '2027-01-10': (C, dict(img=5233285, pos='center', nourl=1, eb='Sunday reset', fs=124, top=800, h='Clean out<br><i>the car.</i>', p='Clients notice the car. Start the year with it clean.')),
+ '2027-01-11': (D, dict(img=8297056, eb='LinkedIn', fs=100, ph=300, pos='center 45%', h='The headline gets a glance.<br><i>The About section gets read.</i>',
+     card=ex_card([('Before', 'Award winning Realtor with 12 years of experience.'), ('After', 'I help people buy and sell on the north side, and I explain every step before it happens.')]))),
+ '2027-01-12': (A, dict(img=8112993, pos='42%', ph=680, nourl=1, eb='Winter showings', fs=118, h='Start with<br><i>the front door.</i>', p='A mat, a boot tray and a place for coats. Ten minutes, and it is the first impression.')),
+ '2027-01-13': (C, dict(img=5428833, pos='center 35%', eb='AI search', fs=104, top=800, h="Your clients' questions<br><i>are your content plan.</i>", p='Write down the ten you heard most in 2026. Answer each one in plain words.')),
+ '2027-01-14': (D, dict(img=38604168, eb='Past clients', fs=100, ph=520, pos='center 58%', h='&ldquo;We are thinking about<br><i>selling this spring.&rdquo;</i>',
+     card=num_list([('01', 'A walk through before any fixes'), ('02', 'What matters, and what can wait'), ('03', 'A timeline back from moving day')]))),
 }
 
 async def main(only=None):
