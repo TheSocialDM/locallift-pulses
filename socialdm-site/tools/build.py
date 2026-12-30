@@ -197,7 +197,7 @@ for f in sorted(glob.glob(NEW + '/*.json')):
             _w,_h = 1400, 933
         hero = (n['image'], _w, _h)
     posts.append(dict(slug=n['slug'], title=n['title'], seoTitle=n['seoTitle'], seoDesc=n['seoDescription'], excerpt=n['excerpt'], body=n['bodyHtml'], iso=iso, nice=nice, year=yr, hero=hero,
-        author='The SocialDM Insights Team', updated=iso, new=True, faq=n.get('faq', []), alt=n.get('imageAlt', n['title']), takeaways=n.get('takeaways', []), vertical=n.get('vertical', 'multifamily')))
+        author='The SocialDM Insights Team', updated=n.get('updated', iso), new=True, faq=n.get('faq', []), alt=n.get('imageAlt', n['title']), takeaways=n.get('takeaways', []), vertical=n.get('vertical', 'multifamily')))
     POST_SLUGS.add(n['slug'])
 posts.sort(key=lambda x: x['iso'], reverse=True)
 
