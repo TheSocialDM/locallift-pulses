@@ -1,0 +1,730 @@
+{
+ "property": "56 North",
+ "city": "Phoenix, Arizona",
+ "updated": "2026-12-30T12:00:00-07:00",
+ "updatedLabel": "Dec 30, 12:00 pm Phoenix time",
+ "rv": {
+  "rating": "4.0",
+  "count": "103",
+  "vs": "Rival scores come from review sites, not Google. Every ask grows our Google count."
+ },
+ "feed": [
+  {
+   "src": "56 North website",
+   "date": "Dec 30",
+   "tone": "info",
+   "title": "Our offer: up to 8 weeks free on select homes and terms",
+   "body": "56northapts.com shows this today. 1 bedroom homes from $1,600. 2 bedroom homes from $2,025.",
+   "action": "Ask the move in date and lease term first, then confirm which homes qualify with your manager."
+  },
+  {
+   "src": "Google reviews",
+   "date": "Dec 30",
+   "tone": "good",
+   "title": "4.0 stars on 103 reviews",
+   "body": "Three 5 star reviews came in from Nov 22 to 30 and all have replies. One 1 star review was updated Dec 9, after our reply.",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJx1apuClxK4cRHcu5NackJc4",
+   "linkLabel": "Open 56 North reviews on Google",
+   "action": "Ask your manager to read the updated 1 star review and reply again if it needs it."
+  },
+  {
+   "src": "Rival watch",
+   "date": "Dec 30",
+   "tone": "warn",
+   "title": "What the three closest rivals offer",
+   "body": "IMT Desert Ridge: 1 month free when you apply within 24 hours of your tour, through Jan 11; Montreux: no offer shown on their website; Sunela: no offer shown on their website.",
+   "action": "Ask what total monthly price and lease term they were quoted, then compare on the same terms."
+  },
+  {
+   "src": "Market Survey",
+   "date": "Dec 27",
+   "tone": "good",
+   "title": "97.1% leased, rivals average 96.0%",
+   "body": "56 North signed 2.4 leases a week from Nov 22 to Dec 26. Rivals averaged 2.6."
+  },
+  {
+   "src": "Google listing",
+   "date": "Dec 26",
+   "tone": "info",
+   "title": "472 website clicks from Google",
+   "body": "From Nov 29 to Dec 26 the Google listing drove 472 website clicks, 521 direction requests and 104 call taps."
+  }
+ ],
+ "tiles": [
+  [
+   "4.0",
+   "Google rating",
+   "103 reviews, read Dec 30"
+  ],
+  [
+   "97.1%",
+   "Leased",
+   "Rivals 96.0%, Market Survey Dec 27"
+  ],
+  [
+   "$285",
+   "Application plus admin",
+   "Deposit is extra, read Dec 30"
+  ],
+  [
+   "472",
+   "Website clicks from Google",
+   "Nov 29 to Dec 26"
+  ]
+ ],
+ "rivals": {
+  "date": "Dec 27 market data",
+  "rows": [
+   [
+    "IMT Desert Ridge",
+    "4.6",
+    108,
+    0,
+    0
+   ],
+   [
+    "Montreux",
+    "3.9",
+    84,
+    0,
+    0
+   ],
+   [
+    "Sunela",
+    "3.9",
+    64,
+    0,
+    0
+   ],
+   [
+    "56 North (you)",
+    "3.0",
+    29,
+    0,
+    0
+   ]
+  ],
+  "note": "All ratings here are review site averages from the Dec 27 market data, not Google. Our Google rating is 4.0 (103)."
+ },
+ "ask": {
+  "title": "This week: ask for one review",
+  "moments": [
+   "At every move in",
+   "At every renewal",
+   "When a work order is closed"
+  ],
+  "points": [
+   "We are at 4.0 stars on 103 reviews.",
+   "Ask in person, then send the link the same day.",
+   "One a week is the target."
+  ]
+ },
+ "teamCodeHash": "3161def9272d8d2ddab010bbd53655d74862cf7662d837f51d34515edd784d58",
+ "reviewLink": "https://search.google.com/local/writereview?placeid=ChIJx1apuClxK4cRHcu5NackJc4",
+ "trackBase": "https://moveinlocal.com/review/56-north/",
+ "shortLink": "moveinlocal.com/review/56-north",
+ "asks": {
+  "sent": 0,
+  "opened": 0,
+  "through": "Dec 29"
+ },
+ "talk": {
+  "checked": "Dec 30",
+  "checkedIso": "2026-12-30",
+  "offer": "Up to 8 weeks free rent on select homes and select lease terms only. Ask your manager which homes and terms qualify.",
+  "prices": [
+   [
+    "$1,600",
+    "1 bed from"
+   ],
+   [
+    "$2,025",
+    "2 bed from"
+   ]
+  ],
+  "more": []
+ },
+ "followups": [],
+ "occupancy": null,
+ "snapIdeas": {
+  "month": "January",
+  "items": [
+   [
+    "Pool and cabana at dusk",
+    "Lights on, blue cushions in frame. Keep residents out of the shot.",
+    "Amenity"
+   ],
+   [
+    "Shuffleboard or billiards",
+    "Mid game, hands only is perfect.",
+    "Amenity"
+   ],
+   [
+    "Spin bikes, first light",
+    "Bikes in a line against the windows.",
+    "Amenity"
+   ],
+   [
+    "Fire pit evening",
+    "Fire on, a slow pan for a reel.",
+    "Amenity"
+   ],
+   [
+    "Fenced dog park",
+    "A happy pup, with the owner's OK.",
+    "Amenity"
+   ],
+   [
+    "High Street lights",
+    "A short drive away. Shoot the lights and storefronts, not faces.",
+    "Local spot"
+   ],
+   [
+    "WM Phoenix Open week",
+    "Feb 8 to 14 at TPC Scottsdale. Shoot the course and signs, not faces.",
+    "Event"
+   ]
+  ]
+ },
+ "compete": {
+  "checked": "Dec 30",
+  "checkedIso": "2026-12-30",
+  "items": [
+   {
+    "name": "IMT Desert Ridge",
+    "where": "0.1 miles away",
+    "special": "1 month free when you apply within 24 hours of your tour, through Jan 11",
+    "from": [
+     [
+      "$1,549",
+      "1 bed avg"
+     ],
+     [
+      "$2,071",
+      "2 bed avg"
+     ]
+    ],
+    "fees": "Application plus admin fees come to $300 in market data. Ask about their deposit.",
+    "tip": "Next door, and their averages ask less. Their month free only applies when someone applies within 24 hours of the tour. Compare totals on the same term, then show the pool, glass cabana and clubhouse.",
+    "vs": [
+     [
+      "Special",
+      "1 month free, apply within 24 hours of the tour",
+      "Up to 8 weeks free",
+      "ask"
+     ],
+     [
+      "1 bed average",
+      "$1,549",
+      "$1,780",
+      "them"
+     ],
+     [
+      "2 bed average",
+      "$2,071",
+      "$2,174",
+      "them"
+     ],
+     [
+      "Application plus admin",
+      "$300",
+      "$285",
+      "us"
+     ],
+     [
+      "Review site rating",
+      "4.6 (108)",
+      "3.0 (29)",
+      "them"
+     ],
+     [
+      "Leases a week",
+      "2.8",
+      "2.4",
+      "them"
+     ]
+    ],
+    "basis": "Special read on their website Dec 30. Rents, fees and review site ratings: market data Dec 27, average asking rent. 56 North offer and prices from its website Dec 30. Our regular application plus admin fees come to $285 ($60 plus $225). A deposit is extra.",
+    "url": "https://imtresidential.com/properties/imt-desert-ridge/",
+    "feesChecked": "Dec 27",
+    "checked": "Dec 30",
+    "checkedIso": "2026-12-30"
+   },
+   {
+    "name": "Montreux",
+    "where": "0.2 miles away",
+    "special": "No offer shown on their website",
+    "from": [
+     [
+      "$1,845",
+      "1 bed avg"
+     ],
+     [
+      "$2,287",
+      "2 bed avg"
+     ]
+    ],
+    "fees": "Application plus admin fees come to $300 in market data. Ask about their deposit.",
+    "tip": "No offer shows on their website, and their averages ask more than ours. Lead with up to 8 weeks free, then the pool deck and the fenced dog park.",
+    "vs": [
+     [
+      "Special",
+      "No offer shown",
+      "Up to 8 weeks free",
+      "us"
+     ],
+     [
+      "1 bed average",
+      "$1,845",
+      "$1,780",
+      "us"
+     ],
+     [
+      "2 bed average",
+      "$2,287",
+      "$2,174",
+      "us"
+     ],
+     [
+      "Application plus admin",
+      "$300",
+      "$285",
+      "us"
+     ],
+     [
+      "Review site rating",
+      "3.9 (84)",
+      "3.0 (29)",
+      "them"
+     ],
+     [
+      "Leases a week",
+      "1.0",
+      "2.4",
+      "us"
+     ]
+    ],
+    "basis": "Special read on their website Dec 30. Rents, fees and review site ratings: market data Dec 27, average asking rent. 56 North offer and prices from its website Dec 30. Our regular application plus admin fees come to $285 ($60 plus $225). A deposit is extra.",
+    "url": "https://rentmontreux.com/",
+    "feesChecked": "Dec 27",
+    "checked": "Dec 30",
+    "checkedIso": "2026-12-30"
+   },
+   {
+    "name": "Sunela",
+    "where": "0.4 miles away",
+    "special": "No offer shown on their website",
+    "from": [
+     [
+      "$2,024",
+      "1 bed avg"
+     ],
+     [
+      "$2,685",
+      "2 bed avg"
+     ]
+    ],
+    "fees": "Application plus admin fees come to $35 in market data. Ask about their deposit.",
+    "tip": "Brand new in 2023 and the busiest of the three nearby. Their averages ask more, and no offer shows on their website. Lead with the total price and up to 8 weeks free.",
+    "vs": [
+     [
+      "Special",
+      "No offer shown",
+      "Up to 8 weeks free",
+      "us"
+     ],
+     [
+      "1 bed average",
+      "$2,024",
+      "$1,780",
+      "us"
+     ],
+     [
+      "2 bed average",
+      "$2,685",
+      "$2,174",
+      "us"
+     ],
+     [
+      "Application plus admin",
+      "$35",
+      "$285",
+      "them"
+     ],
+     [
+      "Review site rating",
+      "3.9 (64)",
+      "3.0 (29)",
+      "them"
+     ],
+     [
+      "Leases a week",
+      "4.0",
+      "2.4",
+      "them"
+     ]
+    ],
+    "basis": "Special read on their website Dec 30. Rents, fees and review site ratings: market data Dec 27, average asking rent. 56 North offer and prices from its website Dec 30. Our regular application plus admin fees come to $285 ($60 plus $225). A deposit is extra.",
+    "url": "https://livesunela.com/",
+    "feesChecked": "Dec 27",
+    "checked": "Dec 30",
+    "checkedIso": "2026-12-30"
+   }
+  ],
+  "us": {
+   "special": "Up to 8 weeks free rent on select homes and select lease terms only. Ask your manager which homes and terms qualify.",
+   "from": [
+    [
+     "$1,600",
+     "1 bed"
+    ],
+    [
+     "$2,025",
+     "2 bed"
+    ]
+   ],
+   "pets": "Up to 2 pets per home, breed restrictions apply. Fenced dog park. The website lists pet rent as $30 on some pages and $25 on another, so get the current number from the office.",
+   "showoff": [
+    "Resort style heated pool and spa",
+    "Poolside deck with a fire pit, ping pong and billiards",
+    "Glass cabana by the pool",
+    "Clubhouse with shuffleboard",
+    "Fitness studio with spin bikes",
+    "Conference room for eight",
+    "Fenced dog park",
+    "Turf lawn and grills",
+    "Washer and dryer in every home",
+    "Private patio or balcony"
+   ],
+   "specialShort": "up to 8 weeks free on select homes and terms",
+   "ends": "limited time",
+   "basis": "Rival rents are averages in the market data (Dec 27), compared with 56 North's average. Lease terms differ by community, so confirm the term before quoting a difference.",
+   "avg": [
+    [
+     "$1,780",
+     "1 bed avg"
+    ],
+    [
+     "$2,174",
+     "2 bed avg"
+    ]
+   ]
+  },
+  "changes": []
+ },
+ "market": {
+  "rvh": [
+   "Community",
+   "1 bed average",
+   "2 bed average"
+  ],
+  "rv": [
+   [
+    "56 North",
+    "$1,780",
+    "$2,174"
+   ],
+   [
+    "IMT Desert Ridge",
+    "$1,549",
+    "$2,071"
+   ],
+   [
+    "Montreux",
+    "$1,845",
+    "$2,287"
+   ],
+   [
+    "Sunela",
+    "$2,024",
+    "$2,685"
+   ]
+  ],
+  "srh": [
+   "Source",
+   "Visits",
+   "Leads"
+  ],
+  "sr": [],
+  "pts": [
+   "Our offer: up to 8 weeks free on select homes and terms. Confirm which homes qualify with your manager.",
+   "Our regular application plus admin fees come to $285 ($60 plus $225). A deposit is extra.",
+   "Lead with the heated pool and spa, the glass cabana, the clubhouse with shuffleboard and the fenced dog park."
+  ],
+  "cards": [
+   {
+    "lab": "WHERE WE STAND OUT",
+    "p": [
+     "new",
+     "New"
+    ],
+    "h": "Use these on every tour",
+    "b": "A resort style heated pool and spa, a poolside deck with a fire pit, ping pong and billiards, a glass cabana, a clubhouse with shuffleboard, a fitness studio with spin bikes, a conference room and a fenced dog park, close to Desert Ridge and High Street.",
+    "src": "56 North website 12/30 · market data 12/27",
+    "cmp": {
+     "cols": [
+      "56 North",
+      "IMT",
+      "Montreux"
+     ],
+     "rows": [
+      [
+       "Review sites",
+       "3.0",
+       "4.6",
+       "3.9"
+      ],
+      [
+       "Application plus admin",
+       "$285",
+       "$300",
+       "$300"
+      ],
+      [
+       "1 bed average",
+       "$1,780",
+       "$1,549",
+       "$1,845"
+      ]
+     ]
+    },
+    "chips": [
+     "Heated pool",
+     "Spa",
+     "Fire pit",
+     "Glass cabana",
+     "Billiards",
+     "Shuffleboard",
+     "Spin bikes",
+     "Dog park"
+    ]
+   },
+   {
+    "lab": "SPECIALS WATCH",
+    "c": "warn",
+    "p": [
+     "m",
+     "Measured"
+    ],
+    "h": "Our offer: up to 8 weeks free on select homes and terms",
+    "b": "Compare the total someone would pay on the same lease term, not only the weeks free.",
+    "src": "56 North website 12/30 · rival websites 12/26 to 12/30",
+    "list": [
+     [
+      "56 North",
+      "Up to 8 weeks free rent on select homes and select lease terms only.",
+      "me"
+     ],
+     [
+      "IMT Desert Ridge",
+      "1 month free when you apply within 24 hours of your tour, through Jan 11",
+      ""
+     ],
+     [
+      "Montreux",
+      "No offer shown on their website",
+      ""
+     ],
+     [
+      "Sunela",
+      "No offer shown on their website",
+      ""
+     ]
+    ]
+   },
+   {
+    "lab": "WHO IS TAKING THE RENTERS",
+    "p": [
+     "m",
+     "Measured"
+    ],
+    "h": "We count 2.4 leases a week, rivals average 2.6",
+    "t": "rivals",
+    "src": "Market Survey · leases 11/22 to 12/26 · rents market data 12/27",
+    "more": "Signing the most: The Catherine Townhomes at Scottsdale (6.0 a week), GlenEagles (4.8 a week), Sunela (4.0 a week), One North Scottsdale (3.8 a week). 56 North is 97.1% leased against a 96.0% rival average."
+   },
+   {
+    "lab": "GOOGLE REVIEWS",
+    "p": [
+     "m",
+     "Measured"
+    ],
+    "h": "4.0 stars on 103 reviews",
+    "b": "Three 5 star reviews came in from Nov 22 to 30, all with replies.",
+    "src": "Google Dec 30",
+    "stats": [
+     [
+      "4.0",
+      "Our Google rating"
+     ],
+     [
+      "103",
+      "Our Google reviews"
+     ],
+     [
+      "3",
+      "New 5 stars, Nov 22 to 30"
+     ]
+    ],
+    "note": "Every review we ask for grows our Google count. Ask at every move in, renewal and closed work order."
+   },
+   {
+    "lab": "GOOGLE LISTING LEADS",
+    "p": [
+     "m",
+     "Measured"
+    ],
+    "h": "472 website clicks, 521 direction requests, 104 call taps",
+    "b": "Renters saw your Google listing 3,141 times from Nov 30 to Dec 27.",
+    "src": "Google listing · Nov 29 to Dec 26",
+    "stats": [
+     [
+      "472",
+      "Website clicks"
+     ],
+     [
+      "521",
+      "Directions"
+     ],
+     [
+      "104",
+      "Call taps"
+     ]
+    ]
+   }
+  ],
+  "ex": [
+   {
+    "k": "edge",
+    "q": "Where do we stand out against rivals?",
+    "a": "From the 56 North website: a resort style heated pool and spa, a poolside deck with a fire pit, ping pong and billiards, a glass cabana, a clubhouse with shuffleboard, a fitness studio with spin bikes, a conference room and a fenced dog park, close to Desert Ridge and High Street.",
+    "s": "56 North website 12/30"
+   },
+   {
+    "k": "ops",
+    "q": "Who showed the tour? Pending service requests?",
+    "a": "Tour agents and service requests live in your property management system, which is not connected to this app. Tours you log in Tour mode are on your desk list.",
+    "s": "LocalLift Live"
+   },
+   {
+    "k": "why",
+    "q": "Why are tours not signing?",
+    "a": "We cannot see each person’s reason, but here is what they see when they compare you:<ul><li>IMT Desert Ridge: 1 month free when you apply within 24 hours of your tour, through Jan 11.</li></ul>What wins them back: the heated pool and spa, the glass cabana, the clubhouse with shuffleboard and the fenced dog park, plus up to 8 weeks free on select homes and terms.",
+    "s": "Rival websites 12/26 to 12/30"
+   },
+   {
+    "k": "specials",
+    "q": "What specials are rivals running?",
+    "a": "IMT Desert Ridge: 1 month free when you apply within 24 hours of your tour, through Jan 11; Montreux: no offer shown on their website; Sunela: no offer shown on their website. Ours: up to 8 weeks free on select homes and terms.",
+    "s": "Rival websites 12/26 to 12/30 · 56 North website 12/30"
+   },
+   {
+    "k": "rivals",
+    "q": "Who is taking our renters?",
+    "a": "The rivals signing the most: The Catherine Townhomes at Scottsdale (6.0 a week), GlenEagles (4.8 a week), Sunela (4.0 a week), One North Scottsdale (3.8 a week). 56 North signed 2.4 a week and is 97.1% leased.",
+    "s": "Market Survey · leases 11/22 to 12/26"
+   },
+   {
+    "k": "price",
+    "q": "Are we priced right?",
+    "a": "Our average asking rents: 1 bedroom $1,780 and 2 bedroom $2,174. B2 and A3 homes have been listed the longest, so feature them first.",
+    "s": "Market Survey 12/27"
+   },
+   {
+    "k": "reviews",
+    "q": "How are our reviews?",
+    "a": "4.0 stars from 103 Google reviews. Three 5 star reviews came in from Nov 22 to 30, all with replies.",
+    "s": "Google · read Dec 30"
+   },
+   {
+    "k": "ai",
+    "q": "Is AI sending renters our way?",
+    "a": "AI answer tracking for 56 North is not in the app yet.",
+    "s": "LocalLift Live"
+   }
+  ],
+  "line": "Nearby offers: IMT Desert Ridge (1 month free when you apply within 24 hours of your tour, through Jan 11); Montreux (no offer shown on their website); Sunela (no offer shown on their website).",
+  "briefSrc": "Market data 12/27 · 56 North website 12/30 · Google Dec 30",
+  "checked": "Dec 30",
+  "checkedIso": "2026-12-30"
+ },
+ "uploadUrl": "https://www.dropbox.com/request/qy6dktg2aehqq0p5hhit",
+ "dbxFolder": "56th North",
+ "reminders": [
+  {
+   "where": "events",
+   "emoji": "⛳",
+   "fx": "spark",
+   "title": "WM Phoenix Open, Feb 8 to 14",
+   "body": "At TPC Scottsdale, close by. Mention it on tours.",
+   "iso": "2027-02-08",
+   "until": "2027-02-14",
+   "cta": "See the event page ›",
+   "url": "https://www.experiencescottsdale.com/event/wm-phoenix-open/374417/"
+  }
+ ],
+ "shots": [
+  {
+   "img": "pool",
+   "title": "Pool, golden hour",
+   "tag": "Amenity",
+   "tip": "Shoot low across the water and keep residents out of the frame.",
+   "wide": true
+  },
+  {
+   "img": "cabana",
+   "title": "Glass cabana lounge",
+   "tag": "Amenity",
+   "tip": "Fan on, blue cushions straight, pool behind."
+  },
+  {
+   "img": "bikes",
+   "title": "Spin bikes and windows",
+   "tag": "Amenity",
+   "tip": "Early light, bikes in a line."
+  },
+  {
+   "img": "billiards",
+   "title": "Billiards by the pool",
+   "tag": "Amenity",
+   "tip": "A ball mid table. A slow pan makes a great reel."
+  },
+  {
+   "img": "shuffleboard",
+   "title": "Shuffleboard in the clubhouse",
+   "tag": "Amenity",
+   "tip": "Shoot down the board, art in frame."
+  },
+  {
+   "img": "grill",
+   "title": "Grills under the pergola",
+   "tag": "Amenity",
+   "tip": "Late afternoon shade, table set."
+  },
+  {
+   "img": "living",
+   "title": "Model living room",
+   "tag": "Home",
+   "tip": "Stand in the doorway, phone at chest height."
+  },
+  {
+   "img": "kitchen",
+   "title": "Kitchen details",
+   "tag": "Home",
+   "tip": "Close ups sell: the pendant lights, the island."
+  },
+  {
+   "img": "bedroom",
+   "title": "Bedroom, morning light",
+   "tag": "Home",
+   "tip": "Bed made, blinds half open."
+  }
+ ],
+ "team": {
+  "month": "December",
+  "updated": "Dec 30",
+  "rows": [],
+  "total": 0,
+  "shoutouts": []
+ }
+}

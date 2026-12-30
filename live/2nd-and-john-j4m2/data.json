@@ -1,0 +1,652 @@
+{
+ "property": "2nd & John",
+ "city": "Seattle, Washington",
+ "updated": "2026-12-30T12:00:00-07:00",
+ "updatedLabel": "Dec 30, 12:00 pm Phoenix time",
+ "rv": {
+  "rating": "4.1",
+  "count": "66",
+  "vs": "Rival scores come from review sites, not Google. Every ask grows our Google count."
+ },
+ "feed": [
+  {
+   "src": "2nd & John website",
+   "date": "Dec 30",
+   "tone": "info",
+   "title": "Our offer: up to 6 weeks free on select homes and terms",
+   "body": "2ndandjohn.com shows this today. 1 bedroom homes from $1,810. 1 bedroom plus den homes from $2,640.",
+   "action": "Ask the move in date and lease term first, then confirm which homes qualify with your manager."
+  },
+  {
+   "src": "Google reviews",
+   "date": "Dec 30",
+   "tone": "info",
+   "title": "4.1 stars on 66 reviews",
+   "body": "Read today on Google. Ask for a review at every move in, renewal and closed work order.",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJJ8ZVfIIVkFQRCFXBxcVXclA",
+   "linkLabel": "Open 2nd & John reviews on Google"
+  },
+  {
+   "src": "Rival watch",
+   "date": "Dec 26",
+   "tone": "warn",
+   "title": "What the three closest rivals offer",
+   "body": "Metro on First: no base rent until February 2027 or one full year of free parking, on select homes; Windsor Queen Anne: no offer shown on their website; AVA Queen Anne: 1.5 months off select homes when you apply by Dec 31, on leases of 12 months or more.",
+   "action": "Ask what total monthly price and lease term they were quoted, then compare on the same terms."
+  },
+  {
+   "src": "Market Survey",
+   "date": "Dec 27",
+   "tone": "good",
+   "title": "95.0% leased, rivals average 93.1%",
+   "body": "2nd & John signed 0.2 leases a week from Nov 22 to Dec 26. Rivals averaged 0.7."
+  }
+ ],
+ "tiles": [
+  [
+   "4.1",
+   "Google rating",
+   "66 reviews, read Dec 30"
+  ],
+  [
+   "95.0%",
+   "Leased",
+   "Rivals 93.1%, Market Survey Dec 27"
+  ],
+  [
+   "$14",
+   "Application plus admin",
+   "Deposit is extra, read Dec 30"
+  ],
+  [
+   "0.2",
+   "Leases a week",
+   "Rivals 0.7, Nov 22 to Dec 26"
+  ]
+ ],
+ "rivals": {
+  "date": "Dec 27 market data",
+  "rows": [
+   [
+    "2nd & John (you)",
+    "5.0",
+    10,
+    0,
+    0
+   ],
+   [
+    "Windsor Queen Anne",
+    "4.7",
+    50,
+    0,
+    0
+   ],
+   [
+    "AVA Queen Anne",
+    "3.7",
+    109,
+    0,
+    0
+   ],
+   [
+    "Metro on First",
+    "2.8",
+    16,
+    0,
+    0
+   ]
+  ],
+  "note": "All ratings here are review site averages from the Dec 27 market data, not Google. Our Google rating is 4.1 (66)."
+ },
+ "ask": {
+  "title": "This week: ask for one review",
+  "moments": [
+   "At every move in",
+   "At every renewal",
+   "When a work order is closed"
+  ],
+  "points": [
+   "We are at 4.1 stars on 66 reviews.",
+   "Ask in person, then send the link the same day.",
+   "One a week is the target."
+  ]
+ },
+ "teamCodeHash": "23a59bb0a1e4dfa7385e46972fdeaaa943fbaaabdfaee47a53525d301d4609f2",
+ "reviewLink": "https://search.google.com/local/writereview?placeid=ChIJJ8ZVfIIVkFQRCFXBxcVXclA",
+ "trackBase": "https://moveinlocal.com/review/2nd-and-john/",
+ "shortLink": "moveinlocal.com/review/2nd-and-john",
+ "asks": {
+  "sent": 0,
+  "opened": 0,
+  "through": "Dec 29"
+ },
+ "talk": {
+  "checked": "Dec 30",
+  "checkedIso": "2026-12-30",
+  "offer": "Up to 6 weeks free, limited time, on select homes and select lease terms. Ask your manager which homes and terms qualify.",
+  "prices": [
+   [
+    "$1,810",
+    "1 bed from"
+   ],
+   [
+    "$2,640",
+    "1 bed plus den from"
+   ]
+  ],
+  "more": []
+ },
+ "followups": [],
+ "occupancy": null,
+ "snapIdeas": {
+  "month": "January",
+  "items": [
+   [
+    "Rooftop at sunset",
+    "Fire pit on, the water behind. Keep residents out of the shot.",
+    "Amenity"
+   ],
+   [
+    "Loft lounge on a gray day",
+    "Big lamp on, a book on the table.",
+    "Amenity"
+   ],
+   [
+    "Game room",
+    "Pool table mid game. Hands only is perfect.",
+    "Amenity"
+   ],
+   [
+    "Rooftop pet park",
+    "A happy pup, with the owner's OK.",
+    "Amenity"
+   ],
+   [
+    "Pet wash day",
+    "Towel, suds, a shake at the end makes the reel.",
+    "Amenity"
+   ],
+   [
+    "Seattle Center close by",
+    "The Space Needle from the street, not faces.",
+    "Local spot"
+   ],
+   [
+    "Tết in Seattle",
+    "Jan 30 and 31 at Seattle Center, free. Shoot the colors, not faces.",
+    "Event"
+   ]
+  ]
+ },
+ "compete": {
+  "checked": "Dec 26",
+  "checkedIso": "2026-12-26",
+  "items": [
+   {
+    "name": "Metro on First",
+    "where": "Steps away",
+    "special": "No base rent until February 2027 or one full year of free parking, on select homes",
+    "from": [
+     [
+      "$2,178",
+      "1 bed avg"
+     ]
+    ],
+    "fees": "Application plus admin fees come to $16 in market data. Ask about their deposit.",
+    "tip": "Steps away, with no base rent until February or a year of free parking on select homes. Compare totals on the same term, parking included, then show the rooftop.",
+    "vs": [
+     [
+      "Special",
+      "No base rent until February or a year of free parking",
+      "Up to 6 weeks free",
+      "ask"
+     ],
+     [
+      "1 bed average",
+      "$2,178",
+      "$2,246",
+      "them"
+     ],
+     [
+      "Application plus admin",
+      "$16",
+      "$14",
+      "us"
+     ],
+     [
+      "Review site rating",
+      "2.8 (16)",
+      "5.0 (10)",
+      "us"
+     ],
+     [
+      "Leases a week",
+      "0.8",
+      "0.2",
+      "them"
+     ]
+    ],
+    "basis": "Special read on their website Dec 30. Rents, fees and review site ratings: market data Dec 27, average asking rent. 2nd & John offer and prices from its website Dec 30. Our regular application plus admin fees come to $14, with no admin fee listed. A deposit is extra.",
+    "url": "https://www.metroonfirstseattle.com/",
+    "feesChecked": "Dec 27",
+    "checked": "Dec 30",
+    "checkedIso": "2026-12-30"
+   },
+   {
+    "name": "Windsor Queen Anne",
+    "where": "0.1 miles away",
+    "special": "No offer shown on their website",
+    "from": [
+     [
+      "$2,819",
+      "1 bed avg"
+     ]
+    ],
+    "fees": "Application plus admin fees come to $20 in market data. Ask about their deposit.",
+    "tip": "Their 1 bedroom average asks more than ours, and no offer shows on their website. Lead with the total price and up to 6 weeks free.",
+    "vs": [
+     [
+      "Special",
+      "No offer shown",
+      "Up to 6 weeks free",
+      "us"
+     ],
+     [
+      "1 bed average",
+      "$2,819",
+      "$2,246",
+      "us"
+     ],
+     [
+      "Application plus admin",
+      "$20",
+      "$14",
+      "us"
+     ],
+     [
+      "Review site rating",
+      "4.7 (50)",
+      "5.0 (10)",
+      "us"
+     ],
+     [
+      "Leases a week",
+      "0.2",
+      "0.2",
+      "even"
+     ]
+    ],
+    "basis": "Special read on their website Dec 30. Rents, fees and review site ratings: market data Dec 27, average asking rent. 2nd & John offer and prices from its website Dec 30. Our regular application plus admin fees come to $14, with no admin fee listed. A deposit is extra.",
+    "url": "https://www.windsorcommunities.com/properties/windsor-queen-anne/",
+    "feesChecked": "Dec 27",
+    "checked": "Dec 30",
+    "checkedIso": "2026-12-30"
+   },
+   {
+    "name": "AVA Queen Anne",
+    "where": "0.1 miles away",
+    "special": "1.5 months off select homes when you apply by Dec 31, on leases of 12 months or more",
+    "from": [
+     [
+      "$2,384",
+      "1 bed avg"
+     ]
+    ],
+    "fees": "Application plus admin fees come to $60 in market data. Ask about their deposit.",
+    "tip": "Their offer needs an application by Dec 31. Their 1 bedroom average asks a little more than ours. Compare totals on the same term, then show the rooftop pet park.",
+    "vs": [
+     [
+      "Special",
+      "1.5 months off select homes, apply by Dec 31",
+      "Up to 6 weeks free",
+      "ask"
+     ],
+     [
+      "1 bed average",
+      "$2,384",
+      "$2,246",
+      "us"
+     ],
+     [
+      "Application plus admin",
+      "$60",
+      "$14",
+      "us"
+     ],
+     [
+      "Review site rating",
+      "3.7 (109)",
+      "5.0 (10)",
+      "us"
+     ],
+     [
+      "Leases a week",
+      "1.4",
+      "0.2",
+      "them"
+     ]
+    ],
+    "basis": "Special read on their website Dec 26. Rents, fees and review site ratings: market data Dec 27, average asking rent. 2nd & John offer and prices from its website Dec 30. Our regular application plus admin fees come to $14, with no admin fee listed. A deposit is extra.",
+    "url": "https://www.avaloncommunities.com/washington/seattle-apartments/ava-queen-anne",
+    "feesChecked": "Dec 27",
+    "checked": "Dec 26",
+    "checkedIso": "2026-12-26"
+   }
+  ],
+  "us": {
+   "special": "Up to 6 weeks free, limited time, on select homes and select lease terms. Ask your manager which homes and terms qualify.",
+   "from": [
+    [
+     "$1,810",
+     "1 bed"
+    ],
+    [
+     "$2,640",
+     "1 bed plus den"
+    ]
+   ],
+   "pets": "Up to 2 pets per home, breed restrictions apply. The website lists $45 pet rent. Rooftop pet park and an indoor pet wash. Confirm the current policy with the office.",
+   "showoff": [
+    "Rooftop terrace with water and city views",
+    "Fire pit and grills on the roof",
+    "Rooftop pet park",
+    "Indoor pet wash",
+    "Game room with a pool table",
+    "Fitness center",
+    "Bike storage and repair station",
+    "Package receiving",
+    "Quartz kitchens, washer and dryer",
+    "Private deck in most homes"
+   ],
+   "specialShort": "up to 6 weeks free on select homes and terms",
+   "ends": "limited time",
+   "basis": "Rival rents are averages in the market data (Dec 27), compared with 2nd & John's average. Lease terms differ by community, so confirm the term before quoting a difference.",
+   "avg": [
+    [
+     "$2,246",
+     "1 bed avg"
+    ]
+   ]
+  },
+  "changes": []
+ },
+ "market": {
+  "rvh": [
+   "Community",
+   "1 bed average",
+   "Leases a week"
+  ],
+  "rv": [
+   [
+    "2nd & John",
+    "$2,246",
+    "0.2"
+   ],
+   [
+    "Metro on First",
+    "$2,178",
+    "0.8"
+   ],
+   [
+    "Windsor Queen Anne",
+    "$2,819",
+    "0.2"
+   ],
+   [
+    "AVA Queen Anne",
+    "$2,384",
+    "1.4"
+   ]
+  ],
+  "srh": [
+   "Source",
+   "Visits",
+   "Leads"
+  ],
+  "sr": [],
+  "pts": [
+   "Our offer: up to 6 weeks free on select homes and terms. Confirm which homes qualify with your manager.",
+   "Our regular application plus admin fees come to $14, with no admin fee listed. A deposit is extra.",
+   "Lead with the rooftop terrace with water views, the rooftop pet park and the game room."
+  ],
+  "cards": [
+   {
+    "lab": "WHERE WE STAND OUT",
+    "p": [
+     "new",
+     "New"
+    ],
+    "h": "Use these on every tour",
+    "b": "A rooftop terrace with water and city views, a fire pit and grills, a rooftop pet park, an indoor pet wash, a game room with a pool table, a fitness center and bike storage with a repair station, in Lower Queen Anne close to Seattle Center and Climate Pledge Arena.",
+    "src": "2nd & John website 12/30 · market data 12/27",
+    "cmp": {
+     "cols": [
+      "2nd & John",
+      "Metro",
+      "Windsor"
+     ],
+     "rows": [
+      [
+       "Review sites",
+       "5.0",
+       "2.8",
+       "4.7"
+      ],
+      [
+       "Application plus admin",
+       "$14",
+       "$16",
+       "$20"
+      ],
+      [
+       "1 bed average",
+       "$2,246",
+       "$2,178",
+       "$2,819"
+      ]
+     ]
+    },
+    "chips": [
+     "Rooftop terrace",
+     "Water views",
+     "Fire pit",
+     "Pet park",
+     "Pet wash",
+     "Game room",
+     "Bike storage",
+     "Private decks"
+    ]
+   },
+   {
+    "lab": "SPECIALS WATCH",
+    "c": "warn",
+    "p": [
+     "m",
+     "Measured"
+    ],
+    "h": "Our offer: up to 6 weeks free on select homes and terms",
+    "b": "Compare the total someone would pay on the same lease term, not only the weeks free.",
+    "src": "2nd & John website 12/30 · rival websites 12/26 to 12/30",
+    "list": [
+     [
+      "2nd & John",
+      "Up to 6 weeks free, limited time, on select homes and select lease terms.",
+      "me"
+     ],
+     [
+      "Metro on First",
+      "No base rent until February 2027 or one full year of free parking, on select homes",
+      ""
+     ],
+     [
+      "Windsor Queen Anne",
+      "No offer shown on their website",
+      ""
+     ],
+     [
+      "AVA Queen Anne",
+      "1.5 months off select homes when you apply by Dec 31, on leases of 12 months or more",
+      ""
+     ]
+    ]
+   },
+   {
+    "lab": "WHO IS TAKING THE RENTERS",
+    "p": [
+     "m",
+     "Measured"
+    ],
+    "h": "We count 0.2 leases a week, rivals average 0.7",
+    "t": "rivals",
+    "src": "Market Survey · leases 11/22 to 12/26 · rents market data 12/27",
+    "more": "Signing the most: AVA Queen Anne (1.4 a week), Walton Lofts (1.4 a week), Alexan 100 (1.2 a week), Artix (1.2 a week). 2nd & John is 95.0% leased against a 93.1% rival average. With 80 homes, a lower lease count is expected."
+   },
+   {
+    "lab": "GOOGLE REVIEWS",
+    "p": [
+     "m",
+     "Measured"
+    ],
+    "h": "4.1 stars on 66 reviews",
+    "b": "With 80 homes, every new review counts.",
+    "src": "Google Dec 30",
+    "stats": [
+     [
+      "4.1",
+      "Our Google rating"
+     ],
+     [
+      "66",
+      "Our Google reviews"
+     ],
+     [
+      "80",
+      "Homes here"
+     ]
+    ],
+    "note": "Every review we ask for grows our Google count. Ask at every move in, renewal and closed work order."
+   }
+  ],
+  "ex": [
+   {
+    "k": "edge",
+    "q": "Where do we stand out against rivals?",
+    "a": "From the 2nd & John website: a rooftop terrace with water and city views, a fire pit and grills, a rooftop pet park, an indoor pet wash, a game room with a pool table, a fitness center and bike storage with a repair station, in Lower Queen Anne close to Seattle Center and Climate Pledge Arena.",
+    "s": "2nd & John website 12/30"
+   },
+   {
+    "k": "ops",
+    "q": "Who showed the tour? Pending service requests?",
+    "a": "Tour agents and service requests live in your property management system, which is not connected to this app. Tours you log in Tour mode are on your desk list.",
+    "s": "LocalLift Live"
+   },
+   {
+    "k": "why",
+    "q": "Why are tours not signing?",
+    "a": "We cannot see each person’s reason, but here is what they see when they compare you:<ul><li>Metro on First: no base rent until February 2027 or one full year of free parking, on select homes.</li><li>AVA Queen Anne: 1.5 months off select homes when you apply by Dec 31, on leases of 12 months or more.</li></ul>What wins them back: the rooftop terrace with water views, the rooftop pet park and the game room, plus up to 6 weeks free on select homes and terms.",
+    "s": "Rival websites 12/26 to 12/30"
+   },
+   {
+    "k": "specials",
+    "q": "What specials are rivals running?",
+    "a": "Metro on First: no base rent until February 2027 or one full year of free parking, on select homes; Windsor Queen Anne: no offer shown on their website; AVA Queen Anne: 1.5 months off select homes when you apply by Dec 31, on leases of 12 months or more. Ours: up to 6 weeks free on select homes and terms.",
+    "s": "Rival websites 12/26 to 12/30 · 2nd & John website 12/30"
+   },
+   {
+    "k": "rivals",
+    "q": "Who is taking our renters?",
+    "a": "The rivals signing the most: AVA Queen Anne (1.4 a week), Walton Lofts (1.4 a week), Alexan 100 (1.2 a week), Artix (1.2 a week). 2nd & John signed 0.2 a week and is 95.0% leased.",
+    "s": "Market Survey · leases 11/22 to 12/26"
+   },
+   {
+    "k": "price",
+    "q": "Are we priced right?",
+    "a": "Our average asking rents: 1 bedroom $2,246.",
+    "s": "Market Survey 12/27"
+   },
+   {
+    "k": "reviews",
+    "q": "How are our reviews?",
+    "a": "4.1 stars from 66 Google reviews. With 80 homes, every new review counts.",
+    "s": "Google · read Dec 30"
+   },
+   {
+    "k": "ai",
+    "q": "Is AI sending renters our way?",
+    "a": "AI answer tracking for 2nd & John is not in the app yet.",
+    "s": "LocalLift Live"
+   }
+  ],
+  "line": "Nearby offers: Metro on First (no base rent until February 2027 or one full year of free parking, on select homes); Windsor Queen Anne (no offer shown on their website); AVA Queen Anne (1.5 months off select homes when you apply by Dec 31, on leases of 12 months or more).",
+  "briefSrc": "Market data 12/27 · 2nd & John website 12/30 · Google Dec 30",
+  "checked": "Dec 30",
+  "checkedIso": "2026-12-30"
+ },
+ "uploadUrl": "https://www.dropbox.com/request/f39m0ehc2ydbd9ex3tnu",
+ "dbxFolder": "2nd and John",
+ "reminders": [
+  {
+   "where": "events",
+   "emoji": "🏮",
+   "fx": "spark",
+   "title": "Tết in Seattle, Jan 30 and 31",
+   "body": "Free Lunar New Year festival at Seattle Center, close by. Mention it on tours.",
+   "iso": "2027-01-30",
+   "until": "2027-01-31",
+   "cta": "See the event page ›",
+   "url": "https://seattlecenter.com/events/featured-events/festal/tet-in-seattle"
+  }
+ ],
+ "shots": [
+  {
+   "img": "terrace",
+   "title": "Rooftop terrace at sunset",
+   "tag": "Amenity",
+   "tip": "Fire pit in front, the water behind.",
+   "wide": true
+  },
+  {
+   "img": "loft",
+   "title": "Loft lounge",
+   "tag": "Cozy",
+   "tip": "Big lamp on, shoot from the stairs."
+  },
+  {
+   "img": "gameroom",
+   "title": "Game room",
+   "tag": "Amenity",
+   "tip": "Word wall and pool table in one frame."
+  },
+  {
+   "img": "gym",
+   "title": "Fitness center",
+   "tag": "Amenity",
+   "tip": "Early, before it gets busy."
+  },
+  {
+   "img": "living",
+   "title": "Living room with water view",
+   "tag": "Home",
+   "tip": "Open the blinds and expose for the window."
+  },
+  {
+   "img": "kitchen",
+   "title": "Kitchen details",
+   "tag": "Home",
+   "tip": "Close ups sell: quartz, the brick red wall."
+  },
+  {
+   "img": "bedroom",
+   "title": "Bedroom, morning light",
+   "tag": "Home",
+   "tip": "Bed made, windows in frame."
+  }
+ ],
+ "team": {
+  "month": "December",
+  "updated": "Dec 30",
+  "rows": [],
+  "total": 0,
+  "shoutouts": []
+ }
+}

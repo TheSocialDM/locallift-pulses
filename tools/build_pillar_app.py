@@ -112,7 +112,7 @@ KIT_ES=r"""const KIT=[
 # EV rows: [date label, title, place, 0, END key (month+1)*40+day, Jan to Sep +12, official url]
 CFG={
  'cuvee':dict(name='Cuvee',full='Cuvee',folder='cuvee-c6v2',salt='cuvee',pre='llcv',v='c1',app='cuvee',
-   phone=('(833) 897-3859','+18338973859','8338973859'),city='Glendale, AZ',city2='Glendale',
+   phone=('(602) 807-4882','+16028074882','6028074882'),city='Glendale, AZ',city2='Glendale',
    kit=KIT_CUVEE,r1=('Broadstone Westgate','1 bed average'),r2=('Glen 91','1 bed average'),
    syn='|broadstone|westgate|glen 91|glen|prose|desert river|',
    ev="""const EV=[['Nov 27 and 28','Glendale Glitters kickoff weekend','Murphy Park, Historic Downtown Glendale, 5 to 10 pm, free',0,468,'https://www.glendaleaz.gov/Explore/Special-Events/Glendale-Glitters'],['Nov 27 to Jan 1','Glendale Glitters holiday lights','Murphy Park, Historic Downtown Glendale, nightly 5 to 10 pm, free',0,521,'https://www.glendaleaz.gov/Explore/Special-Events/Glendale-Glitters']];""",
@@ -126,6 +126,14 @@ CFG={
    cm={'#c8241d':'#2b5f87','#9a1b16':'#1d4361','#a81f19':'#245273','#7a1712':'#132f45','#f2a49f':'#9cc3e0','#fbe9e7':'#e8f1f8','#fbefed':'#eef5fa'},
    rgba='rgba(43,95,135,',dark='#8cc4ef'),
 }
+# communities added since Dec 30 2026 live in tools/pillar_props.py
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import pillar_props
+CK=['#c8241d','#9a1b16','#a81f19','#7a1712','#f2a49f','#fbe9e7','#fbefed']
+for _k,_p in pillar_props.PROPS.items():
+    CFG[_k]=dict(name=_p['short'],full=_p['full'],folder=_p['folder'],salt=_p['salt'],pre=_p['pre'],v=_p['v'],app=_p['app'],phone=_p['phone'],city=_p['city'],city2=_p['city2'],
+        kit=pillar_props.kit(_p),r1=_p.get('r1') or (_p['rivals'][0],'1 bed average'),r2=_p.get('r2') or (_p['rivals'][1],'1 bed average'),syn=_p['syn'],ev='const EV=['+','.join(_p['ev'])+'];',
+        cm=dict(zip(CK,_p['col'])),rgba=_p['rgba'],dark=_p['dark'],site=_p['site'],tz=_p['tz'])
 C=CFG[KEY]
 APPV=sys.argv[2] if len(sys.argv)>2 else '2026-11-25'+C['v'][0]+'1'
 t=open(os.path.join(R,'live/huxley-h7k2/v3/index.html')).read()
@@ -148,7 +156,7 @@ sub("|broadstone|the core|core scottsdale|residences kierland|kierland|",C['syn'
 t=t.replace("(480) 771-8082",C['phone'][0]).replace('+14807718082',C['phone'][1]).replace('4807718082',C['phone'][2])
 # keys, paths, names
 t=t.replace('?v=h1','?v='+C['v'])
-t=re.sub(r"(['\"`])llhx-",r"\1"+C['pre']+"-",t)
+t=re.sub(r"(['\"`])llhx-",r"\1"+C['pre']+"-",t).replace("['llhx',","['"+C['pre']+"',")
 t=t.replace("sha('huxley:","sha('"+C['salt']+":")
 t=t.replace('huxley-h7k2',C['folder']).replace('LocalLift-Live-Huxley-flyer','LocalLift-Live-'+C['name'].replace(' ','-')+'-flyer')
 t=t.replace('review/huxley','review/'+KEY).replace('meet/huxley/','meet/'+KEY+'/').replace('team/huxley/','team/'+KEY+'/').replace('live_huxley','live_'+C['app'])
@@ -158,10 +166,14 @@ t=t.replace('Huxley Scottsdale',C['full']).replace('Scottsdale, AZ',C['city'])
 t=t.replace('Huxley',C['name'])
 t=re.sub(r"'huxley'","'"+KEY+"'",t)
 t=re.sub(r"([:=]\s*)huxley\b",r"\g<1>"+KEY,t)
-t=t.replace('<<SITE>>',{'cuvee':'livecuvee.com','elevation-santan':'elevationsantan.com'}[KEY])
+t=t.replace('<<SITE>>',C.get('site') or {'cuvee':'livecuvee.com','elevation-santan':'elevationsantan.com'}[KEY])
+t=t.replace('America/Phoenix',C.get('tz','America/Phoenix'))
 # colors
 t=re.sub(r'#[0-9a-fA-F]{6}\b',lambda m:C['cm'].get(m.group(0).lower(),m.group(0)),t)
-t=t.replace('rgba(200,36,29,',C['rgba']).replace('#ff7a6e',C['dark'])
+t=t.replace('rgba(200,36,29,',C['rgba']).replace(re.sub(r'\s','','rgba(200,36,29,'),C['rgba']).replace('#ff7a6e',C['dark'])
+if KEY in pillar_props.PROPS:   # warm blush left in shadows and glows
+    _h=lambda c:','.join(str(int(c[i:i+2],16)) for i in (1,3,5))
+    for a_,b_ in {'189,141,134':C['cm']['#f2a49f'],'142,86,77':C['cm']['#c8241d'],'91,55,49':C['cm']['#9a1b16']}.items(): t=t.replace('rgba('+a_+',','rgba('+_h(b_)+',')
 # sweep: muted warm browns left from the FORE builds (tiles, Tour button, kit icons) move to the property hue.
 # Saturated reds stay: they mean warning or "they win" everywhere in the app.
 import colorsys
@@ -172,13 +184,19 @@ def sweep(m):
     r,g,b=colorsys.hls_to_rgb(PH,l,min(s*1.1,0.55));return '#%02x%02x%02x'%(round(r*255),round(g*255),round(b*255))
 t=re.sub(r'#[0-9a-fA-F]{6}\b',sweep,t)
 # ---- Editor fixes Nov 25 (gate FAIL, then fixed)
-t,n=re.subn(r'<section class="w"><div class="wt"><b>🖨️ Print and place</b>.*?</section>','',t,count=1,flags=re.S)
-if not os.path.isdir(os.path.join(R,'live',C['folder'],'print')): assert n==1,'print section'
+if not os.path.isdir(os.path.join(R,'live',C['folder'],'print')):   # tools/pillar_print.py makes the kit
+    t,n=re.subn(r'<section class="w"><div class="wt"><b>🖨️ Print and place</b>.*?</section>','',t,count=1,flags=re.S);assert n==1,'print section'
 sub("n.textContent=\"Prices come from each community's own website and can change daily. Lowest listed base rent; confirm lease terms before quoting.\"","n.textContent=\"Rival rents are average asking rents in the market data. Confirm lease terms before quoting.\"",1)
 sub('<b>Google reviews</b><span>${esc(D.rivals.date)}</span>','<b>Review site ratings</b><span>${esc(D.rivals.date)}</span>',1)
-sub('.o1,span.o1,.akl,.mctap,.lt .prt{','.o1,span.o1,.akl,.mctap{',1)
+t=t.replace('.o1,span.o1,.akl,.mctap,.lt .prt{','.o1,span.o1,.akl,.mctap{',1)
 t=t.replace('</body>','<style>@media (max-width:360px){.akx span.h{white-space:normal!important;hyphens:manual;overflow-wrap:break-word}}</style></body>',1)
 sub('.mcflip{background:#1c1c1e}','.mcflip{background:#1c1c1e;color:'+C['cm']['#f2a49f']+';border-color:'+C['cm']['#f2a49f']+'}',1)
+if KEY in pillar_props.PROPS:   # personal links only: the computer link carries the person's own code, never the team link
+    p_=C['pre']
+    sub("if((acc.staff||[]).indexOf(h)>-1){try{localStorage.setItem(K,h);","if((acc.staff||[]).indexOf(h)>-1){try{localStorage.setItem(K,h);localStorage.setItem('"+p_+"-pc',PQ);",1)
+    sub("{try{localStorage.setItem(K,h);localStorage.setItem('"+p_+"-me',n)}","{try{localStorage.setItem(K,h);localStorage.setItem('"+p_+"-me',n);if(h===hp)localStorage.setItem('"+p_+"-pc',c.toLowerCase())}",1)
+    t,n=re.subn(r"const deskLink=\(\)=>\{.*?\n",lambda m:"const deskLink=()=>{let n='',c='';try{n=localStorage.getItem('"+p_+"-me')||'';c=localStorage.getItem('"+p_+"-pc')||''}catch(e){};return 'https://live.thesocialdm.com/"+KEY+"'+(c?'?p='+c+(n?'&n='+encodeURIComponent(n):''):'')};\n",t,count=1);assert n==1
+    sub("WIPE=[","WIPE=['"+p_+"-pc',",1)
 os.makedirs(os.path.join(R,'live',C['folder'],'v3'),exist_ok=True)
 open(os.path.join(R,'live',C['folder'],'v3','index.html'),'w').write(t)
 open(os.path.join(R,'live',C['folder'],'v3','version.txt'),'w').write(APPV+'\n')

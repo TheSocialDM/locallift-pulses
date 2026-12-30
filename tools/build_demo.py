@@ -7,7 +7,9 @@ app=pathlib.Path(sys.argv[1]); s=(app/'v3/index.html').read_text()
 PRE=re.search(r"const K='([a-z]+)-team'",s).group(1)   # ll (Montage) or llsw (Stillwater)
 DPRE={'ll':'lldemo'}.get(PRE,PRE+'demo')   # separate demo storage per property
 HINTBG='rgba(28,20,14,.92)' if PRE=='ll' else 'rgba(10,29,34,.92)'
-HINTBG={'coya-3zep':'rgba(46,29,30,.92)','fora-50r1':'rgba(31,31,32,.92)','huxley-h7k2':'rgba(28,28,30,.92)','cuvee-c6v2':'rgba(70,18,31,.92)','elevation-santan-e3t8':'rgba(19,47,69,.92)'}.get(app.name,HINTBG)   # property tint for the swipe hint
+HINTBG={'coya-3zep':'rgba(46,29,30,.92)','fora-50r1':'rgba(31,31,32,.92)','huxley-h7k2':'rgba(28,28,30,.92)','cuvee-c6v2':'rgba(70,18,31,.92)','elevation-santan-e3t8':'rgba(19,47,69,.92)'}.get(app.name,HINTBG)
+sys.path.insert(0,str(pathlib.Path(__file__).resolve().parent));import pillar_props
+HINTBG=next((p['hint'] for p in pillar_props.PROPS.values() if p['folder']==app.name),HINTBG)   # property tint for the swipe hint
 def must(old,new,count=1):
     global s
     assert old in s, 'missing: '+old[:70]; s=s.replace(old,new,count)
@@ -58,5 +60,5 @@ s=s.replace("fetch('version.txt?t='","fetch('no-version.txt?t='")
 s=re.sub(r"const (SNAPHOOK|VIDHOOK)='[^']*';",r"const \1='';",s)
 assert 'hook.us2.make.com' not in s and 'fetch(SNAPHOOK' not in s and 'fetch(VIDHOOK' not in s
 assert 'api/r/' not in s, 'demo must never send through the relay'
-(app/'demo/index.html').write_text(s)
+(app/'demo').mkdir(exist_ok=True);(app/'demo/index.html').write_text(s)
 print('demo built', len(s))

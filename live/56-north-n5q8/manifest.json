@@ -1,0 +1,1 @@
+{"name": "LocalLift Live · 56 North", "short_name": "56 North Live", "start_url": "./v3/", "scope": "./", "display": "standalone", "background_color": "#f6f5f3", "theme_color": "#1c1c1e", "icons": [{"src": "icon-192.png?v=n1", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png?v=n1", "sizes": "512x512", "type": "image/png"}]}

@@ -1,0 +1,780 @@
+{
+ "property": "Circa on Central",
+ "city": "Phoenix, Arizona",
+ "updated": "2026-12-30T12:00:00-07:00",
+ "updatedLabel": "Dec 30, 12:00 pm Phoenix time",
+ "rv": {
+  "rating": "4.5",
+  "count": "131",
+  "vs": "Rival scores come from review sites, not Google. Every ask grows our Google count."
+ },
+ "feed": [
+  {
+   "src": "Circa on Central website",
+   "date": "Dec 30",
+   "tone": "info",
+   "title": "Our offer: 10 to 11 weeks free, a $99 admin fee and no application fee on 12 to 13 month leases",
+   "body": "circacentralavenue.com shows this today. 1 bedroom homes from $1,410. 2 bedroom homes from $2,246. Studio homes from $1,274.",
+   "action": "Ask the move in date and lease term first, then confirm which homes qualify with your manager."
+  },
+  {
+   "src": "Google reviews",
+   "date": "Dec 30",
+   "tone": "info",
+   "title": "4.5 stars on 131 reviews",
+   "body": "One reply is worth another look: a 1 star review updated Dec 3 has a reply from Dec 8 that opens by thanking them for a 5 star review.",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJ26bsc80TK4cRHKVZMLbxeBM",
+   "linkLabel": "Open Circa on Central reviews on Google",
+   "action": "Ask your manager to update that reply today."
+  },
+  {
+   "src": "Rival watch",
+   "date": "Dec 26",
+   "tone": "warn",
+   "title": "What the three closest rivals offer",
+   "body": "Portrait at Hance Park: up to 8 weeks free on select homes, plus a look and lease special; Arts District Apartments: up to 12 weeks free on select homes, admin fee waived when you look and lease in 48 hours; Lydian: up to 10 weeks free on select homes, plus a look and lease special.",
+   "action": "Ask what total monthly price and lease term they were quoted, then compare on the same terms."
+  },
+  {
+   "src": "Market Survey",
+   "date": "Dec 27",
+   "tone": "warn",
+   "title": "92.5% leased, rivals average 95.3%",
+   "body": "Circa on Central signed 2.6 leases a week from Nov 22 to Dec 26. Rivals averaged 1.8."
+  },
+  {
+   "src": "Google listing",
+   "date": "Dec 26",
+   "tone": "info",
+   "title": "665 website clicks from Google",
+   "body": "From Nov 29 to Dec 26 the Google listing drove 665 website clicks, 377 direction requests and 70 call taps."
+  }
+ ],
+ "tiles": [
+  [
+   "4.5",
+   "Google rating",
+   "131 reviews, read Dec 30"
+  ],
+  [
+   "92.5%",
+   "Leased",
+   "Rivals 95.3%, Market Survey Dec 27"
+  ],
+  [
+   "$290",
+   "Application plus admin",
+   "Before today’s offer. Deposit is extra, read Dec 30"
+  ],
+  [
+   "665",
+   "Website clicks from Google",
+   "Nov 29 to Dec 26"
+  ]
+ ],
+ "rivals": {
+  "date": "Dec 27 market data",
+  "rows": [
+   [
+    "Circa on Central (you)",
+    "4.6",
+    37,
+    0,
+    0
+   ],
+   [
+    "Lydian",
+    "3.9",
+    122,
+    0,
+    0
+   ],
+   [
+    "Arts District Apartments",
+    "3.5",
+    72,
+    0,
+    0
+   ],
+   [
+    "Portrait at Hance Park",
+    "3.4",
+    121,
+    0,
+    0
+   ]
+  ],
+  "note": "All ratings here are review site averages from the Dec 27 market data, not Google. Our Google rating is 4.5 (131)."
+ },
+ "ask": {
+  "title": "This week: ask for one review",
+  "moments": [
+   "At every move in",
+   "At every renewal",
+   "When a work order is closed"
+  ],
+  "points": [
+   "We are at 4.5 stars on 131 reviews.",
+   "Ask in person, then send the link the same day.",
+   "One a week is the target."
+  ]
+ },
+ "teamCodeHash": "639abd3b54e0ea621e5aca8c8926aeac2db6471f3a96e9673f01b63bfeb56fec",
+ "reviewLink": "https://search.google.com/local/writereview?placeid=ChIJ26bsc80TK4cRHKVZMLbxeBM",
+ "trackBase": "https://moveinlocal.com/review/circa/",
+ "shortLink": "moveinlocal.com/review/circa",
+ "asks": {
+  "sent": 0,
+  "opened": 0,
+  "through": "Dec 29"
+ },
+ "talk": {
+  "checked": "Dec 30",
+  "checkedIso": "2026-12-30",
+  "offer": "10 to 11 weeks free, a reduced $99 admin fee and a waived application fee, limited time on 12 to 13 month leases. Ask your manager which homes qualify.",
+  "prices": [
+   [
+    "$1,410",
+    "1 bed from"
+   ],
+   [
+    "$2,246",
+    "2 bed from"
+   ],
+   [
+    "$1,274",
+    "Studio from"
+   ]
+  ],
+  "more": []
+ },
+ "followups": [
+  {
+   "title": "Update one Google reply",
+   "due": "This week",
+   "body": "A 1 star review updated Dec 3 has a reply that thanks them for a 5 star review. Ask your manager to update it.",
+   "iso": "2026-12-30",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJ26bsc80TK4cRHKVZMLbxeBM"
+  }
+ ],
+ "occupancy": null,
+ "snapIdeas": {
+  "month": "January",
+  "items": [
+   [
+    "Rooftop pool, golden hour",
+    "Skyline behind the water. Keep residents out of the frame.",
+    "Amenity"
+   ],
+   [
+    "Fire pit night",
+    "Fire on, city lights behind. A slow pan for a reel.",
+    "Amenity"
+   ],
+   [
+    "Cycle loft",
+    "A bike on the stand, tools in frame.",
+    "Amenity"
+   ],
+   [
+    "Coffee bar morning",
+    "A cup, early light. Hands only.",
+    "Amenity"
+   ],
+   [
+    "Light rail out front",
+    "A train passing the building at dusk.",
+    "Local spot"
+   ],
+   [
+    "First Friday on Roosevelt Row",
+    "Feb 5, 6 to 10 pm. Shoot the art and lights, not faces.",
+    "Event"
+   ],
+   [
+    "All-Star weekend downtown",
+    "Feb 19 to 21. Shoot the banners and lights, not faces.",
+    "Event"
+   ]
+  ]
+ },
+ "compete": {
+  "checked": "Dec 26",
+  "checkedIso": "2026-12-26",
+  "items": [
+   {
+    "name": "Portrait at Hance Park",
+    "where": "0.1 miles away",
+    "special": "Up to 8 weeks free on select homes, plus a look and lease special",
+    "from": [
+     [
+      "$1,323",
+      "studio avg"
+     ],
+     [
+      "$1,599",
+      "1 bed avg"
+     ],
+     [
+      "$2,291",
+      "2 bed avg"
+     ]
+    ],
+    "fees": "Application plus admin fees come to $309 in market data. Ask about their deposit.",
+    "tip": "Their studio and 1 bedroom averages ask a little more than ours. We offer 10 to 11 weeks free against up to 8. Lead with the total price and the rooftop pool.",
+    "vs": [
+     [
+      "Special",
+      "Up to 8 weeks free on select homes",
+      "10 to 11 weeks free",
+      "us"
+     ],
+     [
+      "Studio average",
+      "$1,323",
+      "$1,283",
+      "us"
+     ],
+     [
+      "1 bed average",
+      "$1,599",
+      "$1,561",
+      "us"
+     ],
+     [
+      "2 bed average",
+      "$2,291",
+      "$2,463",
+      "them"
+     ],
+     [
+      "Application plus admin",
+      "$309",
+      "$290",
+      "us"
+     ],
+     [
+      "Review site rating",
+      "3.4 (121)",
+      "4.6 (37)",
+      "us"
+     ],
+     [
+      "Leases a week",
+      "2.0",
+      "2.6",
+      "us"
+     ]
+    ],
+    "basis": "Special read on their website Dec 26. Rents, fees and review site ratings: market data Dec 27, average asking rent. Circa on Central offer and prices from its website Dec 30. Our regular application plus admin fees come to $290 ($65 plus $225). A deposit is extra. Today’s website offer lowers admin to $99 and waives the application fee on 12 to 13 month leases.",
+    "url": "https://www.portraitathancepark.com/",
+    "feesChecked": "Dec 27",
+    "checked": "Dec 26",
+    "checkedIso": "2026-12-26"
+   },
+   {
+    "name": "Arts District Apartments",
+    "where": "0.2 miles away",
+    "special": "Up to 12 weeks free on select homes, admin fee waived when you look and lease in 48 hours",
+    "from": [
+     [
+      "$1,380",
+      "studio avg"
+     ],
+     [
+      "$1,472",
+      "1 bed avg"
+     ],
+     [
+      "$1,936",
+      "2 bed avg"
+     ]
+    ],
+    "fees": "Application plus admin fees come to $200 in market data. Ask about their deposit.",
+    "tip": "Up to 12 weeks free and an admin fee waived on a 48 hour look and lease. Compare totals on the same term, mention our $99 admin fee and no application fee, then show the rooftop.",
+    "vs": [
+     [
+      "Special",
+      "Up to 12 weeks free, admin waived in 48 hours",
+      "10 to 11 weeks free",
+      "ask"
+     ],
+     [
+      "Studio average",
+      "$1,380",
+      "$1,283",
+      "us"
+     ],
+     [
+      "1 bed average",
+      "$1,472",
+      "$1,561",
+      "them"
+     ],
+     [
+      "2 bed average",
+      "$1,936",
+      "$2,463",
+      "them"
+     ],
+     [
+      "Application plus admin",
+      "$200",
+      "$290",
+      "them"
+     ],
+     [
+      "Review site rating",
+      "3.5 (72)",
+      "4.6 (37)",
+      "us"
+     ],
+     [
+      "Leases a week",
+      "2.8",
+      "2.6",
+      "them"
+     ]
+    ],
+    "basis": "Special read on their website Dec 30. Rents, fees and review site ratings: market data Dec 27, average asking rent. Circa on Central offer and prices from its website Dec 30. Our regular application plus admin fees come to $290 ($65 plus $225). A deposit is extra. Today’s website offer lowers admin to $99 and waives the application fee on 12 to 13 month leases.",
+    "url": "https://artsdistrictliving.com/",
+    "feesChecked": "Dec 27",
+    "checked": "Dec 30",
+    "checkedIso": "2026-12-30"
+   },
+   {
+    "name": "Lydian",
+    "where": "0.2 miles away",
+    "special": "Up to 10 weeks free on select homes, plus a look and lease special",
+    "from": [
+     [
+      "$1,255",
+      "studio avg"
+     ],
+     [
+      "$1,567",
+      "1 bed avg"
+     ],
+     [
+      "$2,281",
+      "2 bed avg"
+     ]
+    ],
+    "fees": "Application plus admin fees come to $251 in market data. Ask about their deposit.",
+    "tip": "The fastest of the three nearby. Their studio and 1 bedroom averages sit close to ours, and their 2 bedrooms ask less. Compare totals on the same term, then show the rooftop pool and the cycle loft.",
+    "vs": [
+     [
+      "Special",
+      "Up to 10 weeks free on select homes",
+      "10 to 11 weeks free",
+      "ask"
+     ],
+     [
+      "Studio average",
+      "$1,255",
+      "$1,283",
+      "them"
+     ],
+     [
+      "1 bed average",
+      "$1,567",
+      "$1,561",
+      "us"
+     ],
+     [
+      "2 bed average",
+      "$2,281",
+      "$2,463",
+      "them"
+     ],
+     [
+      "Application plus admin",
+      "$251",
+      "$290",
+      "them"
+     ],
+     [
+      "Review site rating",
+      "3.9 (122)",
+      "4.6 (37)",
+      "us"
+     ],
+     [
+      "Leases a week",
+      "3.8",
+      "2.6",
+      "them"
+     ]
+    ],
+    "basis": "Special read on their website Dec 26. Rents, fees and review site ratings: market data Dec 27, average asking rent. Circa on Central offer and prices from its website Dec 30. Our regular application plus admin fees come to $290 ($65 plus $225). A deposit is extra. Today’s website offer lowers admin to $99 and waives the application fee on 12 to 13 month leases.",
+    "url": "https://www.liveatlydian.com/",
+    "feesChecked": "Dec 27",
+    "checked": "Dec 26",
+    "checkedIso": "2026-12-26"
+   }
+  ],
+  "us": {
+   "special": "10 to 11 weeks free, a reduced $99 admin fee and a waived application fee, limited time on 12 to 13 month leases. Ask your manager which homes qualify.",
+   "from": [
+    [
+     "$1,410",
+     "1 bed"
+    ],
+    [
+     "$2,246",
+     "2 bed"
+    ],
+    [
+     "$1,274",
+     "Studio"
+    ]
+   ],
+   "pets": "Up to 2 pets per home, breed restrictions apply. We have a dog park. Get current pet fees from the office.",
+   "showoff": [
+    "Rooftop pool with skyline views",
+    "Rooftop gaming area and fire pits",
+    "Fitness center with on demand classes",
+    "Cycle loft with a bike repair shop",
+    "Juice and coffee bar",
+    "Outdoor kitchen",
+    "Business center and conference room",
+    "Dog park",
+    "Gated garage with EV charging",
+    "Package lockers, keyless entry"
+   ],
+   "specialShort": "10 to 11 weeks free, a $99 admin fee and no application fee on 12 to 13 month leases",
+   "ends": "limited time",
+   "basis": "Rival rents are averages in the market data (Dec 27), compared with Circa on Central's average. Lease terms differ by community, so confirm the term before quoting a difference.",
+   "avg": [
+    [
+     "$1,283",
+     "studio avg"
+    ],
+    [
+     "$1,561",
+     "1 bed avg"
+    ],
+    [
+     "$2,463",
+     "2 bed avg"
+    ]
+   ]
+  },
+  "changes": []
+ },
+ "market": {
+  "rvh": [
+   "Community",
+   "1 bed average",
+   "2 bed average"
+  ],
+  "rv": [
+   [
+    "Circa on Central",
+    "$1,561",
+    "$2,463"
+   ],
+   [
+    "Portrait at Hance Park",
+    "$1,599",
+    "$2,291"
+   ],
+   [
+    "Arts District Apartments",
+    "$1,472",
+    "$1,936"
+   ],
+   [
+    "Lydian",
+    "$1,567",
+    "$2,281"
+   ]
+  ],
+  "srh": [
+   "Source",
+   "Visits",
+   "Leads"
+  ],
+  "sr": [],
+  "pts": [
+   "Our offer: 10 to 11 weeks free, a $99 admin fee and no application fee on 12 to 13 month leases. Confirm which homes qualify with your manager.",
+   "Our regular application plus admin fees come to $290 ($65 plus $225). A deposit is extra. Today’s offer lowers admin to $99 and waives the application fee.",
+   "Lead with the rooftop pool with skyline views, the fire pits, the cycle loft and the light rail."
+  ],
+  "cards": [
+   {
+    "lab": "WHERE WE STAND OUT",
+    "p": [
+     "new",
+     "New"
+    ],
+    "h": "Use these on every tour",
+    "b": "A rooftop pool with skyline views, a rooftop gaming area, fire pits and an outdoor kitchen, a fitness center with on demand classes, a cycle loft with a bike repair shop, a juice and coffee bar, a dog park, a business center and a gated garage with EV charging, on the Valley Metro light rail line.",
+    "src": "Circa on Central website 12/30 · market data 12/27",
+    "cmp": {
+     "cols": [
+      "Circa",
+      "Portrait",
+      "Arts District"
+     ],
+     "rows": [
+      [
+       "Review sites",
+       "4.6",
+       "3.4",
+       "3.5"
+      ],
+      [
+       "Application plus admin",
+       "$290",
+       "$309",
+       "$200"
+      ],
+      [
+       "1 bed average",
+       "$1,561",
+       "$1,599",
+       "$1,472"
+      ]
+     ]
+    },
+    "chips": [
+     "Rooftop pool",
+     "Skyline views",
+     "Fire pits",
+     "Cycle loft",
+     "Coffee bar",
+     "Dog park",
+     "EV charging",
+     "Light rail"
+    ]
+   },
+   {
+    "lab": "SPECIALS WATCH",
+    "c": "warn",
+    "p": [
+     "m",
+     "Measured"
+    ],
+    "h": "Our offer: 10 to 11 weeks free, a $99 admin fee and no application fee on 12 to 13 month leases",
+    "b": "Compare the total someone would pay on the same lease term, not only the weeks free.",
+    "src": "Circa on Central website 12/30 · rival websites 12/26 to 12/30",
+    "list": [
+     [
+      "Circa on Central",
+      "10 to 11 weeks free, a reduced $99 admin fee and a waived application fee, limited time on 12 to 13 month leases.",
+      "me"
+     ],
+     [
+      "Portrait at Hance Park",
+      "Up to 8 weeks free on select homes, plus a look and lease special",
+      ""
+     ],
+     [
+      "Arts District Apartments",
+      "Up to 12 weeks free on select homes, admin fee waived when you look and lease in 48 hours",
+      ""
+     ],
+     [
+      "Lydian",
+      "Up to 10 weeks free on select homes, plus a look and lease special",
+      ""
+     ]
+    ]
+   },
+   {
+    "lab": "WHO IS TAKING THE RENTERS",
+    "p": [
+     "m",
+     "Measured"
+    ],
+    "h": "We count 2.6 leases a week, rivals average 1.8",
+    "t": "rivals",
+    "src": "Market Survey · leases 11/22 to 12/26 · rents market data 12/27",
+    "more": "Signing the most: Lydian (3.8 a week), Seven Oaks (3.6 a week), Roosevelt Row (3.2 a week), Arts District Apartments (2.8 a week). Circa on Central is 92.5% leased against a 95.3% rival average."
+   },
+   {
+    "lab": "GOOGLE REVIEWS",
+    "p": [
+     "m",
+     "Measured"
+    ],
+    "h": "4.5 stars on 131 reviews",
+    "b": "One older reply needs a fix, see the note on Today.",
+    "src": "Google Dec 30",
+    "stats": [
+     [
+      "4.5",
+      "Our Google rating"
+     ],
+     [
+      "131",
+      "Our Google reviews"
+     ],
+     [
+      "1",
+      "Reply to update"
+     ]
+    ],
+    "note": "Every review we ask for grows our Google count. Ask at every move in, renewal and closed work order."
+   },
+   {
+    "lab": "GOOGLE LISTING LEADS",
+    "p": [
+     "m",
+     "Measured"
+    ],
+    "h": "665 website clicks, 377 direction requests, 70 call taps",
+    "b": "Renters saw your Google listing 7,539 times from Nov 30 to Dec 27.",
+    "src": "Google listing · Nov 29 to Dec 26",
+    "stats": [
+     [
+      "665",
+      "Website clicks"
+     ],
+     [
+      "377",
+      "Directions"
+     ],
+     [
+      "70",
+      "Call taps"
+     ]
+    ]
+   }
+  ],
+  "ex": [
+   {
+    "k": "edge",
+    "q": "Where do we stand out against rivals?",
+    "a": "From the Circa on Central website: a rooftop pool with skyline views, a rooftop gaming area, fire pits and an outdoor kitchen, a fitness center with on demand classes, a cycle loft with a bike repair shop, a juice and coffee bar, a dog park, a business center and a gated garage with EV charging, on the Valley Metro light rail line.",
+    "s": "Circa on Central website 12/30"
+   },
+   {
+    "k": "ops",
+    "q": "Who showed the tour? Pending service requests?",
+    "a": "Tour agents and service requests live in your property management system, which is not connected to this app. Tours you log in Tour mode are on your desk list.",
+    "s": "LocalLift Live"
+   },
+   {
+    "k": "why",
+    "q": "Why are tours not signing?",
+    "a": "We cannot see each person’s reason, but here is what they see when they compare you:<ul><li>Portrait at Hance Park: up to 8 weeks free on select homes, plus a look and lease special.</li><li>Arts District Apartments: up to 12 weeks free on select homes, admin fee waived when you look and lease in 48 hours.</li><li>Lydian: up to 10 weeks free on select homes, plus a look and lease special.</li></ul>What wins them back: the rooftop pool with skyline views, the fire pits, the cycle loft and the light rail, plus 10 to 11 weeks free, a $99 admin fee and no application fee on 12 to 13 month leases.",
+    "s": "Rival websites 12/26 to 12/30"
+   },
+   {
+    "k": "specials",
+    "q": "What specials are rivals running?",
+    "a": "Portrait at Hance Park: up to 8 weeks free on select homes, plus a look and lease special; Arts District Apartments: up to 12 weeks free on select homes, admin fee waived when you look and lease in 48 hours; Lydian: up to 10 weeks free on select homes, plus a look and lease special. Ours: 10 to 11 weeks free, a $99 admin fee and no application fee on 12 to 13 month leases.",
+    "s": "Rival websites 12/26 to 12/30 · Circa on Central website 12/30"
+   },
+   {
+    "k": "rivals",
+    "q": "Who is taking our renters?",
+    "a": "The rivals signing the most: Lydian (3.8 a week), Seven Oaks (3.6 a week), Roosevelt Row (3.2 a week), Arts District Apartments (2.8 a week). Circa on Central signed 2.6 a week and is 92.5% leased.",
+    "s": "Market Survey · leases 11/22 to 12/26"
+   },
+   {
+    "k": "price",
+    "q": "Are we priced right?",
+    "a": "Our average asking rents: studio $1,283, 1 bedroom $1,561, 2 bedroom $2,463. Palmcroft and the Encanto townhome have been listed the longest, so feature them first.",
+    "s": "Market Survey 12/27"
+   },
+   {
+    "k": "reviews",
+    "q": "How are our reviews?",
+    "a": "4.5 stars from 131 Google reviews. One older reply needs a fix, see the note on Today.",
+    "s": "Google · read Dec 30"
+   },
+   {
+    "k": "ai",
+    "q": "Is AI sending renters our way?",
+    "a": "AI answer tracking for Circa on Central is not in the app yet.",
+    "s": "LocalLift Live"
+   }
+  ],
+  "line": "Nearby offers: Portrait at Hance Park (up to 8 weeks free on select homes, plus a look and lease special); Arts District Apartments (up to 12 weeks free on select homes, admin fee waived when you look and lease in 48 hours); Lydian (up to 10 weeks free on select homes, plus a look and lease special).",
+  "briefSrc": "Market data 12/27 · Circa on Central website 12/30 · Google Dec 30",
+  "checked": "Dec 30",
+  "checkedIso": "2026-12-30"
+ },
+ "uploadUrl": "https://www.dropbox.com/request/lupr9yf9jq5uus68sboi",
+ "dbxFolder": "Circa on Central",
+ "reminders": [
+  {
+   "where": "events",
+   "emoji": "🏀",
+   "fx": "spark",
+   "title": "NBA All-Star weekend, Feb 19 to 21",
+   "body": "Downtown Phoenix. Mention it on tours.",
+   "iso": "2027-02-19",
+   "until": "2027-02-21",
+   "cta": "See the event page ›",
+   "url": "https://nbaevents.nba.com/allstar2027"
+  }
+ ],
+ "shots": [
+  {
+   "img": "outside",
+   "title": "Building at dusk",
+   "tag": "Amenity",
+   "tip": "Stand across Central so the lit entry fits.",
+   "wide": true
+  },
+  {
+   "img": "pool",
+   "title": "Rooftop pool",
+   "tag": "Amenity",
+   "tip": "Shoot low across the water and keep residents out of the frame."
+  },
+  {
+   "img": "rooftop",
+   "title": "Rooftop terrace",
+   "tag": "Amenity",
+   "tip": "Skyline behind, chairs straight."
+  },
+  {
+   "img": "firepit",
+   "title": "Fire pit patio",
+   "tag": "Amenity",
+   "tip": "Fire on, sky going orange."
+  },
+  {
+   "img": "gym",
+   "title": "Morning workout",
+   "tag": "Amenity",
+   "tip": "Early light, equipment in focus."
+  },
+  {
+   "img": "lounge",
+   "title": "Media lounge",
+   "tag": "Cozy",
+   "tip": "Lamps on, overhead lights low."
+  },
+  {
+   "img": "living",
+   "title": "Model living room",
+   "tag": "Home",
+   "tip": "Stand in the doorway, phone at chest height."
+  },
+  {
+   "img": "kitchen",
+   "title": "Kitchen details",
+   "tag": "Home",
+   "tip": "Close ups sell: quartz, the cabinets."
+  },
+  {
+   "img": "loft",
+   "title": "Two story townhome",
+   "tag": "Home",
+   "tip": "Show the stairs and the tall wall."
+  }
+ ],
+ "team": {
+  "month": "December",
+  "updated": "Dec 30",
+  "rows": [],
+  "total": 0,
+  "shoutouts": []
+ }
+}

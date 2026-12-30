@@ -179,6 +179,67 @@
     ]
    ],
    "asof": "Starting rents from elevationsantan.com on Dec 30, 2026, and they change often."
+  },
+  "56-north": {
+   "site": "https://www.56northapts.com/floorplans",
+   "checked": "2026-12-30",
+   "plans": [
+    [
+     "1 bedroom · A3",
+     "$1,940",
+     "813 sq ft"
+    ],
+    [
+     "2 bedroom · B2",
+     "$2,025",
+     "1,015 sq ft"
+    ],
+    [
+     "2 bedroom · B6",
+     "$2,219",
+     "1,151 sq ft"
+    ]
+   ],
+   "asof": "Starting rents from 56northapts.com on Dec 30, 2026, and they change often."
+  },
+  "circa": {
+   "site": "https://www.circacentralavenue.com/floorplans",
+   "checked": "2026-12-30",
+   "plans": [
+    [
+     "Studio · McDowell",
+     "$1,274",
+     "530 sq ft"
+    ],
+    [
+     "1 bedroom · Coronado",
+     "$1,410",
+     "590 sq ft"
+    ],
+    [
+     "2 bedroom · Roosevelt",
+     "$2,246",
+     "910 sq ft"
+    ]
+   ],
+   "asof": "Starting rents from circacentralavenue.com on Dec 30, 2026, and they change often."
+  },
+  "2nd-and-john": {
+   "site": "https://www.2ndandjohn.com/floorplans",
+   "checked": "2026-12-30",
+   "plans": [
+    [
+     "1 bedroom · Open 1x1 B",
+     "$1,810",
+     "487 sq ft"
+    ],
+    [
+     "1 bedroom plus den · 1x1+D B",
+     "$2,649",
+     "797 sq ft"
+    ]
+   ],
+   "asof": "Starting rents from 2ndandjohn.com on Dec 30, 2026, and they change often."
   }
  }
 }

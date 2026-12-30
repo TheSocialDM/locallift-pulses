@@ -1,0 +1,8 @@
+{
+ "about": "LocalLift Live 56-north access. staff = active personal code hashes. Remove a hash to lock that phone. staffOnly true retires the shared team link. notes = one time messages, to all or to listed hashes.",
+ "staffOnly": true,
+ "staff": [
+  "1175dead720c2cb82def495ad74a618c6da6d675b718fec20d21d46d91404a4a"
+ ],
+ "notes": []
+}
