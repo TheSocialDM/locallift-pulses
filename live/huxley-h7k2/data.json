@@ -1,8 +1,8 @@
 {
  "property": "Huxley Scottsdale",
  "city": "Scottsdale, Arizona",
- "updated": "2026-12-30T05:54:00-07:00",
- "updatedLabel": "Dec 30, 5:54 am Phoenix time",
+ "updated": "2026-12-31T05:56:00-07:00",
+ "updatedLabel": "Dec 31, 5:56 am Phoenix time",
  "rv": {
   "rating": "4.5",
   "count": "29",
@@ -55,7 +55,7 @@
   [
    "4.5",
    "Google rating",
-   "29 reviews, read Dec 30"
+   "29 reviews, read Dec 31"
   ],
   [
    "3.2",
@@ -120,11 +120,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 29"
+  "through": "Dec 30"
  },
  "talk": {
-  "checked": "Dec 30",
-  "checkedIso": "2026-12-30",
+  "checked": "Dec 31",
+  "checkedIso": "2026-12-31",
   "offer": "Up to 11 weeks free, limited time, on select lease terms. Ask your manager which homes qualify.",
   "prices": [
    [
@@ -178,11 +178,6 @@
     "Local spot"
    ],
    [
-    "Holiday Lights at the Railroad Park",
-    "Nov 27 to Dec 30 at McCormick-Stillman Railroad Park, 5:30 to 9:30 pm.",
-    "Event"
-   ],
-   [
     "Barrett-Jackson at WestWorld",
     "Jan 23 to 31, 2027. Shoot the cars, not faces.",
     "Event"
@@ -190,8 +185,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 30",
-  "checkedIso": "2026-12-30",
+  "checked": "Dec 31",
+  "checkedIso": "2026-12-31",
   "items": [
    {
     "name": "Broadstone Scottsdale Quarter",
@@ -247,11 +242,11 @@
       "us"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 30. Fees and review site ratings for all communities: market data Dec 27. Huxley offer from its website Dec 30.",
+    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 31. Fees and review site ratings for all communities: market data Dec 27. Huxley offer from its website Dec 31.",
     "url": "https://www.broadstonescottsdalequarter.com/",
     "feesChecked": "Dec 27",
-    "checked": "Dec 30",
-    "checkedIso": "2026-12-30"
+    "checked": "Dec 31",
+    "checkedIso": "2026-12-31"
    },
    {
     "name": "The Core Scottsdale",
@@ -307,11 +302,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 30. Fees and review site ratings for all communities: market data Dec 27. Huxley offer from its website Dec 30.",
+    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 31. Fees and review site ratings for all communities: market data Dec 27. Huxley offer from its website Dec 31.",
     "url": "https://www.corescottsdaleapartments.com/",
     "feesChecked": "Dec 27",
-    "checked": "Dec 30",
-    "checkedIso": "2026-12-30"
+    "checked": "Dec 31",
+    "checkedIso": "2026-12-31"
    },
    {
     "name": "Residences Kierland",
@@ -367,11 +362,11 @@
       "us"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 30. Fees and review site ratings for all communities: market data Dec 27. Huxley offer from its website Dec 30.",
+    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 31. Fees and review site ratings for all communities: market data Dec 27. Huxley offer from its website Dec 31.",
     "url": "https://www.residenceskierland.com/",
     "feesChecked": "Dec 27",
-    "checked": "Dec 30",
-    "checkedIso": "2026-12-30"
+    "checked": "Dec 31",
+    "checkedIso": "2026-12-31"
    }
   ],
   "us": {
@@ -654,19 +649,7 @@
  },
  "uploadUrl": "https://www.dropbox.com/request/ckdrfcixo8nz461rql5h",
  "dbxFolder": "Huxley Scottsdale",
- "reminders": [
-  {
-   "where": "events",
-   "emoji": "🎄",
-   "fx": "spark",
-   "title": "Holiday Lights at the Railroad Park, through Dec 30",
-   "body": "Nov 27 to Dec 30, 5:30 to 9:30 pm, closed Dec 24 and 25. Mention it on tours.",
-   "iso": "2026-11-27",
-   "cta": "See the park page ›",
-   "url": "https://therailroadpark.com/event/holiday-lights/",
-   "until": "2026-12-30"
-  }
- ],
+ "reminders": [],
  "shots": [
   {
    "img": "outside",
