@@ -1,8 +1,8 @@
 {
  "property": "Huxley Scottsdale",
  "city": "Scottsdale, Arizona",
- "updated": "2026-12-31T05:56:00-07:00",
- "updatedLabel": "Dec 31, 5:56 am Phoenix time",
+ "updated": "2027-01-01T05:59:00-07:00",
+ "updatedLabel": "Jan 1, 5:59 am Phoenix time",
  "rv": {
   "rating": "4.5",
   "count": "29",
@@ -10,20 +10,20 @@
  },
  "feed": [
   {
+   "src": "Huxley website",
+   "date": "Jan 1",
+   "tone": "warn",
+   "title": "Listed 1 bedroom homes now start at $1,758",
+   "body": "Read Jan 1 on huxleyscottsdale.com: the $1,719 A3 1 bedroom is now by inquiry, like A1. The lowest listed 1 bedroom is A8 at $1,758 (home 131, move in Jan 10). The A7 studio at $1,792 opens Jan 22 and the B5 2 bedroom at $2,761 opens Mar 5. The offer is still up to 11 weeks free, limited time, on select lease terms.",
+   "action": "Quote 1 bedrooms from $1,758 and confirm the move in date with your manager."
+  },
+  {
    "src": "Market Survey",
    "date": "Dec 27",
    "tone": "good",
    "title": "Huxley is leasing ahead of the market",
    "body": "Leases from Nov 22 to Dec 26: Huxley signed 3.2 a week against a 2.8 rival average. The Core Scottsdale and Azur signed the most, 5.2 a week each, and Broadstone Scottsdale Quarter 2.4. Huxley is 94.8% leased, rivals average 92.5%.",
    "action": "When someone names The Core, compare our up to 11 weeks free with their 1 month on a look and lease."
-  },
-  {
-   "src": "Huxley website",
-   "date": "Dec 29",
-   "tone": "info",
-   "title": "1 bedrooms available now start at $1,719",
-   "body": "Read Dec 29: huxleyscottsdale.com lists the $1,664 A1 1 bedroom by inquiry, so the lowest 1 bedroom listed as available is $1,719 (A3, 574 sq ft, available now). Studios A2 $1,605, A2-b $1,720 and A5 $1,817 are by inquiry; the one studio with a home listed is A7 at $1,792 (521 sq ft, 1 available, move in Jan 22). Listed 2 bedrooms start at $2,761 (B5, 1 available, move in Mar 5), then B7 $2,940, B6 $2,966 and B8 $3,074; others are by inquiry from $2,500. The offer is still 11 weeks free, limited time, on select lease terms.",
-   "action": "Ask the move in date and lease term first, then confirm which homes qualify with your manager."
   },
   {
    "src": "Rival watch · their own sites",
@@ -55,7 +55,7 @@
   [
    "4.5",
    "Google rating",
-   "29 reviews, read Dec 31"
+   "29 reviews, read Jan 1"
   ],
   [
    "3.2",
@@ -123,8 +123,8 @@
   "through": "Dec 30"
  },
  "talk": {
-  "checked": "Dec 31",
-  "checkedIso": "2026-12-31",
+  "checked": "Jan 1",
+  "checkedIso": "2027-01-01",
   "offer": "Up to 11 weeks free, limited time, on select lease terms. Ask your manager which homes qualify.",
   "prices": [
    [
@@ -132,7 +132,7 @@
     "Studio from"
    ],
    [
-    "$1,719",
+    "$1,758",
     "1 bed from"
    ],
    [
@@ -185,8 +185,8 @@
   ]
  },
  "compete": {
-  "checked": "Dec 31",
-  "checkedIso": "2026-12-31",
+  "checked": "Jan 1",
+  "checkedIso": "2027-01-01",
   "items": [
    {
     "name": "Broadstone Scottsdale Quarter",
@@ -242,11 +242,11 @@
       "us"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 31. Fees and review site ratings for all communities: market data Dec 27. Huxley offer from its website Dec 31.",
+    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Jan 1. Fees and review site ratings for all communities: market data Dec 27. Huxley offer from its website Jan 1.",
     "url": "https://www.broadstonescottsdalequarter.com/",
     "feesChecked": "Dec 27",
-    "checked": "Dec 31",
-    "checkedIso": "2026-12-31"
+    "checked": "Jan 1",
+    "checkedIso": "2027-01-01"
    },
    {
     "name": "The Core Scottsdale",
@@ -302,11 +302,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 31. Fees and review site ratings for all communities: market data Dec 27. Huxley offer from its website Dec 31.",
+    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Jan 1. Fees and review site ratings for all communities: market data Dec 27. Huxley offer from its website Jan 1.",
     "url": "https://www.corescottsdaleapartments.com/",
     "feesChecked": "Dec 27",
-    "checked": "Dec 31",
-    "checkedIso": "2026-12-31"
+    "checked": "Jan 1",
+    "checkedIso": "2027-01-01"
    },
    {
     "name": "Residences Kierland",
@@ -362,18 +362,18 @@
       "us"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 31. Fees and review site ratings for all communities: market data Dec 27. Huxley offer from its website Dec 31.",
+    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Jan 1. Fees and review site ratings for all communities: market data Dec 27. Huxley offer from its website Jan 1.",
     "url": "https://www.residenceskierland.com/",
     "feesChecked": "Dec 27",
-    "checked": "Dec 31",
-    "checkedIso": "2026-12-31"
+    "checked": "Jan 1",
+    "checkedIso": "2027-01-01"
    }
   ],
   "us": {
    "special": "Up to 11 weeks free, limited time, on select lease terms. Ask your manager which homes qualify",
    "from": [
     [
-     "$1,719",
+     "$1,758",
      "1 bed"
     ],
     [

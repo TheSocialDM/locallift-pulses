@@ -1,8 +1,8 @@
 {
  "property": "Cuvee",
  "city": "Glendale, Arizona",
- "updated": "2026-12-31T05:56:00-07:00",
- "updatedLabel": "Dec 31, 5:56 am Phoenix time",
+ "updated": "2027-01-01T05:59:00-07:00",
+ "updatedLabel": "Jan 1, 5:59 am Phoenix time",
  "rv": {
   "rating": "3.4",
   "count": "106",
@@ -53,7 +53,7 @@
   [
    "3.4",
    "Google rating",
-   "106 reviews, read Dec 31"
+   "106 reviews, read Jan 1"
   ],
   [
    "89.4%",
@@ -128,8 +128,8 @@
   "through": "Dec 30"
  },
  "talk": {
-  "checked": "Dec 31",
-  "checkedIso": "2026-12-31",
+  "checked": "Jan 1",
+  "checkedIso": "2027-01-01",
   "offer": "Up to 12 weeks free plus 6 months free parking, limited time. Also a limited time $99 admin fee with application fees waived, on select terms. Ask your manager which homes and lease terms qualify.",
   "prices": [
    [
@@ -181,13 +181,13 @@
   ]
  },
  "compete": {
-  "checked": "Dec 31",
-  "checkedIso": "2026-12-31",
+  "checked": "Jan 1",
+  "checkedIso": "2027-01-01",
   "items": [
    {
     "name": "Broadstone Westgate",
     "where": "0.3 miles away",
-    "special": "Up to 12 weeks free base rent plus up to $1,500 off move in on 2 bedrooms, move in by Dec 31",
+    "special": "Up to 12 weeks free base rent plus up to $1,500 off move in on 2 bedrooms, move in by Dec 31 (still posted Jan 1)",
     "from": [
      [
       "$1,494",
@@ -199,11 +199,11 @@
      ]
     ],
     "fees": "Move in cost $200 (application plus admin) in market data.",
-    "tip": "They sign 5.4 leases a week and offer up to 12 weeks free plus up to $1,500 off move in on 2 bedrooms through Dec 31. Their 1 bedroom average asks a little more than ours and their 2 bedrooms ask more. Compare totals on the same term, then show the rooftop terrace and the two pools.",
+    "tip": "They sign 5.4 leases a week and offer up to 12 weeks free plus up to $1,500 off move in on 2 bedrooms, dated move in by Dec 31 and still posted Jan 1. Their 1 bedroom average asks a little more than ours and their 2 bedrooms ask more. Compare totals on the same term, then show the rooftop terrace and the two pools.",
     "vs": [
      [
       "Special",
-      "Up to 12 weeks free plus up to $1,500 off on 2 bedrooms, move in by Dec 31",
+      "Up to 12 weeks free plus up to $1,500 off on 2 bedrooms, move in by Dec 31 (still posted Jan 1)",
       "Up to 12 weeks free plus 6 months free parking",
       "ask"
      ],
@@ -238,11 +238,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 31. Fees and review site ratings for all communities: market data Dec 27. Cuvee offer from its website Dec 31. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
+    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Jan 1. Fees and review site ratings for all communities: market data Dec 27. Cuvee offer from its website Jan 1. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
     "url": "https://www.broadstonewestgate.com/",
     "feesChecked": "Dec 27",
-    "checked": "Dec 31",
-    "checkedIso": "2026-12-31"
+    "checked": "Jan 1",
+    "checkedIso": "2027-01-01"
    },
    {
     "name": "Glen 91",
@@ -298,11 +298,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 31. Fees and review site ratings for all communities: market data Dec 27. Cuvee offer from its website Dec 31. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
+    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Jan 1. Fees and review site ratings for all communities: market data Dec 27. Cuvee offer from its website Jan 1. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
     "url": "https://www.glen91.com/",
     "feesChecked": "Dec 27",
-    "checked": "Dec 31",
-    "checkedIso": "2026-12-31"
+    "checked": "Jan 1",
+    "checkedIso": "2027-01-01"
    },
    {
     "name": "Prose Desert River",
@@ -358,11 +358,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Dec 31. Fees and review site ratings for all communities: market data Dec 27. Cuvee offer from its website Dec 31. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
+    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Jan 1. Fees and review site ratings for all communities: market data Dec 27. Cuvee offer from its website Jan 1. Move in cost is the regular $75 application plus $250 admin; our website also offers a limited time $99 admin fee with application fees waived, on select terms.",
     "url": "https://www.prosedesertriver.com/",
     "feesChecked": "Dec 27",
-    "checked": "Dec 31",
-    "checkedIso": "2026-12-31"
+    "checked": "Jan 1",
+    "checkedIso": "2027-01-01"
    }
   ],
   "us": {
@@ -518,7 +518,7 @@
     ],
     "h": "Our up to 12 weeks free matches the best nearby",
     "b": "Broadstone Westgate and Glen 91 also advertise up to 12 weeks free, and Prose Desert River shows no weeks free today. Ours adds 6 months free parking, and a limited time $99 admin fee with application fees waived on select terms.",
-    "src": "Broadstone, Glen 91 and Prose websites 12/31 · Cuvee website 12/31 · Copper Falls website 12/20",
+    "src": "Broadstone, Glen 91 and Prose websites 1/1 · Cuvee website 1/1 · Copper Falls website 12/20",
     "list": [
      [
       "Cuvee",
@@ -527,7 +527,7 @@
      ],
      [
       "Broadstone Westgate",
-      "Up to 12 weeks free plus up to $1,500 off on 2 bedrooms, move in by Dec 31",
+      "Up to 12 weeks free plus up to $1,500 off on 2 bedrooms, move in by Dec 31 (still posted Jan 1)",
       ""
      ],
      [
@@ -631,7 +631,7 @@
    {
     "k": "specials",
     "q": "What specials are rivals running?",
-    "a": "Broadstone Westgate: up to 12 weeks free base rent plus up to $1,500 off move in on 2 bedrooms, move in by Dec 31. Glen 91: 12 weeks free on 1 bedrooms, 10 on 2 bedrooms, fees waived on look and lease. Prose Desert River: no weeks free shown on their site today (the banner says WiFi is included in the monthly price). Ours: up to 12 weeks free plus 6 months free parking, and a limited time $99 admin fee with application fees waived, on select terms.",
+    "a": "Broadstone Westgate: up to 12 weeks free base rent plus up to $1,500 off move in on 2 bedrooms, move in by Dec 31 (still posted Jan 1). Glen 91: 12 weeks free on 1 bedrooms, 10 on 2 bedrooms, fees waived on look and lease. Prose Desert River: no weeks free shown on their site today (the banner says WiFi is included in the monthly price). Ours: up to 12 weeks free plus 6 months free parking, and a limited time $99 admin fee with application fees waived, on select terms.",
     "s": "Rival websites 12/28 · Cuvee website 12/28"
    },
    {
@@ -659,7 +659,7 @@
     "s": "LocalLift Live"
    }
   ],
-  "line": "Specials (their own sites Dec 31): Broadstone Westgate up to 12 weeks free, Glen 91 12 weeks free on 1 bedrooms, Prose Desert River no weeks free shown today.",
+  "line": "Specials (their own sites Jan 1): Broadstone Westgate up to 12 weeks free, Glen 91 12 weeks free on 1 bedrooms, Prose Desert River no weeks free shown today.",
   "briefSrc": "Rival websites 12/28 · market data 12/27 · Cuvee website 12/28 · Google Dec 28",
   "checked": "Dec 28",
   "checkedIso": "2026-12-28"

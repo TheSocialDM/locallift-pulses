@@ -603,7 +603,7 @@ const KIT=[
 ['The deposit is too high.','Our deposit is $400, compared to $500 at The Overland. Want me to show you your full move in cost on the calculator?','Use the calculator for the exact number.']],'o'],
 ['⚔️','Comparing',[
 ['The Overland is cheaper.','Their 1 bedrooms do start lower, at {ov1}. Here is what you get here: {sp} on select 2 bedrooms, a $400 deposit instead of $500, and $35 pet rent instead of $50.','Agree first, then compare. Never knock them.'],
-['I’m also looking at The Steward.','Great to compare. Our offer is posted: {sp} on select 2 bedrooms, through {end}.','Their site shows no special today. If they mention an offer, ask what they were quoted in writing and on which home.'],
+['I’m also looking at The Steward.','Great to compare. Our offer is posted: {sp} on select 2 bedrooms, ending {end}.','Their site shows no special today. If they mention an offer, ask what they were quoted in writing and on which home.'],
 ['Mercato Grove has a pool and perks.','They do have a pool and a golf simulator, and so do we, plus a spa and our sky lounge. And our 2 bedrooms start lower: {b2} compared to their {mg2}.','Agree first, then compare. Never knock them.'],
 ['I want to shop around.','Of course. Can I email you today’s offer and the homes you liked so you can compare side by side?','Get their email before they leave.']],'o'],
 ['📏','Size and fit',[
@@ -627,7 +627,7 @@ const KIT=[
 ['I only have a few minutes.','No problem, I’ll show you the one home that fits you best. How many bedrooms are you looking for?','']],'q'],
 ['💳','Fees and specials',[
 ['What are the fees?','Let’s pull up your exact move in cost together on our cost calculator, so there are no surprises.','Never quote a fee from memory. Use the calculator.'],
-['Is the special still going?','Yes, through {end}: {sp} on select 2 bedrooms. Want to see which homes qualify?','']],'q'],
+['Is the special still going?','It is still posted today: {sp} on select 2 bedrooms, ending {end}. Want to see which homes qualify?','']],'q'],
 ['📅','Holds and move in',[
 ['Can you hold a home for me?','Let me check what holding options we have today.','Never promise a hold. Check with your manager.'],
 ['Is anyone living here yet?','Right now we have {sp} on select 2 bedrooms.','Check current move ins with your manager before giving numbers.']],'q'],
@@ -831,7 +831,7 @@ ${n>1?`<div class="ra-more">${r.l.slice(1).map(x=>`<button data-goriv="${esc(x.r
 document.addEventListener('click',e=>{if(e.target.closest('#raOk')){sh.classList.remove('on','ra-on');show(cur);return}if(e.target.closest('[data-ra]'))sh.classList.remove('on','ra-on')},true);
 const gateUp=()=>{const g=document.getElementById('gate');return !!(g&&getComputedStyle(g).display!=='none'&&g.offsetParent)};
 const raTry=(n=0)=>{try{const r=RA();if(!r||r.day!==dkey(Date.now()))return;let k='';try{k=localStorage.getItem('ll-ralert')||''}catch(x){}if(k===r.day)return;if(document.visibilityState!=='visible'||sh.classList.contains('on')||gateUp()){clearTimeout(window.__raT);if(n<400)window.__raT=setTimeout(()=>raTry(n+1),1500);return}raShow(false)}catch(x){}};
-const APPV='2026-12-31a';const busy=()=>{const ae=document.activeElement;return sh.classList.contains('on')||!!(ae&&/INPUT|TEXTAREA|SELECT/.test(ae.tagName))};
+const APPV='2027-01-01a';const busy=()=>{const ae=document.activeElement;return sh.classList.contains('on')||!!(ae&&/INPUT|TEXTAREA|SELECT/.test(ae.tagName))};
 const verCheck=()=>fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=(v||'').trim();if(v&&v!==APPV&&!busy()){let t='';try{t=sessionStorage.getItem('ll-rl')||''}catch(x){}if(t===v)return false;try{sessionStorage.setItem('ll-rl',v)}catch(x){}location.reload();return true}return false}).catch(()=>false);
 const liveCheck=()=>{if(document.visibilityState!=='visible')return;verCheck().then(rl=>{if(rl)return;raTry();fetch('../data.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(j=>{if(!D||j.updated===D.updated)return;D=j;const ae=document.activeElement;if(!sh.classList.contains('on')&&!(ae&&/INPUT|TEXTAREA|SELECT/.test(ae.tagName)))show(cur);raTry()}).catch(()=>{})})};
 document.addEventListener('visibilitychange',liveCheck);window.addEventListener('pageshow',e=>{if(e.persisted)liveCheck()});window.addEventListener('focus',liveCheck);setInterval(liveCheck,10*60*1000);
