@@ -1,21 +1,31 @@
 {
  "property": "Elevation SanTan",
  "city": "Gilbert, Arizona",
- "updated": "2027-01-01T05:59:00-07:00",
- "updatedLabel": "Jan 1, 5:59 am Phoenix time",
+ "updated": "2027-01-02T05:56:00-07:00",
+ "updatedLabel": "Jan 2, 5:56 am Phoenix time",
  "rv": {
   "rating": "4.5",
-  "count": "124",
+  "count": "125",
   "vs": "Rival scores come from review sites, not Google. Every ask grows our Google count."
  },
  "feed": [
+  {
+   "src": "Google reviews",
+   "date": "Jan 1",
+   "tone": "good",
+   "title": "New 5 star review, 4.5 stars on 125",
+   "who": "Jackeline S.",
+   "body": "A new five star rating posted Jan 1, with no written comment. Answered.",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJy6RcQwerK4cREMsjY-w7B3c",
+   "linkLabel": "Open Elevation SanTan reviews on Google"
+  },
   {
    "src": "Google reviews",
    "date": "Dec 31",
    "tone": "good",
    "title": "New 5 star review, 4.5 stars on 124",
    "who": "Emma A.",
-   "body": "A new five star review on Dec 31 says it is a great place to live and that minor maintenance issues get fixed quickly. Answered.",
+   "body": "A new five star review on Dec 31 says it is a great place to live and that minor maintenance issues get fixed quickly. No reply shows on Google as of Jan 2.",
    "link": "https://www.google.com/maps/place/?q=place_id:ChIJy6RcQwerK4cREMsjY-w7B3c",
    "linkLabel": "Open Elevation SanTan reviews on Google"
   },
@@ -34,31 +44,13 @@
    "title": "We are leasing faster than the market",
    "body": "Leases from Nov 22 to Dec 26: Elevation SanTan signed 3.8 a week against a 2.2 rival average, and the last 5 weeks ran 3, 4, 4, 5 and 3. Only Redstone signed more (6.0 a week). You are 95.6% leased, the same as the rival average.",
    "action": "Keep the pace: up to 10 weeks free on select homes is longer than The Flats, Baron and Redstone post."
-  },
-  {
-   "src": "Google reviews",
-   "date": "Dec 17",
-   "tone": "good",
-   "title": "New 5 star review, 4.4 stars on 123",
-   "who": "Eryn M.",
-   "body": "A new five star review on Dec 17 thanks Chris in maintenance for fixing appliances quickly and in a friendly way. Answered.",
-   "link": "https://www.google.com/maps/place/?q=place_id:ChIJy6RcQwerK4cREMsjY-w7B3c",
-   "linkLabel": "Open Elevation SanTan reviews on Google"
-  },
-  {
-   "src": "Elevation SanTan website",
-   "date": "Dec 17",
-   "tone": "info",
-   "title": "Our offer: up to 10 weeks free",
-   "body": "elevationsantan.com shows up to 10 weeks free on select homes. Studios from $1,465 (S1), 1 bedroom homes from $1,530 (A3) and 2 bedroom homes from $1,875 (B2).",
-   "action": "Ask the move in date and lease term first, then confirm which homes qualify with your manager."
   }
  ],
  "tiles": [
   [
    "4.5",
    "Google rating",
-   "124 reviews, read Jan 1"
+   "125 reviews, read Jan 2"
   ],
   [
    "95.6%",
@@ -101,7 +93,7 @@
     0
    ]
   ],
-  "note": "All ratings here are review site averages from the Dec 27 market data, not Google. Our Google rating is 4.5 (124)."
+  "note": "All ratings here are review site averages from the Dec 27 market data, not Google. Our Google rating is 4.5 (125)."
  },
  "ask": {
   "title": "This week: ask for one review",
@@ -123,11 +115,11 @@
  "asks": {
   "sent": 0,
   "opened": 0,
-  "through": "Dec 30"
+  "through": "Jan 2"
  },
  "talk": {
-  "checked": "Jan 1",
-  "checkedIso": "2027-01-01",
+  "checked": "Jan 2",
+  "checkedIso": "2027-01-02",
   "offer": "Up to 10 weeks free on select homes and lease terms, while supplies last. Ask your manager which homes qualify.",
   "prices": [
    [
@@ -145,7 +137,13 @@
   ],
   "more": []
  },
- "followups": [],
+ "followups": [
+  {
+   "title": "Reply to Emma A.'s Dec 31 five star review",
+   "body": "It praises quick maintenance fixes and names Chris. No reply shows on Google yet.",
+   "due": "This week"
+  }
+ ],
  "occupancy": null,
  "snapIdeas": {
   "month": "December",
@@ -183,8 +181,8 @@
   ]
  },
  "compete": {
-  "checked": "Jan 1",
-  "checkedIso": "2027-01-01",
+  "checked": "Jan 2",
+  "checkedIso": "2027-01-02",
   "items": [
    {
     "name": "The Flats At SanTan",
@@ -240,11 +238,11 @@
       "us"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Jan 1. Fees and review site ratings for all communities: market data Dec 27. Elevation SanTan offer from its website Jan 1.",
+    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Jan 2. Fees and review site ratings for all communities: market data Dec 27. Elevation SanTan offer from its website Jan 2.",
     "url": "https://www.flatsatsantan.com/",
     "feesChecked": "Dec 27",
-    "checked": "Jan 1",
-    "checkedIso": "2027-01-01"
+    "checked": "Jan 2",
+    "checkedIso": "2027-01-02"
    },
    {
     "name": "SanTan by Baron",
@@ -300,11 +298,11 @@
       "us"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Jan 1. Fees and review site ratings for all communities: market data Dec 27. Elevation SanTan offer from its website Jan 1.",
+    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Jan 2. Fees and review site ratings for all communities: market data Dec 27. Elevation SanTan offer from its website Jan 2.",
     "url": "https://www.santanbybaron.com/",
     "feesChecked": "Dec 27",
-    "checked": "Jan 1",
-    "checkedIso": "2027-01-01"
+    "checked": "Jan 2",
+    "checkedIso": "2027-01-02"
    },
    {
     "name": "Redstone at SanTan Village",
@@ -360,11 +358,11 @@
       "them"
      ]
     ],
-    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Jan 1 (listed on mark-taylor.com). Fees and review site ratings for all communities: market data Dec 27. Elevation SanTan offer from its website Jan 1.",
+    "basis": "Rents: average asking rent in the market data, Nov 26 to Dec 25. Special read on their own site Jan 2 (listed on mark-taylor.com). Fees and review site ratings for all communities: market data Dec 27. Elevation SanTan offer from its website Jan 2.",
     "url": "https://www.mark-taylor.com/apartments/az/gilbert/redstone-at-san-tan-village/floor-plans/",
     "feesChecked": "Dec 27",
-    "checked": "Jan 1",
-    "checkedIso": "2027-01-01"
+    "checked": "Jan 2",
+    "checkedIso": "2027-01-02"
    }
   ],
   "us": {
@@ -554,16 +552,16 @@
      "m",
      "Measured"
     ],
-    "h": "4.5 stars on 124 reviews",
-    "b": "The seven newest reviews all have replies. Recent 5 star reviews name Michelle, Chris and Kristina.",
-    "src": "Google Jan 1",
+    "h": "4.5 stars on 125 reviews",
+    "b": "Emma A.'s Dec 31 review has no reply yet. Recent 5 star reviews name Michelle, Chris and Kristina.",
+    "src": "Google Jan 2",
     "stats": [
      [
       "4.5",
       "Our Google rating"
      ],
      [
-      "124",
+      "125",
       "Our Google reviews"
      ],
      [
@@ -638,8 +636,8 @@
    {
     "k": "reviews",
     "q": "How are our reviews?",
-    "a": "4.5 stars from 124 Google reviews. The newest all have replies.",
-    "s": "Google · read Jan 1"
+    "a": "4.5 stars from 125 Google reviews. Emma A.'s Dec 31 review still needs a reply.",
+    "s": "Google · read Jan 2"
    },
    {
     "k": "ai",
@@ -649,9 +647,9 @@
    }
   ],
   "line": "Specials (their own sites Dec 28): The Flats up to 8 weeks free plus fees waived on a same day lease, SanTan by Baron up to 8 weeks free, Redstone up to 8 weeks free on move ins within 21 days.",
-  "briefSrc": "Rival websites 12/28 · market data 12/27 · Elevation SanTan website 12/28 · Google Jan 1",
-  "checked": "Dec 28",
-  "checkedIso": "2026-12-28"
+  "briefSrc": "Rival websites 12/28 · market data 12/27 · Elevation SanTan website 12/28 · Google Jan 2",
+  "checked": "Jan 2",
+  "checkedIso": "2027-01-02"
  },
  "uploadUrl": "https://www.dropbox.com/request/tarrxzwgs7sfi06vmdc0",
  "dbxFolder": "Elevation SanTan",
